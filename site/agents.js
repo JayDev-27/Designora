@@ -1,10 +1,10 @@
 /* Designora — agent guide: one command or config file per client. */
 (() => {
   'use strict';
-  const json = (key, extra = {}) => JSON.stringify({ [key]: { 'frontend-library': { ...extra, command: 'python3', args: ['/path/to/Designora/scripts/library-mcp.py'] } } }, null, 2);
+  const json = (key, extra = {}) => JSON.stringify({ [key]: { designora: { ...extra, command: 'python3', args: ['/path/to/Designora/scripts/library-mcp.py'] } } }, null, 2);
   const CLIENTS = {
-    claude: ['claude mcp add --scope user frontend-library -- python3 "$PWD/scripts/library-mcp.py"', 'Run this inside the Designora folder. It makes the library available in all your projects.'],
-    codex: ['codex mcp add frontend-library -- python3 "$PWD/scripts/library-mcp.py"', 'Run this inside the Designora folder.'],
+    claude: ['claude mcp add --scope user designora -- python3 "$PWD/scripts/library-mcp.py"', 'Run this inside the Designora folder. It makes the library available in all your projects.'],
+    codex: ['codex mcp add designora -- python3 "$PWD/scripts/library-mcp.py"', 'Run this inside the Designora folder.'],
     cursor: [json('mcpServers'), 'Save this as .cursor/mcp.json in your project. Replace /path/to with the folder you cloned into.'],
     vscode: [json('servers', { type: 'stdio' }), 'Save this as .vscode/mcp.json in your project. Replace /path/to with the folder you cloned into.'],
   };

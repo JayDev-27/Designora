@@ -138,7 +138,7 @@ Designora includes a read-only MCP server and a portable skill. Both read your l
 ```bash
 git clone https://github.com/JayDev-27/Designora.git
 cd Designora
-claude mcp add --scope user frontend-library -- python3 "$PWD/scripts/library-mcp.py"
+claude mcp add --scope user designora -- python3 "$PWD/scripts/library-mcp.py"
 ```
 
 Then ask for something like:

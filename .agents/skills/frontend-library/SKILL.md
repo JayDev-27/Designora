@@ -21,7 +21,7 @@ python3 <skill-dir>/scripts/query.py "shader" --type codrops --limit 6 --json
 
 Locate the checkout in the working directory or its parents. For another project, pass `--library /path/to/Designora` or set `FRONTEND_LIBRARY_ROOT`. If absent, clone `https://github.com/JayDev-27/Designora.git` to a suitable local reference directory, then pass that path. Do not silently replace an existing checkout. Use `--help` to discover filters. Read individual records and files returned by the query instead of loading entire catalogs.
 
-If the read-only `frontend-library` MCP connector is configured, use `search_references`, then `get_reference` with `include_image:true` to inspect real checkpoints, or `read_design` for a bundled analysis. Its setup is documented in the checkout's `docs/agents.md`; do not modify client settings without user authorization.
+If the read-only `designora` MCP connector is configured (older setups call it `frontend-library`), use `search_references`, then `get_reference` with `include_image:true` to inspect real checkpoints, or `read_design` for a bundled analysis. Its setup is documented in the checkout's `docs/agents.md`; do not modify client settings without user authorization.
 
 ## Inspect before implementing
 

@@ -104,6 +104,15 @@ def write_readme_collections(collections):
     for marker, value in (("total", f"{sum(counts.values()):,}"), ("collections", f"\n{table}")):
         text = re.sub(rf"(<!-- {marker}:start -->).*?(<!-- {marker}:end -->)", lambda m: m[1] + value + m[2], text, flags=re.S)
     readme.write_text(text)
+    # the agent guide lists every collection with the name agents search by
+    guide = ROOT / "agents/index.html"
+    if guide.exists():
+        inside = (f"<p>Your agent can search {sum(counts.values()):,} entries in {len(counts)} collections. "
+                  "Give it a collection’s short name to search only that one.</p>")
+        for group, rows in README_COLLECTIONS.items():
+            lines = "".join(f"<li><span>{label.split(':')[0]}</span><b>{counts[name]:,}</b><code>{name}</code></li>" for name, (label, _, _) in rows.items())
+            inside += f'<h3>{group}</h3><ul class="inside">{lines}</ul>'
+        guide.write_text(re.sub(r"(<!-- inside:start -->).*?(<!-- inside:end -->)", lambda m: m[1] + inside + m[2], guide.read_text(), flags=re.S))
     # the homepage shows the same total before its script runs, and in its share text
     home = ROOT / "index.html"
     if home.exists():
