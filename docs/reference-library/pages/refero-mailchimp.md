@@ -60,4 +60,4 @@ This package records the route above. A studio case study may show videos of a c
 
 Reference screenshots and recordings of a public brand homepage discovered through the Refero Styles index; the site owner retains all rights. No reusable asset licence granted.
 
-[Agent workflow](../../../.agents/skills/frontend-library/SKILL.md) · [Implementation guidance](../../../.agents/skills/frontend-library/references/implementation.md)
+[Agent workflow](../../../.agents/skills/designora/SKILL.md) · [Implementation guidance](../../../.agents/skills/designora/references/implementation.md)

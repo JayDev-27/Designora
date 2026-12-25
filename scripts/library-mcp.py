@@ -9,7 +9,7 @@ import sys
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
-spec = importlib.util.spec_from_file_location("library_query", ROOT / ".agents/skills/frontend-library/scripts/query.py")
+spec = importlib.util.spec_from_file_location("library_query", ROOT / ".agents/skills/designora/scripts/query.py")
 query = importlib.util.module_from_spec(spec)
 spec.loader.exec_module(query)
 parser = argparse.ArgumentParser(description=__doc__)

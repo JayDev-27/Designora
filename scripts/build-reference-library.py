@@ -168,7 +168,7 @@ def build():
         out += "This package records the route above. A studio case study may show videos of a client website; it does not establish that client's runtime or interactions. Inspect the outbound links in the record before choosing a live project as a target.\n\n"
         for limitation in record.get("limitations", []):
             out += f"- {limitation}\n"
-        out += f"\n{record['rights']}\n\n[Agent workflow]({relative}.agents/skills/frontend-library/SKILL.md) · [Implementation guidance]({relative}.agents/skills/frontend-library/references/implementation.md)\n"
+        out += f"\n{record['rights']}\n\n[Agent workflow]({relative}.agents/skills/designora/SKILL.md) · [Implementation guidance]({relative}.agents/skills/designora/references/implementation.md)\n"
         write(guide, out)
     featured = {"lusion-home":0, "lusion-home-mobile":1, "live-ion":2, "lusion-about":3, "lusion-projects":4}
     items.sort(key=lambda item: (0 if item['status']=='captured' else 1, featured.get(item['id'],5), item['name'].lower()))
@@ -197,7 +197,7 @@ def build():
     out += f"**{len(items)} capture packages · {videos} browser recordings · {checkpoints} visual checkpoints · {len(unique_resources):,} unique observed resource URLs.**\n\n"
     out += f"Status: **{len(good)} captured**, **{sum(item['status']=='needs-review' for item in items)} need review**, **{sum(item['status']=='failed' for item in items)} failed**. Recordings of failed or incomplete loads are retained as diagnostics and must not be used as working-page evidence.\n\n"
     out += "This collection extends the link catalogs with visual evidence for agents and contributors. It contains landing pages, studio pages, case studies and lab experiments; the type is explicit in every row. It is not an offline mirror or a source-code recovery.\n\n"
-    out += "[Open the searchable viewer](../../library/index.html) (serve the repo over HTTP) · [Agent skill](../../.agents/skills/frontend-library/SKILL.md) · [Homepage deep dive](lusion-home.md) · [Capture methodology](methodology.md)\n\n"
+    out += "[Open the searchable viewer](../../library/index.html) (serve the repo over HTTP) · [Agent skill](../../.agents/skills/designora/SKILL.md) · [Homepage deep dive](lusion-home.md) · [Capture methodology](methodology.md)\n\n"
     out += "| Page | Type | Status | Checkpoints | Video | Evidence |\n|:--|:--|:--|--:|:--|:--|\n"
     for item in items:
         video = f"[MP4](../../{item['video']})" if item.get("video") else "—"
@@ -231,7 +231,7 @@ def build():
                             "evidence": evidence.get(name, "linked-metadata")})
     write_readme_collections(collections)
     write("data/library-manifest.json", json.dumps({"version": 1, "collections": collections,
-          "skill": ".agents/skills/frontend-library/SKILL.md", "query": "scripts/query-library.py",
+          "skill": ".agents/skills/designora/SKILL.md", "query": "scripts/query-library.py",
           "viewer": "library/index.html", "sourcePolicies": "data/source-policies.json",
           "mcp": "scripts/library-mcp.py", "note": "Capture packages and design records may overlap link catalogs. Do not sum collections as unique websites."}, indent=2))
     print(f"Built {len(items)} evidence guides, {videos} video links and the agent manifest")

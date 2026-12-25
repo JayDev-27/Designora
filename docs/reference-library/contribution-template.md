@@ -28,7 +28,7 @@ Choose a precise kind: `landing-page`, `case-study`, `lab-case-study`, `interact
 - Reduced-motion and mobile evidence where available.
 - Clear limits: missing assets, failed loads, untested interactions and inferred techniques.
 
-Store a package under a clear collection folder and index it in the matching JSON catalog. Follow the [capture record schema](../../.agents/skills/frontend-library/references/records.md) for Lusion-style page packages. Include file hashes for committed media and upstream commit/hash attribution for imported documents.
+Store a package under a clear collection folder and index it in the matching JSON catalog. Follow the [capture record schema](../../.agents/skills/designora/references/records.md) for Lusion-style page packages. Include file hashes for committed media and upstream commit/hash attribution for imported documents.
 
 ## Before opening a pull request
 

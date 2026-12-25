@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Search a local Frontend Library checkout. Python standard library only."""
+"""Search a local Designora checkout. Python standard library only."""
 import argparse
 import hashlib
 import json
@@ -35,14 +35,14 @@ COLLECTIONS = {
 
 
 def library_root(explicit=None):
-    configured = explicit or os.environ.get("FRONTEND_LIBRARY_ROOT")
+    configured = explicit or os.environ.get("DESIGNORA_ROOT") or os.environ.get("FRONTEND_LIBRARY_ROOT")
     candidates = [Path(configured).expanduser()] if configured else [
         Path.cwd(), *Path.cwd().parents, *Path(__file__).resolve().parents,
     ]
     for path in candidates:
         if (path / "data/refero-styles.json").is_file() and (path / "scripts/build-catalog.py").is_file():
             return path.resolve()
-    raise ValueError("Library not found. Pass --library /path/to/Designora or set FRONTEND_LIBRARY_ROOT.")
+    raise ValueError("Library not found. Pass --library /path/to/Designora or set DESIGNORA_ROOT.")
 
 
 def records(root, selected="all"):
@@ -67,7 +67,7 @@ def records(root, selected="all"):
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("query", nargs="?", default="", help="All words must match; case insensitive")
-    parser.add_argument("--library", help="Path to a Frontend Library checkout")
+    parser.add_argument("--library", help="Path to a Designora checkout")
     parser.add_argument("--type", choices=["all", *COLLECTIONS], default="all")
     parser.add_argument("--tag", default="", help="Match a tag/category/description")
     parser.add_argument("--theme", choices=["light", "dark", "mixed"])

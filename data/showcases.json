@@ -90,7 +90,7 @@
       "collected": "2026-12-25",
       "kind": "scroll-driven-webgl-library",
       "author": "JayDev-27",
-      "attribution": "Three.js Library by JayDev-27. Scroll worlds integrated and adapted from Threejs scroll showcases by satiricalguru (MIT).",
+      "attribution": "Three.js Library by JayDev-27. Scroll worlds integrated and adapted from Threejs scroll showcases by the same author (MIT).",
       "description": "Eleven scroll-driven three.js worlds in one repository, from an alpine dawn to the Pink City of Jaipur, plus Suzume Doorway, a full experience where a closed door opens onto an interactive meadow. The worlds are procedural and mount with one call.",
       "tags": [
         "three.js",

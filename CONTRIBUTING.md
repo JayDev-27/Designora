@@ -15,7 +15,7 @@ Thanks for your interest in contributing to **Designora**! Contributions of reus
 - **Catalog entries (`data/*.json`)**: Linked resources from third-party sites. Every entry **must** include the item `url` and the exact `source` page you found it on. Run `python3 scripts/build-reference-library.py` and `python3 scripts/build-catalog.py` afterwards so the README, Markdown catalogs, `SOURCES.md` and `data/sources.csv` stay in sync. Link to proprietary fonts, paid assets, models and copied website code. Explicitly permissive document/code imports need the upstream licence, attribution and immutable provenance.
 - **Landing-page evidence (`captures/`)**: Permitted screenshots, recordings, section/layout facts and source-linked resource inventories. Use the [reference package template](docs/reference-library/contribution-template.md), record viewport/date/status/limits, and distinguish live pages from case studies. Inspect actual images; flag loading and error states.
 - **Design analyses (`styles/design-md/`)**: Attributed DESIGN.md files under a redistribution-compatible licence, with upstream commit and hash. Keep existing project design rules when consuming these documents.
-- **Agent integration**: Improve the [portable skill](.agents/skills/frontend-library/SKILL.md), [offline search](scripts/query-library.py), [read-only MCP connector](scripts/library-mcp.py) or evidence validation without conflating links, analyses and captures.
+- **Agent integration**: Improve the [portable skill](.agents/skills/designora/SKILL.md), [offline search](scripts/query-library.py), [read-only MCP connector](scripts/library-mcp.py) or evidence validation without conflating links, analyses and captures.
 
 ## Asset Guidelines
 

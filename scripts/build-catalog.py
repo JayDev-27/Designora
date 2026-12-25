@@ -76,7 +76,7 @@ def build_refero():
     # index
     out = header("Refero design systems", "🎨", "Palette/typeface metadata and links to Refero's design-system pages, grouped by industry. DESIGN.md files, spacing systems and animations are not bundled.", "https://styles.refero.design/", col, len(items))
     out += ATTR.format(src="../../SOURCES.md", csv="../../data/sources.csv")
-    out += "**Coverage:** all 1,342 URLs in the inspected public style sitemap are indexed. Refero disallows AI crawlers; no new style detail crawl was performed. See [source policies](../../data/source-policies.json) and the [agent workflow](../../.agents/skills/frontend-library/SKILL.md).\n\n"
+    out += "**Coverage:** all 1,342 URLs in the inspected public style sitemap are indexed. Refero disallows AI crawlers; no new style detail crawl was performed. See [source policies](../../data/source-policies.json) and the [agent workflow](../../.agents/skills/designora/SKILL.md).\n\n"
     themes = Counter(s["theme"] for s in items)
     out += f"**Themes:** ☀️ {themes['light']} light · 🌙 {themes['dark']} dark · 🌓 {themes['mixed']} mixed\n\n"
     out += "| Category | Styles | Browse |\n|:--|--:|:--|\n"
@@ -154,7 +154,7 @@ def build_lusion():
     fn = "inspiration/lusion/README.md"
     out = header("Lusion projects & labs", "🪐", "Award-winning 3D, WebGL and interactive web work by Lusion, plus their R&D experiments.", "https://lusion.co/projects", col, len(items))
     out += ATTR.format(src="../../SOURCES.md", csv="../../data/sources.csv")
-    out += "**Go beyond links:** [page captures, motion recordings and DOM evidence](../../docs/reference-library/README.md) · [homepage deep dive](../../docs/reference-library/lusion-home.md) · [agent skill](../../.agents/skills/frontend-library/SKILL.md). Case studies and the live client sites they describe are separate references.\n\n"
+    out += "**Go beyond links:** [page captures, motion recordings and DOM evidence](../../docs/reference-library/README.md) · [homepage deep dive](../../docs/reference-library/lusion-home.md) · [agent skill](../../.agents/skills/designora/SKILL.md). Case studies and the live client sites they describe are separate references.\n\n"
     out += "## 🏆 Case studies\n\n| # | Project | Disciplines |\n|--:|:--|:--|\n"
     for i, x in enumerate([x for x in items if x["type"] == "project"], 1):
         out += f"| {i} | [{esc(x['name'])}]({x['url']}) | {' · '.join(x['tags']) or '—'} |\n"

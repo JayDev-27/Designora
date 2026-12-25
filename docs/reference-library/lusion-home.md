@@ -43,7 +43,7 @@ This supports a 3D/media-heavy implementation. It does not independently establi
 4. Use normalized pointer input with time-based damping for the hero. This is an implementation proposal; collision forces and original interaction code are not recovered from the capture.
 5. Provide responsive scene framing, touch behavior, a stable reduced-motion composition, loading/error fallbacks and keyboard-accessible actions. Measure GPU cost with the target assets before setting a performance claim.
 
-Use the [agent implementation guide](../../.agents/skills/frontend-library/references/implementation.md) and [Three.js documentation](https://threejs.org/docs/) for API decisions. The query tool also finds existing Motion scroll examples:
+Use the [agent implementation guide](../../.agents/skills/designora/references/implementation.md) and [Three.js documentation](https://threejs.org/docs/) for API decisions. The query tool also finds existing Motion scroll examples:
 
 ```bash
 python3 scripts/query-library.py scroll --type motion --limit 6 --json
