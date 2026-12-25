@@ -34,7 +34,7 @@ Copy-paste UI components with live demos. No dependencies, no build step — eve
 | [Morphing menu](mega-menu/) | One dropdown panel that glides and resizes between menu items instead of closing and reopening. | CSS + JS |
 | [Bottom sheet](bottom-sheet/) | A sheet that slides up from the edge and can be dragged or flicked away. | Native dialog + CSS + JS |
 
-Try them all in the [live gallery](https://frontendlibrary.vercel.app/components/).
+Try them all in the [live gallery](https://designora-library.vercel.app/components/).
 
 ## How to use one
 

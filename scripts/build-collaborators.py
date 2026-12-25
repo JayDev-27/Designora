@@ -26,7 +26,7 @@ OUT_SVG = ROOT / ".github/assets/generated/collaborators.svg"
 README_PATH = ROOT / "README.md"
 REPO = os.environ.get("GITHUB_REPOSITORY", "JayDev-27/Designora")
 
-LIVE_URL = "https://frontendlibrary.vercel.app/api/collaborators/"
+LIVE_URL = "https://designora-library.vercel.app/api/collaborators/"
 
 START_MARKER = "<!-- COLLABORATORS:START -->"
 END_MARKER = "<!-- COLLABORATORS:END -->"

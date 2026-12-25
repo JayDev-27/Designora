@@ -2,7 +2,7 @@
 
 | You want to | Go to |
 |:--|:--|
-| Learn how to use the website | The questions on the [homepage](https://frontendlibrary.vercel.app) |
+| Learn how to use the website | The questions on the [homepage](https://designora-library.vercel.app) |
 | Connect a coding agent | The [agent guide](docs/agents.md) |
 | Report something broken | [Open a bug report](https://github.com/JayDev-27/Designora/issues/new?template=bug-report.md) |
 | Suggest a page, demo or tool | [Suggest a reference](https://github.com/JayDev-27/Designora/issues/new?template=reference.yml) |
