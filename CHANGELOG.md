@@ -2,6 +2,15 @@
 
 Notable changes to Designora, newest first. Dates are year-month-day.
 
+## 2026-12-26
+
+### Added
+
+- 834 mobile apps with their App Store screenshots, from Godly
+- 1,186 logos, wordmarks and symbols from Godly, each linked to the original post
+- 199 more tools, resources and page sections in the Godly collection
+- `scripts/collect-godly.py`, which refreshes all three
+
 ## 2026-12-25
 
 ### Added

@@ -19,7 +19,6 @@ const FALLBACK_MEMBERS = [
   { login: 'auroraeye-dev', status: 'collaborator', avatar_url: 'https://avatars.githubusercontent.com/u/191999359?v=4' },
   { login: 'eshikaatreya', status: 'collaborator', avatar_url: 'https://avatars.githubusercontent.com/u/317296881?v=4' },
   { login: 'JayDev-27', status: 'collaborator', avatar_url: 'https://avatars.githubusercontent.com/u/279688498?v=4', is_owner: true },
-  { login: 'Mxhi-04', status: 'collaborator', avatar_url: 'https://avatars.githubusercontent.com/u/249584456?v=4' },
   { login: 'Phantom-lj', status: 'collaborator', avatar_url: 'https://avatars.githubusercontent.com/u/86778112?v=4' },
   { login: 'pratejash', status: 'collaborator', avatar_url: 'https://avatars.githubusercontent.com/u/320674383?v=4' },
   { login: 'Rashmi-builds', status: 'collaborator', avatar_url: 'https://avatars.githubusercontent.com/u/317297793?v=4' },

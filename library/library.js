@@ -19,6 +19,8 @@ const COLLECTIONS = {
   motion:            { file: 'motion-examples.json',     label: 'Motion',           short: 'Motion' },
   transitions:       { file: 'transitions.json',         label: 'Transitions',      short: 'Transition' },
   godly:             { file: 'godly.json',               label: 'Godly',            short: 'Godly' },
+  'godly-apps':      { file: 'godly-apps.json',          label: 'App screenshots',  short: 'App' },
+  'godly-logos':     { file: 'godly-logos.json',         label: 'Logos',            short: 'Logo' },
   lusion:            { file: 'lusion.json',              label: 'Lusion index',     short: 'Lusion' },
   fonts:             { file: 'envato-award-fonts.json',  label: 'Fonts',            short: 'Font' },
   'media-resources': { file: 'video-resources.json',     label: 'Resources',        short: 'Resource' },
@@ -29,6 +31,7 @@ const COLLECTIONS = {
 };
 const GROUPS = {
   sites:      { label: 'Sites',          types: ['captures', 'godly', 'lusion', 'showcases'] },
+  brand:      { label: 'Apps and logos', types: ['godly-apps', 'godly-logos'] },
   systems:    { label: 'Design systems', types: ['styles', 'design-md'] },
   components: { label: 'UI patterns',    types: ['ui-patterns', 'fluent-ui', 'framework-examples'] },
   motion:     { label: 'Motion',         types: ['transitions', 'motion'] },
@@ -186,9 +189,11 @@ function visual(item, { large = false } = {}) {
     const candidates = [c === 'transitions' && isDark() ? item.previewDark : null, item.preview, item.previewSocialCard];
     const badges = { showcases: item.category || 'Showcase', transitions: 'Transition',
       codrops: item.kind === 'article-reference' ? 'Article' : 'Demo repo', threejs: item.category,
-      motion: item.platform || 'Motion',
+      motion: item.platform || 'Motion', 'godly-apps': item.category, 'godly-logos': item.category,
       'visual-demos': item.platform };
     const className = item.previewSource === 'github-social-card' || c === 'fluent-ui' ? 'contain' :
+      c === 'godly-apps' ? 'mobile' :
+      c === 'godly-logos' ? 'center' :
       c === 'motion' ? 'demo-preview' :
         c === 'visual-demos' ? `demo-preview${item.platform === 'Apache ECharts' ? ' demo-preview--chart' : ''}` : '';
     imageVisual(v, item, candidates, { alt: `Preview of ${item.name}`, className, badge: badges[c], live: c === 'showcases' });
@@ -381,7 +386,7 @@ function openDetail(item) {
   // filmstrip: a recording with its scroll stills, or a showcase cover with its scenes
   const scenes = (Array.isArray(item.gallery) ? item.gallery : []).filter((g) => safeUrl(g.file));
   const shots = scenes.length ? scenes : checkpoints(item).map((file, i) => ({ file, label: `Scroll still ${i + 1}` }));
-  const cover = scenes.length ? { file: item.preview, label: 'Cover' } : safeUrl(item.video) ? { file: item.preview, label: 'Scroll recording', tag: 'Video' } : null;
+  const cover = scenes.length ? { file: item.preview, label: item.collection === 'godly-apps' ? 'Screenshot 1' : 'Cover' } : safeUrl(item.video) ? { file: item.preview, label: 'Scroll recording', tag: 'Video' } : null;
   const strip = $('#d-strip'), frames = shots.length < 2 ? [] : cover ? [cover, ...shots] : shots;
   strip.hidden = !frames.length;
   strip.replaceChildren(...frames.map((frame, i) => {
@@ -418,6 +423,7 @@ function openDetail(item) {
   row(dl, 'Designers', item.designers);
   row(dl, 'Styles', item.styles);
   row(dl, 'Variable axes', item.axes);
+  row(dl, 'Industries', item.industries);
   row(dl, 'Icon set', item.set);
   row(dl, 'Theme', item.theme);
   row(dl, 'Category', item.category || item.section);
@@ -442,6 +448,7 @@ function openDetail(item) {
   const links = $('#d-links');
   const more = (text, url) => { if (safeUrl(url)) links.append(link(text, url, 'btn btn--sm')); };
   links.replaceChildren(link('Open original', item.url, 'btn btn--sm'));
+  more('App Store', item.appStore);
   more('Remix', item.remix);
   if (item.demo !== item.url) more('Live demo', item.demo);
   more('Play preview', item.previewVideo);

@@ -179,7 +179,7 @@ def build_godly():
         sec[x["section"]].append(x)
     out = header("Godly inspiration", "⚡", "Hand-picked websites, hero / CTA / footer sections, design tools and resources curated on godly.design.", "https://godly.design/", col, len(items) - len(sec["templates"]))
     out += ATTR.format(src="../../SOURCES.md", csv="../../data/sources.csv")
-    names = {"websites": "🌐 Websites", "hero": "🦸 Hero sections", "cta": "👉 Call-to-action sections", "footer": "🦶 Footer sections", "tools": "🛠️ Design & AI tools", "resources": "📚 Design resources"}
+    names = {"websites": "🌐 Websites", "hero": "🦸 Hero sections", "cta": "👉 Call-to-action sections", "footer": "🦶 Footer sections", "sections": "🧱 More page sections", "tools": "🛠️ Design & AI tools", "resources": "📚 Design resources"}
     out += "**Jump to:** " + " · ".join(f"[{names[k][2:].strip()}](#{slug(names[k][2:].strip())})" for k in names) + " · [Templates →](../../templates/godly-templates/)\n\n"
     for k, title in names.items():
         rows = sec[k]
@@ -204,7 +204,7 @@ def build_godly():
         out += f"| {i} | [{esc(x['name'])}]({x['url']}) | {x['category'] or '—'} | {esc(x['description'])} |\n"
         track(tfn, x["name"], x["url"], x["source"], col)
     write(tfn, out)
-    return [(fn, len(items) - len(t), ["https://godly.design/", "https://godly.design/websites", "https://godly.design/hero", "https://godly.design/cta", "https://godly.design/footer", "https://godly.design/tools", "https://godly.design/resources"]),
+    return [(fn, len(items) - len(t), ["https://godly.design/", "https://godly.design/websites", "https://godly.design/hero", "https://godly.design/cta", "https://godly.design/footer", "https://godly.design/sections", "https://godly.design/tools", "https://godly.design/resources"]),
             (tfn, len(t), ["https://godly.design/templates", "https://godly.design/sitemap.xml"])]
 
 
@@ -250,7 +250,7 @@ def build_sources(entries):
     out += "| [styles.refero.design](https://styles.refero.design/) | Brand palettes, typefaces, style pages | Links + factual color/font data; DESIGN.md files stay on Refero |\n"
     out += "| [motion.dev](https://motion.dev/) | Examples + UI components | Motion library is MIT; example pages © Motion |\n"
     out += "| [transitions.dev](https://transitions.dev/) | Transition library | Links only (custom license); our own versions live in `animations/snippets/` |\n"
-    out += "| [godly.design](https://godly.design/) | Websites, sections, templates, tools, resources | Links only; designs © their owners |\n"
+    out += "| [godly.design](https://godly.design/) | Websites, sections, templates, tools, resources, app screenshots and logos | Links only; images stay on Godly's servers and designs, apps and logos © their owners |\n"
     out += "| [elements.envato.com/fonts/awards](https://elements.envato.com/fonts/awards) | Premium award fonts | Names + links only; fonts need an Envato licence |\n"
     out += "| [Codrops](https://tympanus.net/codrops/tag/webgl/) / [official demos](https://github.com/codrops) | WebGL article links and creative demo repository metadata | AI crawl restriction respected; licences vary by demo repository |\n"
     out += "| [Google Fonts](https://fonts.google.com/) | Open-source font families with designers, styles and axes | Metadata only; each family keeps its own open licence |\n"
@@ -286,7 +286,9 @@ if __name__ == "__main__":
                             ("fluent-ui.json", "data/fluent-ui.json"),
                             ("webdx-baseline.json", "data/webdx-baseline.json"),
                             ("mdn-compat.json", "data/mdn-compat.json"),
-                            ("visual-demos.json", "data/visual-demos.json")]:
+                            ("visual-demos.json", "data/visual-demos.json"),
+                            ("godly-apps.json", "data/godly-apps.json"),
+                            ("godly-logos.json", "data/godly-logos.json")]:
         path = DATA / filename
         if path.exists():
             dataset = json.loads(path.read_text())

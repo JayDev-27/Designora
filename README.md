@@ -8,7 +8,7 @@
 
 <h3>Start from work you admire.</h3>
 
-<p>An open library of <b><!-- total:start -->29,045<!-- total:end --></b> design references for people and their coding agents.<br>Find one, save it with a reason, and turn it into a brief you can build from.</p>
+<p>An open library of <b><!-- total:start -->31,264<!-- total:end --></b> design references for people and their coding agents.<br>Find one, save it with a reason, and turn it into a brief you can build from.</p>
 
 <p>
   <a href="https://designora-library.vercel.app"><img src="https://img.shields.io/badge/Open_the_website-1769ff?style=for-the-badge" alt="Open the website"></a>
@@ -58,7 +58,9 @@ Each entry links to its original and to the page where it was found.
 |:--|--:|:--|
 | **Sites and showcases** | | |
 | [Captured pages: screenshots, recordings and layout facts](docs/reference-library/) | 94 | [Lusion](https://lusion.co/) and brands found through [Refero](https://styles.refero.design/) |
-| [Websites, sections, tools and templates](inspiration/godly/) | 597 | [Godly](https://godly.design/) |
+| [Websites, sections, tools and templates](inspiration/godly/) | 796 | [Godly](https://godly.design/) |
+| [Mobile app screenshots](data/godly-apps.json) | 834 | [Godly](https://godly.design/apps) |
+| [Logos, wordmarks and symbols](data/godly-logos.json) | 1,186 | [Godly](https://godly.design/logos) |
 | [3D case studies and labs](inspiration/lusion/) | 36 | [Lusion](https://lusion.co/projects) |
 | [Showcases with build prompts](inspiration/showcases/) | 4 | Creators' repositories |
 | **Design systems and UI** | | |

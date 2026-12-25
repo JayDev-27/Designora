@@ -14,6 +14,8 @@ COLLECTIONS = {
     "motion": "motion-examples.json",
     "transitions": "transitions.json",
     "godly": "godly.json",
+    "godly-apps": "godly-apps.json",
+    "godly-logos": "godly-logos.json",
     "fonts": "envato-award-fonts.json",
     "codrops": "codrops-webgl.json",
     "design-md": "design-md.json",

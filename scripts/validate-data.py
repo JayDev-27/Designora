@@ -25,6 +25,8 @@ FILES = [
     "envato-award-fonts.json",
     "motion-examples.json",
     "godly.json",
+    "godly-apps.json",
+    "godly-logos.json",
     "transitions.json",
     "lusion.json",
     "landing-pages.json",

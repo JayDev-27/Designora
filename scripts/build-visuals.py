@@ -71,6 +71,8 @@ for filename, label, source, color in [
     ("fluent-ui.json", "Storybook examples", "Microsoft Fluent UI", "#8ab4ff"),
     ("webdx-baseline.json", "Baseline features", "W3C WebDX", "#4ade80"),
     ("mdn-compat.json", "Browser compatibility", "MDN Web Docs", "#818cf8"),
+    ("godly-apps.json", "App screenshots", "godly.design", "#fde047"),
+    ("godly-logos.json", "Logos", "godly.design", "#fdba74"),
     ("visual-demos.json", "Visual demos", "Published galleries", "#22d3ee"),
 ]:
     if (ROOT / "data" / filename).exists():

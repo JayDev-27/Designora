@@ -4,7 +4,7 @@
 
 Website templates (mostly Framer) featured on godly.design — portfolios, SaaS, agency and e-commerce starters.
 
-<sub><b>163</b> entries · collected <b>2026-11-12</b> from <a href="https://godly.design/templates">https://godly.design/templates</a> · <a href="../../README.md">← Back to library</a></sub>
+<sub><b>163</b> entries · collected <b>2026-12-26</b> from <a href="https://godly.design/templates">https://godly.design/templates</a> · <a href="../../README.md">← Back to library</a></sub>
 
 </div>
 

@@ -4,14 +4,14 @@
 
 Hand-picked websites, hero / CTA / footer sections, design tools and resources curated on godly.design.
 
-<sub><b>434</b> entries · collected <b>2026-11-12</b> from <a href="https://godly.design/">https://godly.design/</a> · <a href="../../README.md">← Back to library</a></sub>
+<sub><b>633</b> entries · collected <b>2026-12-26</b> from <a href="https://godly.design/">https://godly.design/</a> · <a href="../../README.md">← Back to library</a></sub>
 
 </div>
 
 > [!NOTE]
 > This is a **curated index of links**. Everything listed belongs to its original creators; open the link to view, license or buy it. The exact page every entry was taken from is logged in [SOURCES.md](../../SOURCES.md) and [data/sources.csv](../../data/sources.csv).
 
-**Jump to:** [Websites](#websites) · [Hero sections](#hero-sections) · [Call-to-action sections](#call-to-action-sections) · [Footer sections](#footer-sections) · [Design & AI tools](#design-ai-tools) · [Design resources](#design-resources) · [Templates →](../../templates/godly-templates/)
+**Jump to:** [Websites](#websites) · [Hero sections](#hero-sections) · [Call-to-action sections](#call-to-action-sections) · [Footer sections](#footer-sections) · [More page sections](#more-page-sections) · [Design & AI tools](#design-ai-tools) · [Design resources](#design-resources) · [Templates →](../../templates/godly-templates/)
 
 ## 🌐 Websites
 
@@ -130,6 +130,21 @@ Hand-picked websites, hero / CTA / footer sections, design tools and resources c
 | [Teak](https://godly.design/website/teak#footer) | Teak is a CRM platform focused on retention strategies for free-to-play mobile games. Learn how top grossing F2P games use Teak’s powerful… |
 | [Melius](https://godly.design/website/melius#footer) | The creative canvas for agents. Describe what you want; Mel routes the right model, runs the workflow, and shows you every prompt — so you… |
 
+## 🧱 More page sections
+
+| Name | Description |
+|:--|:--|
+| [AI Code Reviews](https://godly.design/website/coderabbit#feature) | Feature section of coderabbit.ai |
+| [Lightspark](https://godly.design/website/lightspark#testimonial) | Testimonial section of lightspark.com |
+| [Pryzm](https://godly.design/website/pryzm#faq) | FAQ section of pryzm.design |
+| [Cofounder](https://godly.design/website/cofounder#feature) | Feature section of cofounder.co |
+| [Vessa](https://godly.design/website/vessa#faq) | FAQ section of vessa.design |
+| [Teak](https://godly.design/website/teak#testimonial) | Testimonial section of teak.io |
+| [AI Code Reviews](https://godly.design/website/coderabbit#testimonial) | Testimonial section of coderabbit.ai |
+| [Vessa](https://godly.design/website/vessa#pricing) | Pricing section of vessa.design |
+| [Agentwork](https://godly.design/website/agentwork#faq) | FAQ section of agentwork.com |
+| [Teak](https://godly.design/website/teak#feature) | Feature section of teak.io |
+
 ## 🛠️ Design & AI tools
 
 | Name | Type | Description |
@@ -147,13 +162,17 @@ Hand-picked websites, hero / CTA / footer sections, design tools and resources c
 | [Magic Patterns](https://www.magicpatterns.com/) | AI | Transform prompts into polished UI components—seamlessly export to code or Figma for effortless prototyping and development. |
 | [Midjourney](https://www.midjourney.com/) | AI | Transform abstract ideas into hyper-realistic concept visuals with AI-driven precision and narrative depth |
 | [Otter](https://otter.ai/) | AI | Precision AI transcription with speaker separation for seamless, context-rich meeting and interview insights |
+| [Postiz](https://postiz.pro/godly-design) | AI | Open-source social media scheduling and AI-powered publishing platform. |
 | [Recraft](https://www.recraft.ai/) | AI | AI-powered vector and icon creation—effortlessly craft, refine, and deploy stylized assets with precision and reuse at scale. |
 | [Relume](https://www.relume.io/) | AI | AI-driven sitemaps and wireframes—seamlessly exportable to Figma and Webflow for effortless design collaboration |
 | [Replit](https://replit.com/) | AI | Build, prototype, and deploy full-stack apps in-browser with AI-driven simplicity |
 | [v0](https://v0.app/) | AI | Instantly prototype React interfaces with AI—shadcn/ui and Tailwind powered for rapid, polished development |
+| [Viktor](https://ref.viktor.com/godly-design) | AI | The AI employee for your team living in Slack and Teams, connecting to 9,800+ tools. |
 | [Visily](https://www.visily.ai/) | AI | Transform raw ideas into polished, editable wireframes effortlessly with AI-driven precision |
 | [Vizcom](https://vizcom.com/) | AI | Transform abstract concepts into polished, production-ready visuals with AI-driven precision for designers and engineers |
+| [VoiceOS](https://voiceos.com/r) | AI | Voice-to-text AI that turns natural speech into polished writing instantly across all apps. |
 | [Writer](https://writer.com/) | AI | Precision brand consistency for scalable, unified creative output |
+| [ShadcnSpace](https://shadcnspace.com/) | All | The best tools and software curated for designers, creative technologists, and engineers. |
 | [Abstract](https://www.abstract.com/) | Design Tools | Collaborative design evolution—seamlessly version, review, and refine Sketch files with precision and clarity |
 | [Adobe XD](https://www.adobe.com/uk/products/xd.html) | Design Tools | Seamless UI/UX design, prototyping, and collaboration in one unified creative ecosystem |
 | [CleanShot X](https://cleanshot.com/) | Design Tools | Precision-crafted screenshots and recordings for polished, professional storytelling |
@@ -173,6 +192,95 @@ Hand-picked websites, hero / CTA / footer sections, design tools and resources c
 | [Sketch](https://www.sketch.com/) | Design Tools | Sketch: The intuitive, native design tool that empowers UX/UI designers with precision, collaboration, and innovation |
 | [UserTesting](https://www.usertesting.com/) | Design Tools | Empower real usability insights with human-centric testing at scale |
 | [Zeplin](https://zeplin.io/) | Design Tools | Seamless handoff: Designs, specs, and code in one unified workspace |
+| [Adobe Creative Cloud Pro](https://www.adobe.com/products/special-offers.html) | Design apps | The essential suite of industry-standard creative desktop apps and services. |
+| [Bimg AI](https://bimg.ai/black-friday) | Design apps | AI image and video generator for product and campaign visuals. |
+| [Cap](https://cap.so/pricing) | Design apps | Lightweight open-source screen recorder and instant sharing tool as a Loom alternative. |
+| [CleanShot](https://cleanshot.com/pricing) | Design apps | Premier macOS screenshot and screen recording application with built-in cloud sharing. |
+| [Clip Studio Paint](https://www.clipstudio.net/en/purchase/) | Design apps | Standard illustration, comic creation, and 2D frame-by-frame animation software. |
+| [CorelDRAW Graphics Suite](https://www.coreldraw.com/en/special-offers/) | Design apps | Professional vector illustration, layout, photo editing, and typography software. |
+| [Kittl](https://www.kittl.com/blogs/black-friday-2026-our-biggest-deal-yet/) | Design apps | Browser-based graphic design tool with advanced typography, layouts, and AI generation. |
+| [Linger](https://withlinger.com/black-friday/) | Design apps | Local-first Mac app for saving design references and notes. |
+| [LogoGoGo](https://logogogo.app/pricing) | Design apps | Turns one SVG logo into color versions and a client portal. |
+| [LottieGo](https://lottiego.com/black-friday) | Design apps | Mac app that shrinks Lottie files and exports video locally. |
+| [OpenArt](https://openart.ai/pricing) | Design apps | AI image and video platform with 100+ creative models. |
+| [Rindraw](https://rindraw.com/black-friday-2026/) | Design apps | Drawing and painting app for iPad, iPhone, and Mac. |
+| [Shotbase](https://shotbase.com/) | Design apps | AI-powered macOS screen capture organizer that catalogs and transcribes screen recordings. |
+| [TypeUI](https://typeui.sh/) | Design apps | AI design inspiration, typography prompts, and visitor conversion tracking platform. |
+| [Vector Ink](https://vectorink.io/black-friday) | Design apps | Browser SVG editor and vector design tool. |
+| [Greyscalegorilla](https://greyscalegorilla.com/pricing/) | Design apps / 3D | Cinema 4D plugins, 3D materials, models, and HDRIs. |
+| [AI Fiesta](https://aifiesta.ai/) | Design apps / AI | One workspace to access and compare many AI models. |
+| [Aymo AI](https://aymo.ai/blog/black-friday-deals-on-ai-tools) | Design apps / AI | Multi-model generative AI workspace combining smart chat, image creation, and writing tools. |
+| [Clico](https://tryclico.com/) | Design apps / AI | AI content studio tailored for rapid visual asset drafting, copywriting, and media production. |
+| [Diagramly](https://diagramly.ai/pricing) | Design apps / AI | AI diagram generator from text, screenshots, and whiteboard photos. |
+| [Krumzi](https://www.krumzi.com/pricing) | Design apps / AI | AI tool for editable flyers, social posts, carousels, and video. |
+| [Magica](https://magica.com/pricing) | Design apps / AI | Generative AI creative suite for synthesizing images, videos, and multi-modal concepts. |
+| [Poppy AI](https://getpoppy.ai/) | Design apps / AI | Visual infinite canvas for orchestrating AI generation, research notes, and creative thought. |
+| [Atmos](https://atmos.style/black-friday) | Design apps / color systems | Modern color palette generator and contrast auditor for digital design systems. |
+| [aescripts + aeplugins](https://aescripts.com/) | Design apps / motion | After Effects, Premiere, and film plugins and scripts. |
+| [DxO](https://www.dxo.com/) | Design apps / photo | Optics-calibrated RAW processing, denoising, and chromatic aberration correction software. |
+| [Luminar](https://skylum.com/pricing) | Design apps / photo | AI photo editing software with sky replacement, portrait retouching, and RAW tools. |
+| [ON1 Photo RAW 2027](https://www.on1.com/landing/black-friday/) | Design apps / photo | All-in-one professional RAW photo editor, HDR merger, and asset organizer. |
+| [Topaz Labs](https://www.topazlabs.com/sale) | Design apps / photo | AI video and image quality enhancement software with neural upscaling and noise reduction. |
+| [MightyShare](https://mightyshare.io/pricing) | Design apps / social images | Dynamic social share and Open Graph image generation API for web applications. |
+| [Cutfac](https://cutfac.com/pricing) | Design apps / video | Mac app that uses a coding agent to make product videos. |
+| [VEED](https://www.veed.io/tools/black-friday) | Design apps / video | Online video editing, subtitles generator, and screen recording studio. |
+| [HDRI Hub](https://www.hdri-hub.com/shop/hdri) | Design assets / 3D | High-res HDRI skies and lights for 3D and arch-viz. |
+| [ThreeDee](https://www.threedee.design/black-friday/) | Design assets / 3D | Stylized rigged 3D characters, models, and modular packs. |
+| [Backpack for Laravel](https://backpackforlaravel.com/black-friday) | Dev tools | Laravel admin panel with CRUD, add-ons, and Figma templates. |
+| [Context.dev](https://context.dev/) | Dev tools | Developer APIs for web scraping, intelligent crawling, and LLM-ready structured data extraction. |
+| [Firecrawl](https://www.firecrawl.dev/pricing) | Dev tools | High-speed web scraper and crawler that turns any website into clean markdown for AI agents. |
+| [FormBold](https://formbold.com/pricing) | Dev tools | Form backend that sends submissions to email, Slack, or Notion. |
+| [Genymotion SaaS Unlimited](https://www.genymotion.com/blog/black-friday-offer-2026/) | Dev tools | Cloud-based virtual Android device emulator for automated QA and app testing. |
+| [GitKraken Pro](https://www.gitkraken.com/black-friday-2026) | Dev tools | Intuitive visual Git GUI client, merge conflict resolver, and workspace management tool. |
+| [JuxtaCode](https://juxtacode.app/) | Dev tools | Native macOS visual Git diff tool, branch comparison, and 3-way merge resolver. |
+| [Laravel Herd](https://herd.laravel.com/) | Dev tools | Native PHP and Laravel local development environment for Mac and Windows. |
+| [n8n](https://n8n.io/pricing) | Dev tools | Self-hostable workflow automation and node-based AI integration platform. |
+| [PixelVault](https://pixelvault.dev/blackfriday/) | Dev tools | Scalable image hosting, optimization, and edge CDN platform tailored for developers. |
+| [Proxyman](https://proxyman.com/pricing) | Dev tools | High-performance native macOS HTTP debugging proxy with SSL traffic inspection. |
+| [RunJS](https://runjs.app/buy) | Dev tools | Desktop JavaScript and TypeScript scratchpad with instant evaluation. |
+| [ShipRust](https://shiprust.com/) | Dev tools | Rust SaaS starter with auth, payments, analytics, and AI tooling. |
+| [TablePlus](https://tableplus.com/pricing) | Dev tools | Modern, native visual database management client for macOS, Windows, and Linux. |
+| [Tower](https://www.git-tower.com/pricing) | Dev tools | Powerful, streamlined desktop Git client for macOS and Windows developer workflows. |
+| [WP Rocket](https://wp-rocket.me/black-friday-2026/) | Dev tools / WordPress | Leading WordPress caching and performance optimization plugin. |
+| [Vultr](https://www.vultr.com/) | Dev tools / hosting | High-performance cloud compute, GPU infrastructure, and scalable block storage. |
+| [Wasmer](https://wasmer.io/pricing) | Dev tools / hosting | WebAssembly runtime and cloud platform for deploying server-side containers anywhere. |
+| [Dirstarter](https://dirstarter.com/) | Dev tools / templates | Next.js directory template with payments, SEO, and an MCP server. |
+| [MkSaaS](https://mksaas.com/) | Dev tools / templates | Next.js starter with authentication, billing, and AI features. |
+| [SoarStarter](https://soarstarter.com/) | Dev tools / templates | Starter kits for web, mobile, and desktop with auth and payments. |
+| [TanStarter](https://tanstarter.dev/) | Dev tools / templates | TanStack Start SaaS boilerplate for Cloudflare Workers. |
+| [Insert Frame](https://insertframe.io/blog/best-framer-black-friday-deals-2026) | Framer plugins | Framer plugins for Shopify, forms, CMS, video, and maps. |
+| [Thenty](https://thenty.io/pricing) | Framer plugins | Framer plugin for member accounts, gated content, and payments. |
+| [Bluehost](https://www.bluehost.com/hosting/shared) | Hosting | WordPress and shared web hosting with a free domain. |
+| [ChemiCloud](https://chemicloud.com/black-friday-web-hosting-deals) | Hosting | Web and WordPress hosting with LiteSpeed and free migration. |
+| [Cloudways](https://www.cloudways.com/en/) | Hosting | Managed multi-cloud hosting on DigitalOcean, AWS, and GCP with automated caching. |
+| [DreamHost](https://www.dreamhost.com/) | Hosting | Reliable web hosting, fast WordPress installations, and custom domain registrations. |
+| [Hosting.com](https://hosting.com/black-friday/) | Hosting | High-availability web hosting platform with NVMe SSDs and global CDN caching. |
+| [Hostinger](https://www.hostinger.com/black-friday) | Hosting | High-speed cloud, VPS, and WordPress web hosting with integrated AI site builders. |
+| [HostPapa](https://www.hostpapa.com/deals/) | Hosting | Web, WordPress, and website-builder hosting. |
+| [Kinsta](https://kinsta.com/black-friday/) | Hosting | Premium managed WordPress and cloud hosting powered by Google Cloud Platform. |
+| [Namecheap](https://www.namecheap.com/domain-web-hosting-ssl-deals/black-friday/) | Hosting | Affordable domain registrar, shared web hosting, and SSL certificate provider. |
+| [OVHcloud](https://us.ovhcloud.com/deals/) | Hosting | Cloud, VPS, and dedicated server hosting. |
+| [SiteGround](https://www.siteground.com/web-hosting.htm) | Hosting | Managed web and WordPress hosting. |
+| [Static.app](https://static.app/black-friday) | Hosting | Static website hosting with custom domains and SSL. |
+| [FlyWP](https://flywp.com/black-friday-deals/) | Hosting / WordPress | Control panel for managing WordPress sites and servers. |
+| [dochost](https://dochost.io/) | Hosting / dev tools | Hosts HTML and Markdown pages with shareable links for AI workflows. |
+| [JetBrains](https://blog.jetbrains.com/blog/2026/11/25/black-friday-2026/) | IDEs | Professional developer IDEs and tools for software teams and developers. |
+| [Divi (Elegant Themes)](https://www.elegantthemes.com/black-friday-2026/) | No-code / WordPress site builders | Visual drag-and-drop WordPress website builder and theme ecosystem. |
+| [Brizy](https://www.brizy.io/black-friday) | No-code / site builders | No-code website and high-converting landing page visual builder. |
+| [Control](https://cntrl.site/black-friday-2026) | No-code / site builders | Freehand website builder for designers, with hosting and a design canvas. |
+| [Durable](https://durable.com/pricing) | No-code / site builders | Instant AI website generator with integrated CRM, invoicing, and marketing tools. |
+| [Elementor](https://elementor.com/blog/black-friday-2026/) | No-code / site builders | Leading visual drag-and-drop website builder for WordPress creators and agencies. |
+| [Framer](https://www.framer.com/black-friday) | No-code / site builders | BLACKFRIDAY26Copied!FFramerNo-code / site buildersInteractive visual website builder with CMS, built-in hosting, and freeform canvas. |
+| [Liite](https://liite.co/lifetime) | No-code / site builders | Visual, code, and AI website builder with a lifetime Pro bundle. |
+| [Meku](https://meku.dev/pricing) | No-code / site builders | AI builder that turns prompts or Figma into web apps. |
+| [Replo](https://www.replo.app/pricing) | No-code / site builders | High-converting Shopify landing page builder with pre-built components and analytics. |
+| [Runable](https://runable.com/pricing) | No-code / site builders | Autonomous AI design and development agent that crafts functional websites and content. |
+| [Sitely](https://sitely.app/blog/black-friday-2026.html) | No-code / site builders | Intuitive free-form visual website builder and canvas design tool for Mac and iPad. |
+| [Siter.io](https://siter.io/black-friday) | No-code / site builders | No-code visual website builder with complete free-form design freedom on canvas. |
+| [ZipWP](https://zipwp.com/black-friday/) | No-code / site builders | AI website builder for rapid, full-site WordPress creation. |
+| [ElevenLabs](https://elevenlabs.io/black-friday-promo) | SaaS / AI creative tools | Realistic AI voice cloning, text-to-speech, and generative audio technology. |
+| [TweakTick](https://tweaktick.com/founding) | SaaS for designers | Client feedback and approval tool for websites, images, PDFs, and video. |
+| [AppSumo](https://appsumo.com/collections/black-friday/) | SaaS marketplace | Leading marketplace for lifetime software deals and discounted SaaS tools for founders. |
 
 ## 📚 Design resources
 
@@ -195,9 +303,12 @@ Hand-picked websites, hero / CTA / footer sections, design tools and resources c
 | [WAVE](https://wave.webaim.org/) | Accessibility | Instant, actionable accessibility audits for seamless, compliant web design—no dev environment needed. |
 | [WebAIM Contrast Checker](https://webaim.org/resources/contrastchecker/) | Accessibility | Precision accessibility validation with WebAIM’s trusted contrast checker for designers and developers |
 | [Who Can Use](https://whocanuse.com/) | Accessibility | Empower designers with precise, human-centric accessibility insights—test color contrast for real-world visual impairments and situational… |
+| [SaaSBold](https://saasbold.com/pricing) | Boilerplates & starter kits | Next.js SaaS boilerplate with auth, payments, and admin dashboards. |
+| [SaaSykit](https://saasykit.com/) | Boilerplates & starter kits | Production-ready Laravel starter kit and SaaS boilerplate with billing and auth. |
 | [Creativity Inc.](https://www.amazon.co.uk/Creativity-Inc-Overcoming-Unseen-Inspiration/dp/0593070097/ref=as_li_ss_tl?_encoding=UTF8&qid=1586802461&sr=8-1&linkCode=ll1&tag=kylerdesign-21&linkId=26b52fe6c2bfccfe74918eaae96effaf&language=en_GB) | Books | Unlock leadership-driven creativity for visionary teams and individual innovators |
 | [Don't Make Me Think](https://amzn.to/2xT9qIP) | Books | Master usability principles to craft intuitive, effortless digital experiences |
 | [Flow](https://www.amazon.co.uk/Flow-Psychology-Happiness-Mihaly-Csikszentmihalyi-ebook/dp/B00GO8HZIW/ref=as_li_ss_tl?dchild=1&keywords=Flow:+The+Psychology+of+Happiness&qid=1586805829&sr=8-1&linkCode=ll1&tag=kylerdesign-21&linkId=98e347e57ea21a04d426ed1c0d4a25f7&language=en_GB) | Books | Unlock deep flow states to elevate creativity, productivity, and fulfillment in design and development |
+| [Flow](https://www.amazon.co.uk/Flow-Psychology-Happiness-Mihaly-Csikszentmihalyi-ebook/dp/B00GO8HZIW/ref=as_li_ss_tl?dchild=1&keywords=Flow%3A+The+Psychology+of+Happiness&qid=1586805829&sr=8-1&linkCode=ll1&tag=kylerdesign-21&linkId=98e347e57ea21a04d426ed1c0d4a25f7&language=en_GB) | Books | Unlock deep flow states to elevate creativity, productivity, and fulfillment in design and development |
 | [Good Books](https://www.goodbooks.io/categories/design) | Books | Master design thinking with timeless, industry-defining works curated for visionary creators |
 | [Hooked](https://www.amazon.co.uk/Hooked-How-Build-Habit-Forming-Products/dp/0241184835/ref=as_li_ss_tl?_encoding=UTF8&qid=1586802810&sr=8-1&linkCode=ll1&tag=kylerdesign-21&linkId=725464c384642c38e0f75c5ef01d78a9&language=en_GB) | Books | How products are made to addictive |
 | [How to Speak Machine](https://amzn.to/2X1cIC9) | Books | A philosophical roadmap to design, humanity, and the future of intelligent systems |
@@ -205,6 +316,8 @@ Hand-picked websites, hero / CTA / footer sections, design tools and resources c
 | [The Lean Startup](https://www.amazon.co.uk/Lean-Startup-Eric-Ries/dp/0307887898/ref=as_li_ss_tl?_encoding=UTF8&qid=1586805191&sr=8-1&linkCode=ll1&tag=kylerdesign-21&linkId=85d8036533cb3e828fe034b7c7921d75&language=en_GB) | Books | Transform rapid iteration into scalable product mastery with lean principles |
 | [The Paradox of Choice](https://www.amazon.co.uk/Paradox-Choice-Why-More-Less/dp/0060005688/ref=as_li_ss_tl?_encoding=UTF8&qid=1586804948&sr=8-1&linkCode=ll1&tag=kylerdesign-21&linkId=ae5d5f8566ee61cbc88133d31aa2347e&language=en_GB) | Books | Unlock design clarity through paradox: fewer choices spark deeper creativity and sharper focus for modern designers and developers |
 | [Universal Principles of Design](https://www.amazon.co.uk/Universal-Principles-Design-Revised-Updated-ebook/dp/B00A3T5UO4/ref=as_li_ss_tl?dchild=1&keywords=universal+principles+of+design&qid=1586791464&sr=8-1&linkCode=ll1&tag=kylerdesign-21&linkId=7fdf8ecb8fa52914d1c020e97011dfa0&language=en_GB) | Books | No description |
+| [RetroSupply Co.](https://www.retrosupply.co/) | Brushes & design assets | Authentic vintage brushes, half-tones, and texture kits for Photoshop and Procreate. |
+| [True Grit Texture Supply](https://www.truegrittexturesupply.com/) | Brushes & textures | Distressed ink, grain textures, and realistic print effects for digital illustrators. |
 | [Adobe Colour](https://color.adobe.com/explore) | Color | Discover and refine thousands of premium color palettes for seamless creative inspiration and execution |
 | [Brand Colors](https://brandcolors.net/) | Color | The definitive repository for official brand color palettes, streamlining design consistency across digital and physical spaces |
 | [Color Claim](https://vanschneider.com/colors) | Color | Discover and refine premium color palettes for seamless creative workflows |
@@ -223,6 +336,32 @@ Hand-picked websites, hero / CTA / footer sections, design tools and resources c
 | [Radix Colors](https://www.radix-ui.com/colors) | Color | Precision-optimized, accessible color systems for seamless UI design and development |
 | [Realtime Colors](https://www.realtimecolors.com/) | Color | Visualize color palettes in real-world contexts before finalizing your design decisions |
 | [Sip](https://sipapp.io/) | Color | Precision color mastery for designers—organize, collaborate, and refine palettes effortlessly in one seamless Mac app. |
+| [21 Draw](https://www.21-draw.com/) | Courses | Video courses on drawing, illustration, and digital art. |
+| [Certificates.dev](https://certificates.dev/black-friday) | Courses | Official developer certification programs and practical exam prep for modern web frameworks. |
+| [Code with Mosh](https://codewithmosh.com/p/lifetime-plan) | Courses | Practical developer courses on full-stack web and mobile development. |
+| [Codecademy](https://www.codecademy.com/pricing) | Courses | Interactive coding platform with courses in web development, Python, and AI. |
+| [Coursera Plus](https://www.coursera.org/courseraplus) | Courses | Unlimited access to thousands of top university online courses, degrees, and certificates. |
+| [CSS for JavaScript Developers](https://css-for-js.dev/) | Courses | Interactive video course mastering modern CSS layout and animations. |
+| [DataCamp](https://www.datacamp.com/promo/biggest-annual-sale-26) | Courses | Interactive data and AI courses, career tracks, and certifications. |
+| [Designlab](https://designlab.com/black-friday-cyber-sale-2026) | Courses | Mentor-led online courses and UX/UI design bootcamps for creative professionals. |
+| [Flux Academy AI Web Design Collection](https://www.flux-academy.com/black-friday) | Courses | Comprehensive masterclass series on designing and launching high-converting AI-driven websites. |
+| [Frontend Mentor Pro](https://www.frontendmentor.io/pro) | Courses | Real-world frontend design challenges and portfolio builder. |
+| [GreatFrontEnd](https://www.greatfrontend.com/pricing) | Courses | Front-end engineering interview preparation platform with real-world coding challenges. |
+| [Interaction Design Foundation (IxDF)](https://ixdf.org/join) | Courses | Recognized UX design courses and certifications from industry leaders. |
+| [Kodeco](https://www.kodeco.com/subscription) | Courses | Courses and books on iOS, Android, Flutter, and AI. |
+| [LabEx](https://labex.io/pricing) | Courses | Hands-on Linux, DevOps, and cybersecurity labs in the browser. |
+| [Laracasts](https://laracasts.com/paypal) | Courses | Premier video tutorial platform for full-stack Laravel, Vue, PHP, and modern web development. |
+| [Nielsen Norman Group (NN/G) Membership](https://www.nngroup.com/contents/nng-membership/) | Courses | Self-paced UX, AI, and product-design courses from NN/G. |
+| [Piccalilli](https://piccalil.li/links/black-friday-2026-is-live/) | Courses | In-depth CSS tutorials, modern frontend guides, and resilient web design patterns. |
+| [Pluralsight](https://www.pluralsight.com/individuals/pricing) | Courses | Tech and software courses with labs and certification prep. |
+| [Scrimba](https://scrimba.com/our-pricing) | Courses | Interactive code learning platform with screencasts you can edit and run in the browser. |
+| [Supercharge Design](https://supercharge.design/black-friday) | Courses | Advanced product design courses, Figma masterclasses, and practical UI/UX training. |
+| [The Futur](https://thefutur.com/content/best-black-friday-deals-for-creatives) | Courses | Practical business, branding, and career mastery courses for modern creative professionals. |
+| [The Joy of React](https://www.joyofreact.com/) | Courses | Interactive, in-depth course on modern React from Josh Comeau. |
+| [Udemy](https://www.udemy.com/) | Courses | Global online learning marketplace with tens of thousands of developer and design courses. |
+| [Uxcel](https://uxcel.com/uxcel-bfcm-live) | Courses | Gamified UX design learning platform with interactive skill assessments and certifications. |
+| [Vue Mastery](https://www.vuemastery.com/black-friday-bundles/) | Courses | The ultimate learning resource for Vue.js developers. |
+| [Zero To Mastery](https://zerotomastery.io/ai/pricing/) | Courses | Video courses and career paths for developers and designers. |
 | [All Design Conferences](https://www.alldesignconferences.com/) | Design News | The definitive curated hub for design and front-end conferences—where inspiration meets industry connections |
 | [Another Design](https://www.anotherdesignnewsletter.com/) | Design News | Weekly curated design insights from Pablo Stanley—blending personal reflection with industry gems for creative professionals. |
 | [BetaList](https://betalist.com/) | Design News | A community of makers showcasing their startups and exchanging feedback |
@@ -269,6 +408,19 @@ Hand-picked websites, hero / CTA / footer sections, design tools and resources c
 | [Tokens Studio](https://tokens.studio/) | Design Systems | Unified design tokens in Figma—seamlessly synced to your codebase for effortless consistency |
 | [Zendesk Garden](https://garden.zendesk.com/) | Design Systems | A unified design system library for seamless, scalable Zendesk product development |
 | [zeroheight](https://zeroheight.com/) | Design Systems | ZeroHeight unifies design and code into a single, real-time design system hub for seamless collaboration and effortless implementation |
+| [Artnap Pro](https://artnap.com/pro) | Design assets | Public-domain museum art archive with high-res master file downloads. |
+| [Envato Elements](https://elements.envato.com/pricing) | Design assets | Unlimited subscription service for royalty-free stock video, audio, fonts, and graphics. |
+| [Pixelbuddha](https://pixelbuddha.net/pricing) | Design assets | Curated membership library of premium fonts, mockups, vectors, and UI design assets. |
+| [Liniqo](https://liniqo.com/pricing) | Design assets / illustrations | Hairline isometric illustration library built for AI coding tools. |
+| [Freepik (Magnific)](https://www.freepik.com/pricing) | Design assets / stock & AI | Expansive library of stock vectors, photos, and next-gen AI image upscaling tools. |
+| [Creative Market Cyber Sale](https://creativemarket.com/finds/black-friday-cyber-monday-sale) | Design assets marketplace | Independent marketplace for creative fonts, graphics, illustrations, and templates. |
+| [Ui8 All Access](https://ui8.net/sale) | Design assets marketplace | Vast marketplace of curated UI kits, design systems, illustrations, and 3D icons. |
+| [GrabUI](https://grabui.com/pricing) | Figma, Framer & Webflow templates | Tailwind CSS and Figma UI component library for building modern SaaS interfaces. |
+| [Jen Wagner Type](https://jenwagner.co/) | Fonts | Independent type foundry fonts, plus templates and mockups. |
+| [Taylor Penton](https://taylorpenton.com/pages/black-friday) | Fonts | Independent type foundry fonts, including a full-catalog bundle. |
+| [Up Up Creative](https://upupcreative.com/products/bfcm-2026-full-catalog-font-bundle) | Fonts | Independent type foundry desktop fonts in a full-catalog bundle. |
+| [Frameblox](https://www.frameblox.com/pricing) | Framer UI kits & templates | Modular Framer component library and site templates for rapid prototype builds. |
+| [Framebite](https://framebite.com/) | Framer, Webflow & Figma templates | High-converting Framer landing page templates and reusable UI blocks. |
 | [Boxicons](https://boxicons.com/) | Icons | Elegant, scalable vector icons for seamless design and development workflows |
 | [CSS.gg](https://css.gg/) | Icons | Premium open-source icons for seamless UI design, crafted in CSS, SVG, and Figma |
 | [Eva](https://akveo.github.io/eva-icons) | Icons | Eva: 480 meticulously crafted, versatile icons for effortless design and development workflows |
@@ -277,6 +429,7 @@ Hand-picked websites, hero / CTA / footer sections, design tools and resources c
 | [Heroicons](https://heroicons.dev/) | Icons | Premium, scalable icons by Tailwind’s creators—effortlessly elevate your design workflow |
 | [ICONES](https://icones.js.org/) | Icons | Unified icon library with seamless integration for modern design workflows |
 | [Iconfinder](https://www.iconfinder.com/) | Icons | Iconfinder: Premium icon marketplace for designers and developers to discover, collaborate, and elevate their visual projects effortlessly |
+| [Iconly Pro](https://iconly.pro/black-friday) | Icons | Icon library with 40,000+ flat, 3D, and animated icons. |
 | [Iconoir](https://iconoir.com/) | Icons | Precision-ready SVG icons for modern design—open-source, scalable, and effortlessly integrated across all platforms. |
 | [Icons8](https://icons8.com/icons) | Icons | Icon8: 1.5M+ cohesive, AI-powered icons for seamless design consistency |
 | [Iconscout](https://iconscout.com/) | Icons | Premium icons, illustrations, and assets—designed for creators who demand precision, speed, and limitless inspiration. |
@@ -284,7 +437,9 @@ Hand-picked websites, hero / CTA / footer sections, design tools and resources c
 | [ICONSVG](https://iconsvg.xyz/) | Icons | Precision-ready SVG icons with MIT-licensed customization for seamless brand and UI integration |
 | [Ikonate](https://ikonate.com/) | Icons | Precision-ready icons with infinite customization, built for seamless accessibility and effortless design workflows |
 | [Ionicons](https://ionicons.com/) | Icons | Elegant, scalable open-source icons for seamless design and development workflows |
+| [Jiggicons](https://jiggicons.com) | Icons | Animated SVG icons with sound, for React, Vue, and Flutter. |
 | [Line Icons](https://lineicons.com/) | Icons | Precision-crafted line icons for seamless UI innovation, trusted by global brands |
+| [Lineicons](https://lineicons.com/pricing) | Icons | Consistent vector icon system featuring thousands of essential UI symbols for developers. |
 | [Lucide](https://lucide.dev/) | Icons | Huge, consistent open-source icon set — the modern Feather |
 | [Material Icons](https://material.io/icons) | Icons | Elevate interfaces with Google’s meticulously designed, universally accessible icons |
 | [Noun Project](https://thenounproject.com/) | Icons | Unmatched icon library—curated, diverse, and built by a global community of designers |
@@ -309,6 +464,7 @@ Hand-picked websites, hero / CTA / footer sections, design tools and resources c
 | [Ouch!](https://icons8.com/ouch) | Illustrations | Elevate your projects with polished, royalty-free vector illustrations at your fingertips |
 | [Storyset](https://storyset.com/) | Illustrations | Elevate your designs with fluid, customizable illustrations—recolor, animate, and adapt effortlessly for any project. |
 | [Undraw](https://undraw.co/illustrations) | Illustrations | Premium, open-source illustrations to elevate your digital projects effortlessly |
+| [Get Illustrations](https://getillustrations.com/black-friday) | Illustrations & icons | Library of commercial vector illustrations, isometric scenes, and SVG graphics. |
 | [Awwwards](http://www.awwwards.com/) | Inspiration | Discover cutting-edge design excellence with Awwwards—celebrating innovation, creativity, and the finest digital craftsmanship globally. |
 | [Behance](https://www.behance.net/) | Inspiration | Discover and refine creative brilliance—where visionary work meets boundless inspiration |
 | [Best Website Gallery](https://bestwebsite.gallery/) | Inspiration | Curated excellence: Premium website designs for visionary creators, refined to elevate your craft |
@@ -401,6 +557,11 @@ Hand-picked websites, hero / CTA / footer sections, design tools and resources c
 | [Shots](https://shots.so/) | Mockup Tools | Instantly elevate static designs into polished, cinematic mockups and animations—effortlessly blending creativity with precision for every… |
 | [shotsnapp](https://app.shotsnapp.com/) | Mockup Tools | Elevate your app and website designs with seamless, device-ready mockup presentations |
 | [Smart Upscaler](https://icons8.com/upscaler) | Mockup Tools | AI-powered resolution enhancement for seamless, high-fidelity upscaling of images in bulk |
+| [LS Graphics](https://www.ls.graphics/) | Mockups | Ultra-realistic device mockups, branding scenes, and in-browser mockups visualizer. |
+| [Mockup Cloud](https://www.mockupcloud.com/) | Mockups | Photorealistic branding, device, and print mockups with smart object editing. |
+| [Mr.Mockup](https://mrmockup.com/) | Mockups | Photorealistic packaging, device, and stationery PSD mockups for visual branding. |
+| [Textmock](https://textmock.com/pricing) | Mockups | Web and Mac app for iMessage-style conversation mockups. |
+| [Yellow Images](https://www.yellowimages.com/) | Mockups | High-resolution 3D object and product packaging mockups with customizable layers. |
 | [Design Better Podcast](https://www.designbetter.co/podcast) | Podcasts | Elevate your design leadership with exclusive insights from industry visionaries |
 | [Design Blind Date](http://www.designblinddate.com/) | Podcasts | Explore groundbreaking design insights with exclusive, high-level conversations from global industry leaders |
 | [Design Life](https://www.designlife.fm/) | Podcasts | Insightful conversations for designers and developers navigating creative side projects alongside demanding careers |
@@ -451,6 +612,23 @@ Hand-picked websites, hero / CTA / footer sections, design tools and resources c
 | [Remove Background](https://www.remove.bg/) | Stock Photos | AI-powered, high-fidelity background removal and generator for seamless creative workflows |
 | [Unsplash](https://unsplash.com/) | Stock Photos | Unsplash: High-resolution, royalty-free visuals curated by global creators for designers, developers, and creatives. |
 | [UserStock](https://userstock.io/) | Stock Photos | Diverse, high-quality user avatars for seamless UI design—tailored to every demographic and style preference. |
+| [Lexington Themes](https://lexingtonthemes.com/pricing) | Templates | Astro and Tailwind theme library with lifetime updates. |
+| [TailTemplates](https://tailtemplates.com/) | Templates | Professionally crafted Tailwind CSS website templates and production-ready layouts. |
+| [TailThemes](https://tailthemes.com/) | Templates | Tailwind CSS themes and templates for React and HTML. |
+| [FramerGeeks](https://framergeeks.com/black-friday-waitlist) | Templates / Framer | Framer templates, plugins, and components for client and personal sites. |
+| [Framespark](https://framespark.io/templates) | Templates / Framer | Framer templates, blocks, and components with lifetime updates. |
+| [Topshelf](https://frameship.io/topshelf) | Templates / Framer | Framer Shopify e-commerce template with a full store layout. |
+| [Pixels71](https://pixels71.com/pricing) | Templates / Framer & Figma | Website templates for Framer, Next.js, and Astro, plus Figma files. |
+| [Cruip](https://cruip.com/unlimited-access) | Templates / Tailwind | Production-ready Tailwind CSS landing page templates for modern SaaS startups. |
+| [Quix Studio](https://www.quixstudio.net/pricing) | Templates / Webflow & Framer | High-end Webflow and Framer templates for creative agencies and SaaS. |
+| [Astra](https://wpastra.com/pricing/) | Templates / WordPress themes | Highly customizable, lightweight WordPress theme for creators and agencies. |
+| [GeneratePress](https://generatepress.com/pricing/) | Templates / WordPress themes | Lightweight, ultra-fast WordPress theme and site framework. |
+| [Buildkit for Astro](https://pixelcave.com/black-friday-2026) | Templates and UI kits | Astro design system with blocks, themes, and AI editor skills. |
+| [CozyCommerce](https://cozycommerce.dev/pricing) | Templates and UI kits | Full-stack Next.js eCommerce boilerplate with payments and CMS. |
+| [Next.js Templates All-Access](https://nextjstemplates.com/all-access) | Templates and UI kits | Lifetime pass to premium Next.js templates, starters, and boilerplates. |
+| [NextMerce](https://nextmerce.com/pricing) | Templates and UI kits | Next.js and Sanity eCommerce boilerplate for online stores. |
+| [OrdainIT](https://ordainit.com/website-templates-sale/) | Templates and UI kits | WordPress, HTML, React/Next.js, and Figma website template bundles. |
+| [Skillsaint](https://skillsaint.com/pricing) | Templates and UI kits | Next.js and Sanity LMS boilerplate for course and training sites. |
 | [Adobe Fonts](https://fonts.adobe.com/) | Typography | Unlock premium typography with Adobe Fonts—curated foundries, endless creative possibilities, and seamless global access for designers and… |
 | [Font Fabric](https://www.fontfabric.com/free-fonts) | Typography | Precision typography craftsmanship for designers who elevate every word with bespoke elegance and boundless creativity. |
 | [Font Squirrel](https://www.fontsquirrel.com/) | Typography | Premium-quality free fonts, meticulously vetted for designers and developers worldwide |
@@ -468,6 +646,32 @@ Hand-picked websites, hero / CTA / footer sections, design tools and resources c
 | [Typewolf](https://www.typewolf.com/) | Typography | Precision typography pairing for effortless, impactful design cohesion |
 | [Typo/graphic](https://www.typographicposters.com/) | Typography | Connect to different cultures through poster design |
 | [Wakamai Fondue](https://wakamaifondue.com/) | Typography | Unleash typographic potential with interactive, font-driven design exploration |
+| [Flowbite Pro + TypeUI Creative](https://flowbite.com/black-friday/) | UI kits | Comprehensive Tailwind UI components library, Figma design system, and AI design tool. |
+| [HextaUI Pro](https://hextaui.com/pricing) | UI kits | shadcn/ui blocks for AI chat, settings, and commerce interfaces. |
+| [NateUI](https://nateui.com/pricing) | UI kits | Modern Tailwind CSS UI component kit and templates for web apps. |
+| [ReUI](https://reui.io/pricing) | UI kits | shadcn/ui blocks, icons, and templates for React projects. |
+| [TailGrids All-Access](https://tailgrids.com/pricing) | UI kits | Over 600 Tailwind CSS UI components, sections, and landing page blocks. |
+| [Tailkit](https://tailkit.com/) | UI kits | Modern Tailwind CSS UI component kit, accessible layouts, and design templates. |
+| [Craftwork Lifetime Pro](https://craftwork.design/black-friday) | UI kits & design assets | All-inclusive design asset subscription with UI kits, fonts, 3D packs, and templates. |
+| [AdminKit PRO](https://adminkit.io/pricing/) | UI kits & templates | Admin dashboard templates and UI kits for HTML, React, and Next.js. |
+| [CodedThemes](https://codedthemes.com/) | UI kits & templates | Admin dashboard templates and UI kits for web apps. |
+| [Creative Tim Ultimate AI Stack](https://www.creative-tim.com/ui/black-friday-2026) | UI kits & templates | UI kits, templates, and an AI app-builder bundle for designers and developers. |
+| [NextAdmin](https://nextadmin.co/pricing) | UI kits & templates | Next.js admin dashboard templates with Figma source files. |
+| [ThemeSelection](https://themeselection.com/) | UI kits & templates | Admin dashboards, UI kits, and SaaS boilerplates for modern frameworks. |
+| [UIdeck All-Access](https://uideck.com/all-access) | UI kits & templates | Collection of responsive Tailwind CSS and HTML landing page templates and UI kits. |
+| [Clonify](https://clonify.io/pricing) | UI kits / Figma & Framer | UI library of sections and templates for Figma and Framer. |
+| [BYQ Supply](https://www.byq.supply/legal/black-friday-2026) | UI kits / Figma & Framer templates | Authentic vintage graphic assets, weathered textures, and retro design tools. |
+| [Obra shadcn/ui Pro](https://shadcn.obra.studio/blog/black-friday-2026) | UI kits / Figma & React | Figma design system and copy-paste React components crafted for shadcn/ui. |
+| [shadcncraft](https://shadcncraft.com/blog/black-friday-2026) | UI kits / Figma & React | Production-ready shadcn/ui blocks and design kits for Figma and React applications. |
+| [ShadcnStore](https://shadcnstore.com/pricing) | UI kits / Figma & React | Curated shadcn/ui templates, themes, and blocks for React and Next.js. |
+| [Untitled UI](https://www.untitledui.com/pricing) | UI kits / Figma & React | Largest Figma UI kit and design system in the world, with React components. |
+| [Pagifye](https://pagifye.com/pricing) | UI kits / Figma, Framer & Webflow | Shopify page builder app for designing custom high-converting e-commerce stores. |
+| [CoreUI](https://coreui.io/pricing/) | UI kits / admin templates | Open-source admin dashboard template and UI library for Bootstrap and React. |
+| [TailAdmin](https://tailadmin.com/pricing) | UI kits / admin templates | Customizable Tailwind CSS admin dashboard templates with dark mode and React/Vue support. |
+| [Shadcn.io](https://www.shadcn.io/pricing) | UI kits / shadcn | Curated registry of community-crafted shadcn/ui components, templates, and animations. |
+| [shadcnblocks](https://www.shadcnblocks.com/pricing) | UI kits / shadcn | Clean, modular UI blocks and pre-designed landing sections built with shadcn/ui. |
+| [Shadcn Studio](https://shadcnstudio.com/pricing) | UI kits / shadcn components | Customizable shadcn/ui building blocks, component libraries, and Figma design kits. |
+| [TNCFlow](https://tncflow.com/black-friday-website-template-deals-2026/) | Webflow, Framer & Figma templates | Modular Webflow template library and component system for client websites. |
 | [Excalidraw](https://excalidraw.com/) | Wireframing | A fluid, collaborative whiteboard tool for rapid ideation and precise wireframing, blending hand-drawn authenticity with digital precision |
 | [FigJam](https://www.figma.com/figjam/) | Wireframing | Collaborative whiteboarding for seamless workflows, workshops, and early product structure—unified in Figma’s FigJam |
 | [Gridzzly](http://gridzzly.com/) | Wireframing | Precision grid design at your fingertips—custom layouts in millimeters or inches, effortlessly refined for every creative workflow. |
