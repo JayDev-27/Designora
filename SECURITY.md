@@ -15,7 +15,7 @@ A maintainer will reply in the report, work on a fix with you, and credit you wh
 
 ## Supported versions
 
-Only the latest `main` branch and the live website at [frontendlibrary.vercel.app](https://frontendlibrary.vercel.app) receive fixes. If you use a local copy, pull the latest changes first.
+Only the latest `main` branch and the live website at [designora-library.vercel.app](https://designora-library.vercel.app) receive fixes. If you use a local copy, pull the latest changes first.
 
 ## In scope
 

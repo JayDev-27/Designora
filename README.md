@@ -2,7 +2,7 @@
 
 <div align="center">
 
-<a href="https://frontendlibrary.vercel.app"><img src=".github/assets/designora-logo.svg" width="88" alt="Designora logo: a blue letter D with a dot in its center"></a>
+<a href="https://designora-library.vercel.app"><img src=".github/assets/designora-logo.svg" width="88" alt="Designora logo: a blue letter D with a dot in its center"></a>
 
 <h1>Designora</h1>
 
@@ -11,7 +11,7 @@
 <p>An open library of <b><!-- total:start -->29,045<!-- total:end --></b> design references for people and their coding agents.<br>Find one, save it with a reason, and turn it into a brief you can build from.</p>
 
 <p>
-  <a href="https://frontendlibrary.vercel.app"><img src="https://img.shields.io/badge/Open_the_website-1769ff?style=for-the-badge" alt="Open the website"></a>
+  <a href="https://designora-library.vercel.app"><img src="https://img.shields.io/badge/Open_the_website-1769ff?style=for-the-badge" alt="Open the website"></a>
   <a href="https://github.com/JayDev-27/Designora/actions/workflows/ci.yml"><img src="https://img.shields.io/github/actions/workflow/status/JayDev-27/Designora/ci.yml?branch=main&style=for-the-badge&label=CI&labelColor=17181c" alt="CI status"></a>
   <a href="LICENSE"><img src="https://img.shields.io/badge/License-MIT-17181c?style=for-the-badge" alt="MIT license"></a>
   <a href="https://github.com/JayDev-27/Designora"><img src="https://img.shields.io/github/stars/JayDev-27/Designora?style=for-the-badge&label=Stars&color=17181c&labelColor=17181c" alt="GitHub stars"></a>
@@ -27,7 +27,7 @@
   <a href="#contributing">Contributing</a>
 </p>
 
-<a href="https://frontendlibrary.vercel.app"><img src=".github/assets/readme/home.jpg" width="100%" alt="The Designora homepage"></a>
+<a href="https://designora-library.vercel.app"><img src=".github/assets/readme/home.jpg" width="100%" alt="The Designora homepage"></a>
 
 </div>
 
@@ -35,17 +35,17 @@
 
 <table>
   <tr>
-    <td width="50%"><a href="https://frontendlibrary.vercel.app/library/"><img src=".github/assets/readme/library.jpg" width="100%" alt="The library filtered to design systems, each drawn in its own brand colors"></a></td>
-    <td width="50%"><a href="https://frontendlibrary.vercel.app/components/"><img src=".github/assets/readme/components.jpg" width="100%" alt="The component gallery with live demos of a prompt input, file dropzone, date picker and tag combobox"></a></td>
+    <td width="50%"><a href="https://designora-library.vercel.app/library/"><img src=".github/assets/readme/library.jpg" width="100%" alt="The library filtered to design systems, each drawn in its own brand colors"></a></td>
+    <td width="50%"><a href="https://designora-library.vercel.app/components/"><img src=".github/assets/readme/components.jpg" width="100%" alt="The component gallery with live demos of a prompt input, file dropzone, date picker and tag combobox"></a></td>
   </tr>
 </table>
 
 | | |
 |:--|:--|
-| **[Library](https://frontendlibrary.vercel.app/library/)** | Search every collection at once, filter by type, and open the original source. |
-| **[Board](https://frontendlibrary.vercel.app/board/)** | Save references with a reason, pin notes to the exact spot, compare up to three side by side, and export a brief as Markdown or JSON. |
-| **[Components](https://frontendlibrary.vercel.app/components/)** | Try 33 live demos and copy the code. |
-| **[Agents](https://frontendlibrary.vercel.app/agents/)** | Connect Claude Code, Codex, Cursor or VS Code to the same references. |
+| **[Library](https://designora-library.vercel.app/library/)** | Search every collection at once, filter by type, and open the original source. |
+| **[Board](https://designora-library.vercel.app/board/)** | Save references with a reason, pin notes to the exact spot, compare up to three side by side, and export a brief as Markdown or JSON. |
+| **[Components](https://designora-library.vercel.app/components/)** | Try 33 live demos and copy the code. |
+| **[Agents](https://designora-library.vercel.app/agents/)** | Connect Claude Code, Codex, Cursor or VS Code to the same references. |
 
 No account is needed. Boards stay in your browser.
 
@@ -193,7 +193,7 @@ New references, components and fixes are welcome. Start with the [contributing g
 
 <!-- CONTRIBUTORS:START -->
 <a href="https://github.com/JayDev-27/Designora/graphs/contributors">
-  <img src="https://frontendlibrary.vercel.app/api/contributors/" alt="Designora contributors (updates automatically)">
+  <img src="https://designora-library.vercel.app/api/contributors/" alt="Designora contributors (updates automatically)">
 </a>
 <!-- CONTRIBUTORS:END -->
 
@@ -201,7 +201,7 @@ New references, components and fixes are welcome. Start with the [contributing g
 
 <!-- COLLABORATORS:START -->
 <a href="https://github.com/JayDev-27/Designora">
-  <img src="https://frontendlibrary.vercel.app/api/collaborators/" alt="Designora collaborators and invited members (updates automatically)">
+  <img src="https://designora-library.vercel.app/api/collaborators/" alt="Designora collaborators and invited members (updates automatically)">
 </a>
 <!-- COLLABORATORS:END -->
 
