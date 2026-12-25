@@ -16,10 +16,9 @@ const GAP = 8;
 const COLUMNS = 12;
 
 const FALLBACK_MEMBERS = [
-  { login: 'satiricalguru', status: 'collaborator', avatar_url: 'https://avatars.githubusercontent.com/u/227462757?v=4', is_owner: true },
   { login: 'auroraeye-dev', status: 'collaborator', avatar_url: 'https://avatars.githubusercontent.com/u/191999359?v=4' },
   { login: 'eshikaatreya', status: 'collaborator', avatar_url: 'https://avatars.githubusercontent.com/u/317296881?v=4' },
-  { login: 'JayDev-27', status: 'collaborator', avatar_url: 'https://avatars.githubusercontent.com/u/279688498?v=4' },
+  { login: 'JayDev-27', status: 'collaborator', avatar_url: 'https://avatars.githubusercontent.com/u/279688498?v=4', is_owner: true },
   { login: 'Mxhi-04', status: 'collaborator', avatar_url: 'https://avatars.githubusercontent.com/u/249584456?v=4' },
   { login: 'Phantom-lj', status: 'collaborator', avatar_url: 'https://avatars.githubusercontent.com/u/86778112?v=4' },
   { login: 'pratejash', status: 'collaborator', avatar_url: 'https://avatars.githubusercontent.com/u/320674383?v=4' },
@@ -114,8 +113,8 @@ async function gather() {
     }
   } else if (!people.has(owner)) {
     people.set(owner, {
-      login: 'satiricalguru',
-      avatar: 'https://avatars.githubusercontent.com/u/227462757?v=4',
+      login: 'JayDev-27',
+      avatar: 'https://avatars.githubusercontent.com/u/279688498?v=4',
       status: 'collaborator',
       isOwner: true,
     });

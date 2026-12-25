@@ -36,10 +36,9 @@ GAP = 8
 COLUMNS = 12
 
 FALLBACK_MEMBERS = [
-    {"login": "satiricalguru", "status": "collaborator", "avatar_url": "https://avatars.githubusercontent.com/u/227462757?v=4", "is_owner": True},
     {"login": "auroraeye-dev", "status": "collaborator", "avatar_url": "https://avatars.githubusercontent.com/u/191999359?v=4", "is_owner": False},
     {"login": "eshikaatreya", "status": "collaborator", "avatar_url": "https://avatars.githubusercontent.com/u/317296881?v=4", "is_owner": False},
-    {"login": "JayDev-27", "status": "collaborator", "avatar_url": "https://avatars.githubusercontent.com/u/279688498?v=4", "is_owner": False},
+    {"login": "JayDev-27", "status": "collaborator", "avatar_url": "https://avatars.githubusercontent.com/u/279688498?v=4", "is_owner": True},
     {"login": "Mxhi-04", "status": "collaborator", "avatar_url": "https://avatars.githubusercontent.com/u/249584456?v=4", "is_owner": False},
     {"login": "Phantom-lj", "status": "collaborator", "avatar_url": "https://avatars.githubusercontent.com/u/86778112?v=4", "is_owner": False},
     {"login": "pratejash", "status": "collaborator", "avatar_url": "https://avatars.githubusercontent.com/u/320674383?v=4", "is_owner": False},
@@ -148,8 +147,8 @@ def gather_members() -> list[dict]:
             people[f["login"].lower()] = dict(f)
     elif owner not in people:
         people[owner] = {
-            "login": "satiricalguru",
-            "avatar_url": "https://avatars.githubusercontent.com/u/227462757?v=4",
+            "login": "JayDev-27",
+            "avatar_url": "https://avatars.githubusercontent.com/u/279688498?v=4",
             "status": "collaborator",
             "is_owner": True,
         }
