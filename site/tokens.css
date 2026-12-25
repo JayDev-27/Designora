@@ -131,15 +131,19 @@ dialog::backdrop { background: rgba(14, 17, 26, .42); backdrop-filter: blur(6px)
 .toast.is-on { opacity: 1; transform: translate(-50%, 0); }
 
 /* footer */
-.foot { margin-top: clamp(72px, 9vw, 120px); padding: 48px 0 56px; border-top: 1px solid var(--line); }
+.foot { margin-top: clamp(72px, 9vw, 120px); padding: clamp(48px, 6vw, 80px) 0 0; overflow: hidden; background: var(--panel); }
 .foot-in { display: grid; grid-template-columns: 1.6fr repeat(4, 1fr); gap: 32px 24px; }
 .foot h2 { margin-bottom: 12px; font: 600 14px/1.4 var(--body); letter-spacing: -.01em; }
-.foot div a:not(.brand) { display: block; padding: 5px 0; color: var(--muted); font-size: 14px; }
-.foot div a:not(.brand):hover { color: var(--ink); }
+.foot div a:not(.brand, .btn) { display: block; padding: 5px 0; color: var(--muted); font-size: 14px; }
+.foot div a:not(.brand, .btn):hover { color: var(--ink); }
 .foot-note { margin-top: 14px; max-width: 30ch; color: var(--muted); font-size: 14px; }
 .foot-end { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px 32px; margin-top: 44px; }
 .foot-legal { color: var(--muted); font-size: 13px; }
 .foot-end nav { display: flex; flex-wrap: wrap; gap: 0 20px; } .foot .foot-end nav a { font-size: 13px; }
+.foot-cta { margin-top: 20px; }
+/* the wordmark spans the page and sinks into its edge; the logo mark is the D */
+.foot-word { display: flex; justify-content: center; align-items: flex-end; gap: .035em; height: .86em; margin-top: clamp(36px, 5vw, 72px); font: 600 20.7vw/1 var(--head); letter-spacing: -.035em; white-space: nowrap; user-select: none; }
+.foot-word svg { flex: none; width: .68em; height: .737em; margin-bottom: .112em; fill: var(--blue); }
 @media (max-width: 860px) { .foot-in { grid-template-columns: 1fr 1fr; } .foot-in > :first-child { grid-column: 1 / -1; } }
 
 @media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation-duration: .01ms !important; animation-iteration-count: 1 !important; transition-duration: .01ms !important; scroll-behavior: auto !important; } }

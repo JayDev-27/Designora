@@ -1,7 +1,7 @@
 {
   "source": "https://godly.design/",
-  "collected": "2026-11-12",
-  "count": 597,
+  "collected": "2026-12-26",
+  "count": 796,
   "items": [
     {
       "name": "Cofounder",
@@ -1042,7 +1042,9 @@
       "description": "Infinite creativity, seamless collaboration, and production-ready design—all in one AI-native browser workspace.",
       "url": "https://www.figma.com/",
       "source": "https://godly.design/tools",
-      "previewStatus": "robots-disallowed"
+      "previewStatus": "robots-disallowed",
+      "preview": "https://cdn.godly.design/tools/figma/screenshot-image/figma-screenshot-image.png",
+      "previewSource": "publisher-thumbnail"
     },
     {
       "name": "Sketch",
@@ -1063,7 +1065,9 @@
       "description": "Seamless UI/UX design, prototyping, and collaboration in one unified creative ecosystem",
       "url": "https://www.adobe.com/uk/products/xd.html",
       "source": "https://godly.design/tools",
-      "previewStatus": "robots-disallowed"
+      "previewStatus": "robots-disallowed",
+      "preview": "https://cdn.godly.design/tools/adobe-xd/screenshot-image/adobe-xd-screenshot-image.png",
+      "previewSource": "publisher-thumbnail"
     },
     {
       "name": "Zeplin",
@@ -1120,7 +1124,9 @@
       "description": "Real-time AI-driven canvas for seamless creative control in live image generation",
       "url": "https://www.krea.ai/",
       "source": "https://godly.design/tools",
-      "previewStatus": "robots-disallowed"
+      "previewStatus": "robots-disallowed",
+      "preview": "https://cdn.godly.design/tools/krea/screenshot-image/krea-screenshot-image.png",
+      "previewSource": "publisher-thumbnail"
     },
     {
       "name": "Adobe Firefly",
@@ -1249,7 +1255,9 @@
       "description": "Precision brand consistency for scalable, unified creative output",
       "url": "https://writer.com/",
       "source": "https://godly.design/tools",
-      "previewStatus": "robots-disallowed"
+      "previewStatus": "robots-disallowed",
+      "preview": "https://cdn.godly.design/tools/writer/screenshot-image/writer-screenshot-image.png",
+      "previewSource": "publisher-thumbnail"
     },
     {
       "name": "Notion",
@@ -1258,7 +1266,9 @@
       "description": "Unified workspace for seamless collaboration, clarity, and creative execution",
       "url": "https://www.notion.com/",
       "source": "https://godly.design/tools",
-      "previewStatus": "robots-disallowed"
+      "previewStatus": "robots-disallowed",
+      "preview": "https://cdn.godly.design/tools/notion/screenshot-image/notion-screenshot-image.png",
+      "previewSource": "publisher-thumbnail"
     },
     {
       "name": "UserTesting",
@@ -1267,7 +1277,9 @@
       "description": "Empower real usability insights with human-centric testing at scale",
       "url": "https://www.usertesting.com/",
       "source": "https://godly.design/tools",
-      "previewStatus": "robots-disallowed"
+      "previewStatus": "robots-disallowed",
+      "preview": "https://cdn.godly.design/tools/usertesting/screenshot-image/usertesting-screenshot-image.png",
+      "previewSource": "publisher-thumbnail"
     },
     {
       "name": "Looppanel",
@@ -1312,7 +1324,9 @@
       "description": "Build, prototype, and deploy full-stack apps in-browser with AI-driven simplicity",
       "url": "https://replit.com/",
       "source": "https://godly.design/tools",
-      "previewStatus": "interstitial"
+      "previewStatus": "interstitial",
+      "preview": "https://cdn.godly.design/tools/replit/screenshot-image/replit-screenshot-image.png",
+      "previewSource": "publisher-thumbnail"
     },
     {
       "name": "Penpot",
@@ -1333,7 +1347,9 @@
       "description": "Unify creative thinking with seamless, scalable collaboration for design and development workflows",
       "url": "https://miro.com/",
       "source": "https://godly.design/tools",
-      "previewStatus": "robots-disallowed"
+      "previewStatus": "robots-disallowed",
+      "preview": "https://cdn.godly.design/tools/miro/screenshot-image/miro-screenshot-image.png",
+      "previewSource": "publisher-thumbnail"
     },
     {
       "name": "Linear",
@@ -1402,7 +1418,9 @@
       "description": "Claude: The AI-powered creative and development accelerator for seamless, high-performance workflows",
       "url": "https://claude.ai/",
       "source": "https://godly.design/tools",
-      "previewStatus": "robots-disallowed"
+      "previewStatus": "robots-disallowed",
+      "preview": "https://cdn.godly.design/tools/claude/og-image/claude-og-image.png",
+      "previewSource": "publisher-thumbnail"
     },
     {
       "name": "Lovable",
@@ -1411,7 +1429,9 @@
       "description": "Build full-stack apps with AI-driven infrastructure in seconds—no backend code, just your vision",
       "url": "https://lovable.dev/",
       "source": "https://godly.design/tools",
-      "previewStatus": "robots-disallowed"
+      "previewStatus": "robots-disallowed",
+      "preview": "https://cdn.godly.design/tools/lovable/og-image/lovable-og-image.png",
+      "previewSource": "publisher-thumbnail"
     },
     {
       "name": "Bolt",
@@ -1432,7 +1452,9 @@
       "description": "Cursor is an AI-powered coding agent that seamlessly integrates into your workflow to accelerate development with intelligent,…",
       "url": "https://cursor.com/",
       "source": "https://godly.design/tools",
-      "previewStatus": "robots-disallowed"
+      "previewStatus": "robots-disallowed",
+      "preview": "https://cdn.godly.design/tools/cursor/og-image/cursor-og-image.png",
+      "previewSource": "publisher-thumbnail"
     },
     {
       "name": "Recraft",
@@ -1453,7 +1475,9 @@
       "description": "Transform abstract ideas into hyper-realistic concept visuals with AI-driven precision and narrative depth",
       "url": "https://www.midjourney.com/",
       "source": "https://godly.design/tools",
-      "previewStatus": "interstitial"
+      "previewStatus": "interstitial",
+      "preview": "https://cdn.godly.design/tools/midjourney/screenshot-image/midjourney-screenshot-image.png",
+      "previewSource": "publisher-thumbnail"
     },
     {
       "name": "Ideogram",
@@ -1474,7 +1498,9 @@
       "description": "The premier platform for designers to showcase, connect, and collaborate on premium creative work",
       "url": "https://www.dribbble.com/",
       "source": "https://godly.design/resources",
-      "previewStatus": "robots-disallowed"
+      "previewStatus": "robots-disallowed",
+      "preview": "https://cdn.godly.design/resources/dribbble/screenshot-image/dribbble-screenshot-image.png",
+      "previewSource": "publisher-thumbnail"
     },
     {
       "name": "Mobbin",
@@ -1483,7 +1509,9 @@
       "description": "Unlock real-world design mastery with Mobbin’s curated library of 1,428 apps and 621,500 screens—effortlessly discover, analyze, and…",
       "url": "https://mobbin.com/",
       "source": "https://godly.design/resources",
-      "previewStatus": "robots-disallowed"
+      "previewStatus": "robots-disallowed",
+      "preview": "https://cdn.godly.design/resources/mobbin/screenshot-image/mobbin-screenshot-image.png",
+      "previewSource": "publisher-thumbnail"
     },
     {
       "name": "Muzli",
@@ -1528,7 +1556,9 @@
       "description": "Unsplash: High-resolution, royalty-free visuals curated by global creators for designers, developers, and creatives.",
       "url": "https://unsplash.com/",
       "source": "https://godly.design/resources",
-      "previewStatus": "robots-disallowed"
+      "previewStatus": "robots-disallowed",
+      "preview": "https://cdn.godly.design/resources/unsplash/screenshot-image/unsplash-screenshot-image.png",
+      "previewSource": "publisher-thumbnail"
     },
     {
       "name": "Hey Designer",
@@ -1609,7 +1639,9 @@
       "description": "Curated Figma resources for designers and developers, handcrafted by the community’s finest minds",
       "url": "https://www.notion.so/Remote-Design-Resources-from-the-Community-e2af55fa7ace484bbe66d98ba3fd2020",
       "source": "https://godly.design/resources",
-      "previewStatus": "interstitial"
+      "previewStatus": "interstitial",
+      "preview": "https://cdn.godly.design/resources/figma-resources/screenshot-image/figma-resources-screenshot-image.png",
+      "previewSource": "publisher-thumbnail"
     },
     {
       "name": "Sidebar",
@@ -1630,7 +1662,9 @@
       "description": "Discover refined product and pattern design brilliance for modern creators",
       "url": "https://nicelydone.club/",
       "source": "https://godly.design/resources",
-      "previewStatus": "robots-disallowed"
+      "previewStatus": "robots-disallowed",
+      "preview": "https://cdn.godly.design/resources/nicely-done/screenshot-image/nicely-done-screenshot-image.png",
+      "previewSource": "publisher-thumbnail"
     },
     {
       "name": "Feather Icons",
@@ -1663,7 +1697,9 @@
       "description": "Premium icons, illustrations, and assets—designed for creators who demand precision, speed, and limitless inspiration.",
       "url": "https://iconscout.com/",
       "source": "https://godly.design/resources",
-      "previewStatus": "interstitial"
+      "previewStatus": "interstitial",
+      "preview": "https://cdn.godly.design/resources/iconscout/screenshot-image/iconscout-screenshot-image.png",
+      "previewSource": "publisher-thumbnail"
     },
     {
       "name": "Design Spells",
@@ -1720,7 +1756,9 @@
       "description": "Comprehensive UX growth insights through engaging comic-style case studies",
       "url": "https://growth.design/case-studies",
       "source": "https://godly.design/resources",
-      "previewStatus": "robots-disallowed"
+      "previewStatus": "robots-disallowed",
+      "preview": "https://cdn.godly.design/resources/growth-design/screenshot-image/growth-design-screenshot-image.png",
+      "previewSource": "publisher-thumbnail"
     },
     {
       "name": "Design Systems",
@@ -1729,7 +1767,9 @@
       "description": "Structured design systems, effortlessly scalable—your blueprint for seamless, future-proof UX.",
       "url": "https://designsystemchecklist.com/s",
       "source": "https://godly.design/resources",
-      "previewStatus": "blank-render"
+      "previewStatus": "blank-render",
+      "preview": "https://cdn.godly.design/resources/design-systems/og-image/design-systems-og-image.png",
+      "previewSource": "publisher-thumbnail"
     },
     {
       "name": "Humaaans",
@@ -1846,7 +1886,9 @@
       "description": "A thought leadership hub for cutting-edge UX, visual, and product design insights—curated for innovators who shape the future of design.",
       "url": "https://uxdesign.cc/",
       "source": "https://godly.design/resources",
-      "previewStatus": "robots-disallowed"
+      "previewStatus": "robots-disallowed",
+      "preview": "https://cdn.godly.design/resources/ux-collective/screenshot-image/ux-collective-screenshot-image.png",
+      "previewSource": "publisher-thumbnail"
     },
     {
       "name": "Eva",
@@ -1867,7 +1909,9 @@
       "description": "How products are made to addictive",
       "url": "https://www.amazon.co.uk/Hooked-How-Build-Habit-Forming-Products/dp/0241184835/ref=as_li_ss_tl?_encoding=UTF8&qid=1586802810&sr=8-1&linkCode=ll1&tag=kylerdesign-21&linkId=725464c384642c38e0f75c5ef01d78a9&language=en_GB",
       "source": "https://godly.design/resources",
-      "previewStatus": "robots-disallowed"
+      "previewStatus": "robots-disallowed",
+      "preview": "https://cdn.godly.design/resources/hooked/screenshot-image/hooked-screenshot-image.png",
+      "previewSource": "publisher-thumbnail"
     },
     {
       "name": "Whimsical",
@@ -1888,7 +1932,9 @@
       "description": "Premium, open-source illustrations to elevate your digital projects effortlessly",
       "url": "https://undraw.co/illustrations",
       "source": "https://godly.design/resources",
-      "previewStatus": "robots-disallowed"
+      "previewStatus": "robots-disallowed",
+      "preview": "https://cdn.godly.design/resources/undraw/og-image/undraw-og-image.png",
+      "previewSource": "publisher-thumbnail"
     },
     {
       "name": "Animockup",
@@ -1909,7 +1955,9 @@
       "description": "Premium, royalty-free stock assets curated by global creators for designers and developers",
       "url": "https://www.pexels.com/",
       "source": "https://godly.design/resources",
-      "previewStatus": "robots-disallowed"
+      "previewStatus": "robots-disallowed",
+      "preview": "https://cdn.godly.design/resources/pexels/og-image/pexels-og-image.jpg",
+      "previewSource": "publisher-thumbnail"
     },
     {
       "name": "DrawKit",
@@ -2062,7 +2110,9 @@
       "description": "Discover the visionary journeys of Filipino designers through immersive storytelling—weekly insights for creatives and innovators",
       "url": "https://rootspodcast.design/",
       "source": "https://godly.design/resources",
-      "previewStatus": "robots-disallowed"
+      "previewStatus": "robots-disallowed",
+      "preview": "https://cdn.godly.design/resources/roots/screenshot-image/roots-screenshot-image.png",
+      "previewSource": "publisher-thumbnail"
     },
     {
       "name": "Khroma",
@@ -2155,7 +2205,9 @@
       "description": "Discover cutting-edge design excellence with Awwwards—celebrating innovation, creativity, and the finest digital craftsmanship globally.",
       "url": "http://www.awwwards.com/",
       "source": "https://godly.design/resources",
-      "previewStatus": "robots-disallowed"
+      "previewStatus": "robots-disallowed",
+      "preview": "https://cdn.godly.design/resources/awwwards/og-image/awwwards-og-image.jpg",
+      "previewSource": "publisher-thumbnail"
     },
     {
       "name": "Good Books",
@@ -2200,7 +2252,9 @@
       "description": "Precision meets inclusivity: WCAG-aligned palettes crafted for effortless, compliant, and visually striking design",
       "url": "http://colorsafe.co/",
       "source": "https://godly.design/resources",
-      "previewStatus": "blank-render"
+      "previewStatus": "blank-render",
+      "preview": "https://cdn.godly.design/resources/color-safe/screenshot-image/color-safe-screenshot-image.png",
+      "previewSource": "publisher-thumbnail"
     },
     {
       "name": "Behance",
@@ -2209,7 +2263,9 @@
       "description": "Discover and refine creative brilliance—where visionary work meets boundless inspiration",
       "url": "https://www.behance.net/",
       "source": "https://godly.design/resources",
-      "previewStatus": "robots-disallowed"
+      "previewStatus": "robots-disallowed",
+      "preview": "https://cdn.godly.design/resources/behance/og-image/behance-og-image.webp",
+      "previewSource": "publisher-thumbnail"
     },
     {
       "name": "Product Hunt",
@@ -2218,7 +2274,9 @@
       "description": "Build and refine B2B buyer lists with AI-powered conversations",
       "url": "https://www.producthunt.com/",
       "source": "https://godly.design/resources",
-      "previewStatus": "robots-disallowed"
+      "previewStatus": "robots-disallowed",
+      "preview": "https://cdn.godly.design/resources/product-hunt/og-image/product-hunt-og-image.png",
+      "previewSource": "publisher-thumbnail"
     },
     {
       "name": "Google",
@@ -2263,7 +2321,9 @@
       "description": "Your gateway to premium design roles and global talent—where creativity meets opportunity, effortlessly curated for visionaries.",
       "url": "https://dribbble.com/jobs",
       "source": "https://godly.design/resources",
-      "previewStatus": "robots-disallowed"
+      "previewStatus": "robots-disallowed",
+      "preview": "https://cdn.godly.design/resources/dribbble-jobs/screenshot-image/dribbble-jobs-screenshot-image.png",
+      "previewSource": "publisher-thumbnail"
     },
     {
       "name": "Flux",
@@ -2296,7 +2356,9 @@
       "description": "Elevate your projects with polished, royalty-free vector illustrations at your fingertips",
       "url": "https://icons8.com/ouch",
       "source": "https://godly.design/resources",
-      "previewStatus": "interstitial"
+      "previewStatus": "interstitial",
+      "preview": "https://cdn.godly.design/resources/ouch/screenshot-image/ouch-screenshot-image.png",
+      "previewSource": "publisher-thumbnail"
     },
     {
       "name": "Nielsen Norman Group",
@@ -2365,7 +2427,9 @@
       "description": "A curated hub for premium color palettes, streamlined for designers and developers to elevate creativity effortlessly",
       "url": "https://colorsinspo.com/",
       "source": "https://godly.design/resources",
-      "previewStatus": "robots-disallowed"
+      "previewStatus": "robots-disallowed",
+      "preview": "https://cdn.godly.design/resources/colorsinspo/og-image/colorsinspo-og-image.png",
+      "previewSource": "publisher-thumbnail"
     },
     {
       "name": "Absurd Design",
@@ -2374,7 +2438,9 @@
       "description": "Exclusive, handcrafted illustrations with a singular artistic vision for designers and creatives seeking authenticity and depth",
       "url": "https://absurd.design/",
       "source": "https://godly.design/resources",
-      "previewStatus": "robots-disallowed"
+      "previewStatus": "robots-disallowed",
+      "preview": "https://cdn.godly.design/resources/absurd-design/og-image/absurd-design-og-image.jpg",
+      "previewSource": "publisher-thumbnail"
     },
     {
       "name": "Microsoft",
@@ -2443,7 +2509,9 @@
       "description": "AI-generated, ethically diverse stock photos—effortlessly create unique, royalty-free visuals for your projects",
       "url": "https://generated.photos/",
       "source": "https://godly.design/resources",
-      "previewStatus": "robots-disallowed"
+      "previewStatus": "robots-disallowed",
+      "preview": "https://cdn.godly.design/resources/generated-photos/og-image/generated-photos-og-image.png",
+      "previewSource": "publisher-thumbnail"
     },
     {
       "name": "Icons8",
@@ -2452,7 +2520,9 @@
       "description": "Icon8: 1.5M+ cohesive, AI-powered icons for seamless design consistency",
       "url": "https://icons8.com/icons",
       "source": "https://godly.design/resources",
-      "previewStatus": "interstitial"
+      "previewStatus": "interstitial",
+      "preview": "https://cdn.godly.design/resources/icons8/og-image/icons8-og-image.jpg",
+      "previewSource": "publisher-thumbnail"
     },
     {
       "name": "Ionicons",
@@ -2509,7 +2579,9 @@
       "description": "Elevate your 404 pages with bespoke, high-quality royalty-free illustrations—where creativity meets precision effortlessly.",
       "url": "https://error404.fun/",
       "source": "https://godly.design/resources",
-      "previewStatus": "blank-render"
+      "previewStatus": "blank-render",
+      "preview": "https://cdn.godly.design/resources/404-illustrations/screenshot-image/404-illustrations-screenshot-image.png",
+      "previewSource": "publisher-thumbnail"
     },
     {
       "name": "Coolors",
@@ -2518,7 +2590,9 @@
       "description": "Instantly craft cohesive color palettes with AI-driven precision for designers and developers",
       "url": "https://coolors.co/",
       "source": "https://godly.design/resources",
-      "previewStatus": "interstitial"
+      "previewStatus": "interstitial",
+      "preview": "https://cdn.godly.design/resources/coolors/screenshot-image/coolors-screenshot-image.png",
+      "previewSource": "publisher-thumbnail"
     },
     {
       "name": "Font Awesome",
@@ -2539,7 +2613,9 @@
       "description": "Elevate your one-page projects with curated, high-impact templates and tools for modern creators",
       "url": "https://onepagelove.com/",
       "source": "https://godly.design/resources",
-      "previewStatus": "robots-disallowed"
+      "previewStatus": "robots-disallowed",
+      "preview": "https://cdn.godly.design/resources/one-page-love/og-image/one-page-love-og-image.jpg",
+      "previewSource": "publisher-thumbnail"
     },
     {
       "name": "Product Disrupt",
@@ -2596,7 +2672,9 @@
       "description": "AI-powered resolution enhancement for seamless, high-fidelity upscaling of images in bulk",
       "url": "https://icons8.com/upscaler",
       "source": "https://godly.design/resources",
-      "previewStatus": "interstitial"
+      "previewStatus": "interstitial",
+      "preview": "https://cdn.godly.design/resources/smart-upscaler/og-image/smart-upscaler-og-image.png",
+      "previewSource": "publisher-thumbnail"
     },
     {
       "name": "Invisible Women",
@@ -2605,7 +2683,9 @@
       "description": "Uncover systemic bias in design through evidence-driven insights for a more equitable future",
       "url": "https://www.amazon.co.uk/Invisible-Women-Exposing-World-Designed-ebook/dp/B07CQ2NZG6/ref=as_li_ss_tl?dchild=1&keywords=invisible+women&qid=1586804035&sr=8-1&linkCode=ll1&tag=kylerdesign-21&linkId=85391876b9fb1ba45fa4c5c75d2235a8&language=en_GB",
       "source": "https://godly.design/resources",
-      "previewStatus": "robots-disallowed"
+      "previewStatus": "robots-disallowed",
+      "preview": "https://cdn.godly.design/resources/invisible-women/og-image/invisible-women-og-image.jpg",
+      "previewSource": "publisher-thumbnail"
     },
     {
       "name": "Eva Color Generator",
@@ -2626,7 +2706,9 @@
       "description": "Unlock leadership-driven creativity for visionary teams and individual innovators",
       "url": "https://www.amazon.co.uk/Creativity-Inc-Overcoming-Unseen-Inspiration/dp/0593070097/ref=as_li_ss_tl?_encoding=UTF8&qid=1586802461&sr=8-1&linkCode=ll1&tag=kylerdesign-21&linkId=26b52fe6c2bfccfe74918eaae96effaf&language=en_GB",
       "source": "https://godly.design/resources",
-      "previewStatus": "robots-disallowed"
+      "previewStatus": "robots-disallowed",
+      "preview": "https://cdn.godly.design/resources/creativity-inc/screenshot-image/creativity-inc-screenshot-image.png",
+      "previewSource": "publisher-thumbnail"
     },
     {
       "name": "Contrast",
@@ -2659,7 +2741,9 @@
       "description": "Transform rapid iteration into scalable product mastery with lean principles",
       "url": "https://www.amazon.co.uk/Lean-Startup-Eric-Ries/dp/0307887898/ref=as_li_ss_tl?_encoding=UTF8&qid=1586805191&sr=8-1&linkCode=ll1&tag=kylerdesign-21&linkId=85d8036533cb3e828fe034b7c7921d75&language=en_GB",
       "source": "https://godly.design/resources",
-      "previewStatus": "robots-disallowed"
+      "previewStatus": "robots-disallowed",
+      "preview": "https://cdn.godly.design/resources/the-lean-startup/screenshot-image/the-lean-startup-screenshot-image.png",
+      "previewSource": "publisher-thumbnail"
     },
     {
       "name": "Material Icons",
@@ -2668,7 +2752,9 @@
       "description": "Elevate interfaces with Google’s meticulously designed, universally accessible icons",
       "url": "https://material.io/icons",
       "source": "https://godly.design/resources",
-      "previewStatus": "interstitial"
+      "previewStatus": "interstitial",
+      "preview": "https://cdn.godly.design/resources/material-icons/screenshot-image/material-icons-screenshot-image.png",
+      "previewSource": "publisher-thumbnail"
     },
     {
       "name": "CSS.gg",
@@ -2737,7 +2823,9 @@
       "description": "Seamless, all-in-one prototyping platform for rapid design iteration and seamless handoff",
       "url": "https://marvelapp.com/",
       "source": "https://godly.design/resources",
-      "previewStatus": "robots-disallowed"
+      "previewStatus": "robots-disallowed",
+      "preview": "https://cdn.godly.design/resources/marvel/screenshot-image/marvel-screenshot-image.png",
+      "previewSource": "publisher-thumbnail"
     },
     {
       "name": "UI Jar",
@@ -2806,7 +2894,9 @@
       "description": "Unlock design clarity through paradox: fewer choices spark deeper creativity and sharper focus for modern designers and developers",
       "url": "https://www.amazon.co.uk/Paradox-Choice-Why-More-Less/dp/0060005688/ref=as_li_ss_tl?_encoding=UTF8&qid=1586804948&sr=8-1&linkCode=ll1&tag=kylerdesign-21&linkId=ae5d5f8566ee61cbc88133d31aa2347e&language=en_GB",
       "source": "https://godly.design/resources",
-      "previewStatus": "robots-disallowed"
+      "previewStatus": "robots-disallowed",
+      "preview": "https://cdn.godly.design/resources/the-paradox-of-choice/screenshot-image/the-paradox-of-choice-screenshot-image.png",
+      "previewSource": "publisher-thumbnail"
     },
     {
       "name": "CharliMarieTV",
@@ -2887,7 +2977,9 @@
       "description": "The definitive hub for mastering design systems—curated insights, tools, and best practices for seamless collaboration",
       "url": "https://www.designsystems.com/",
       "source": "https://godly.design/resources",
-      "previewStatus": "robots-disallowed"
+      "previewStatus": "robots-disallowed",
+      "preview": "https://cdn.godly.design/resources/design-systems/screenshot-image/design-systems-screenshot-image.png",
+      "previewSource": "publisher-thumbnail"
     },
     {
       "name": "Lapa Ninja",
@@ -2896,7 +2988,9 @@
       "description": "Discover refined, high-impact landing page designs curated for modern creators and innovators",
       "url": "https://www.lapa.ninja/",
       "source": "https://godly.design/resources",
-      "previewStatus": "interstitial"
+      "previewStatus": "interstitial",
+      "preview": "https://cdn.godly.design/resources/lapa-ninja/screenshot-image/lapa-ninja-screenshot-image.png",
+      "previewSource": "publisher-thumbnail"
     },
     {
       "name": "Whiteboard.fm",
@@ -3001,7 +3095,9 @@
       "description": "Curated digital marketplace for product designers",
       "url": "https://ui8.net/",
       "source": "https://godly.design/resources",
-      "previewStatus": "interstitial"
+      "previewStatus": "interstitial",
+      "preview": "https://cdn.godly.design/resources/ui8/screenshot-image/ui8-screenshot-image.png",
+      "previewSource": "publisher-thumbnail"
     },
     {
       "name": "Cleanmock",
@@ -3022,7 +3118,9 @@
       "description": "Precision-optimized contrast testing for effortless WCAG 2.0 compliance",
       "url": "https://contrast-grid.eightshapes.com/",
       "source": "https://godly.design/resources",
-      "previewStatus": "interstitial"
+      "previewStatus": "interstitial",
+      "preview": "https://cdn.godly.design/resources/contrast-grid/logo-image/contrast-grid-logo-image.jpg",
+      "previewSource": "publisher-thumbnail"
     },
     {
       "name": "Brand Colors",
@@ -3055,7 +3153,9 @@
       "description": "Unlock limitless typographic expression for every project, from print to digital",
       "url": "https://www.myfonts.com/",
       "source": "https://godly.design/resources",
-      "previewStatus": "robots-disallowed"
+      "previewStatus": "robots-disallowed",
+      "preview": "https://cdn.godly.design/resources/myfonts/screenshot-image/myfonts-screenshot-image.png",
+      "previewSource": "publisher-thumbnail"
     },
     {
       "name": "Colorable",
@@ -3076,7 +3176,9 @@
       "description": "Premium, royalty-free visuals seamlessly integrated into Shopify—designed for effortless creativity and scalable commerce.",
       "url": "https://burst.shopify.com/",
       "source": "https://godly.design/resources",
-      "previewStatus": "robots-disallowed"
+      "previewStatus": "robots-disallowed",
+      "preview": "https://cdn.godly.design/resources/burst/screenshot-image/burst-screenshot-image.png",
+      "previewSource": "publisher-thumbnail"
     },
     {
       "name": "A11y Project",
@@ -3085,7 +3187,9 @@
       "description": "Empowering designers and developers to build inclusive digital experiences through accessible, community-driven best practices",
       "url": "https://a11yproject.com/",
       "source": "https://godly.design/resources",
-      "previewStatus": "robots-disallowed"
+      "previewStatus": "robots-disallowed",
+      "preview": "https://cdn.godly.design/resources/a11y-project/screenshot-image/a11y-project-screenshot-image.png",
+      "previewSource": "publisher-thumbnail"
     },
     {
       "name": "LOL Colors",
@@ -3118,7 +3222,9 @@
       "description": "Websites to help find inspiration & motivation",
       "url": "https://land-book.com/",
       "source": "https://godly.design/resources",
-      "previewStatus": "robots-disallowed"
+      "previewStatus": "robots-disallowed",
+      "preview": "https://cdn.godly.design/resources/land-book/og-image/land-book-og-image.webp",
+      "previewSource": "publisher-thumbnail"
     },
     {
       "name": "Dark Mode Design",
@@ -3163,7 +3269,9 @@
       "description": "Build immersive, high-fidelity prototypes effortlessly for any team, anywhere",
       "url": "https://proto.io/",
       "source": "https://godly.design/resources",
-      "previewStatus": "robots-disallowed"
+      "previewStatus": "robots-disallowed",
+      "preview": "https://cdn.godly.design/resources/proto-io/og-image/proto-io-og-image.png",
+      "previewSource": "publisher-thumbnail"
     },
     {
       "name": "Prototypr",
@@ -3196,7 +3304,9 @@
       "description": "Debunk UX myths with evidence-backed insights for smarter design decisions",
       "url": "https://uxmyths.com/",
       "source": "https://godly.design/resources",
-      "previewStatus": "interstitial"
+      "previewStatus": "interstitial",
+      "preview": "https://cdn.godly.design/resources/ux-myths/og-image/ux-myths-og-image.png",
+      "previewSource": "publisher-thumbnail"
     },
     {
       "name": "UserStock",
@@ -3205,7 +3315,9 @@
       "description": "Diverse, high-quality user avatars for seamless UI design—tailored to every demographic and style preference.",
       "url": "https://userstock.io/",
       "source": "https://godly.design/resources",
-      "previewStatus": "render-failed"
+      "previewStatus": "render-failed",
+      "preview": "https://cdn.godly.design/resources/userstock/screenshot-image/userstock-screenshot-image.png",
+      "previewSource": "publisher-thumbnail"
     },
     {
       "name": "Universal Principles of Design",
@@ -3214,7 +3326,9 @@
       "description": "No description",
       "url": "https://www.amazon.co.uk/Universal-Principles-Design-Revised-Updated-ebook/dp/B00A3T5UO4/ref=as_li_ss_tl?dchild=1&keywords=universal+principles+of+design&qid=1586791464&sr=8-1&linkCode=ll1&tag=kylerdesign-21&linkId=7fdf8ecb8fa52914d1c020e97011dfa0&language=en_GB",
       "source": "https://godly.design/resources",
-      "previewStatus": "robots-disallowed"
+      "previewStatus": "robots-disallowed",
+      "preview": "https://cdn.godly.design/resources/universal-principles-of-design/screenshot-image/universal-principles-of-design-screenshot-image.png",
+      "previewSource": "publisher-thumbnail"
     },
     {
       "name": "Bestfolios",
@@ -3244,7 +3358,9 @@
       "description": "Premium-quality free fonts, meticulously vetted for designers and developers worldwide",
       "url": "https://www.fontsquirrel.com/",
       "source": "https://godly.design/resources",
-      "previewStatus": "robots-disallowed"
+      "previewStatus": "robots-disallowed",
+      "preview": "https://cdn.godly.design/resources/font-squirrel/screenshot-image/font-squirrel-screenshot-image.png",
+      "previewSource": "publisher-thumbnail"
     },
     {
       "name": "90 Colors",
@@ -3265,7 +3381,9 @@
       "description": "Discover, analyze, and elevate typographic excellence in real-world design applications",
       "url": "https://fontsinuse.com/",
       "source": "https://godly.design/resources",
-      "previewStatus": "robots-disallowed"
+      "previewStatus": "robots-disallowed",
+      "preview": "https://cdn.godly.design/resources/fonts-in-use/screenshot-image/fonts-in-use-screenshot-image.png",
+      "previewSource": "publisher-thumbnail"
     },
     {
       "name": "Front End Checklist",
@@ -3286,7 +3404,9 @@
       "description": "FutureLearn’s Design System: A cohesive, developer-friendly framework for scalable, accessible UI patterns across digital learning platforms",
       "url": "https://design-system.futurelearn.com/",
       "source": "https://godly.design/resources",
-      "previewStatus": "interstitial"
+      "previewStatus": "interstitial",
+      "preview": "https://cdn.godly.design/resources/futurelearn/screenshot-image/futurelearn-screenshot-image.png",
+      "previewSource": "publisher-thumbnail"
     },
     {
       "name": "Github Primer",
@@ -3367,7 +3487,9 @@
       "description": "Ecomm.design: Curated eCommerce design excellence for visionary brands and forward-thinking developers",
       "url": "https://ecomm.design/",
       "source": "https://godly.design/resources",
-      "previewStatus": "interstitial"
+      "previewStatus": "interstitial",
+      "preview": "https://cdn.godly.design/resources/ecomm-design/og-image/ecomm-design-og-image.png",
+      "previewSource": "publisher-thumbnail"
     },
     {
       "name": "Zendesk Garden",
@@ -3424,7 +3546,9 @@
       "description": "Precision iOS 13 UI assets for seamless prototyping and polished design workflows",
       "url": "https://iosdesignkit.io/ios-13-gui/",
       "source": "https://godly.design/resources",
-      "previewStatus": "interstitial"
+      "previewStatus": "interstitial",
+      "preview": "https://cdn.godly.design/resources/ios-13-ui-kit/screenshot-image/ios-13-ui-kit-screenshot-image.png",
+      "previewSource": "publisher-thumbnail"
     },
     {
       "name": "Marvel Styleguide",
@@ -3433,7 +3557,9 @@
       "description": "An inventory of UI components, design patterns and brand assets",
       "url": "https://marvelapp.com/styleguide/overview/introduction",
       "source": "https://godly.design/resources",
-      "previewStatus": "robots-disallowed"
+      "previewStatus": "robots-disallowed",
+      "preview": "https://cdn.godly.design/resources/marvel-styleguide/screenshot-image/marvel-styleguide-screenshot-image.png",
+      "previewSource": "publisher-thumbnail"
     },
     {
       "name": "Minimal Gallery",
@@ -3454,7 +3580,9 @@
       "description": "Free assets for your next video project",
       "url": "https://mixkit.co/",
       "source": "https://godly.design/resources",
-      "previewStatus": "robots-disallowed"
+      "previewStatus": "robots-disallowed",
+      "preview": "https://cdn.godly.design/resources/mixkit/screenshot-image/mixkit-screenshot-image.png",
+      "previewSource": "publisher-thumbnail"
     },
     {
       "name": "Dan Petty",
@@ -3487,7 +3615,9 @@
       "description": "Elegant, scalable vector icons for seamless design and development workflows",
       "url": "https://boxicons.com/",
       "source": "https://godly.design/resources",
-      "previewStatus": "robots-disallowed"
+      "previewStatus": "robots-disallowed",
+      "preview": "https://cdn.godly.design/resources/boxicons/screenshot-image/boxicons-screenshot-image.png",
+      "previewSource": "publisher-thumbnail"
     },
     {
       "name": "Bravo Studio",
@@ -3520,7 +3650,9 @@
       "description": "Site Inspire: Curated digital masterpieces for visionary designers and builders to elevate creativity and innovation",
       "url": "https://www.siteinspire.com/",
       "source": "https://godly.design/resources",
-      "previewStatus": "robots-disallowed"
+      "previewStatus": "robots-disallowed",
+      "preview": "https://cdn.godly.design/resources/site-inspire/screenshot-image/site-inspire-screenshot-image.png",
+      "previewSource": "publisher-thumbnail"
     },
     {
       "name": "Sidebar Jobs",
@@ -3589,7 +3721,9 @@
       "description": "AI-Powered Design Tools for Faster, Brighter Creative Workflows",
       "url": "https://designmodo.com/",
       "source": "https://godly.design/resources",
-      "previewStatus": "robots-disallowed"
+      "previewStatus": "robots-disallowed",
+      "preview": "https://cdn.godly.design/resources/designmodo/og-image/designmodo-og-image.jpg",
+      "previewSource": "publisher-thumbnail"
     },
     {
       "name": "Iconoir",
@@ -3622,7 +3756,9 @@
       "description": "Unlock limitless creative freedom with royalty-free stock footage and AI-powered generation",
       "url": "https://www.coverr.co/",
       "source": "https://godly.design/resources",
-      "previewStatus": "robots-disallowed"
+      "previewStatus": "robots-disallowed",
+      "preview": "https://cdn.godly.design/resources/coverr/og-image/coverr-og-image.png",
+      "previewSource": "publisher-thumbnail"
     },
     {
       "name": "Epic Jobs",
@@ -3631,7 +3767,9 @@
       "description": "Unlock the next chapter of your design career with curated, high-impact opportunities tailored to your expertise",
       "url": "https://epicjobs.co/",
       "source": "https://godly.design/resources",
-      "previewStatus": "blank-render"
+      "previewStatus": "blank-render",
+      "preview": "https://cdn.godly.design/resources/epic-jobs/screenshot-image/epic-jobs-screenshot-image.png",
+      "previewSource": "publisher-thumbnail"
     },
     {
       "name": "Httpster",
@@ -3652,7 +3790,9 @@
       "description": "Behind-the-scenes insights into the creative process of top designers—your daily dose of inspiration, insight, and inspiration for your…",
       "url": "https://dribbble.com/overtime",
       "source": "https://godly.design/resources",
-      "previewStatus": "robots-disallowed"
+      "previewStatus": "robots-disallowed",
+      "preview": "https://cdn.godly.design/resources/overtime/screenshot-image/overtime-screenshot-image.png",
+      "previewSource": "publisher-thumbnail"
     },
     {
       "name": "Panda",
@@ -3721,7 +3861,9 @@
       "description": "Master UXR with a meticulously curated library of 250+ research tools, frameworks, and insights for impactful design decisions",
       "url": "http://guidetouxr.com/",
       "source": "https://godly.design/resources",
-      "previewStatus": "blank-render"
+      "previewStatus": "blank-render",
+      "preview": "https://cdn.godly.design/resources/guide-to-uxr/screenshot-image/guide-to-uxr-screenshot-image.png",
+      "previewSource": "publisher-thumbnail"
     },
     {
       "name": "Findguidelin.es",
@@ -3742,7 +3884,9 @@
       "description": "Precision typography at your fingertips—curated fonts, instant access, seamless workflows for designers and developers.",
       "url": "https://www.getthefont.com/",
       "source": "https://godly.design/resources",
-      "previewStatus": "blank-render"
+      "previewStatus": "blank-render",
+      "preview": "https://cdn.godly.design/resources/get-the-font/screenshot-image/get-the-font-screenshot-image.png",
+      "previewSource": "publisher-thumbnail"
     },
     {
       "name": "UI Bundle",
@@ -3763,7 +3907,9 @@
       "description": "Exploring the future of design and development through deep conversations with industry leaders",
       "url": "https://www.relay.fm/presentable",
       "source": "https://godly.design/resources",
-      "previewStatus": "robots-disallowed"
+      "previewStatus": "robots-disallowed",
+      "preview": "https://cdn.godly.design/resources/presentable/og-image/presentable-og-image.jpg",
+      "previewSource": "publisher-thumbnail"
     },
     {
       "name": "Fragments",
@@ -3784,7 +3930,9 @@
       "description": "AI-powered, high-fidelity background removal and generator for seamless creative workflows",
       "url": "https://www.remove.bg/",
       "source": "https://godly.design/resources",
-      "previewStatus": "interstitial"
+      "previewStatus": "interstitial",
+      "preview": "https://cdn.godly.design/resources/remove-background/og-image/remove-background-og-image.jpg",
+      "previewSource": "publisher-thumbnail"
     },
     {
       "name": "Atlassian Design",
@@ -3805,7 +3953,9 @@
       "description": "Discover cutting-edge design & dev inspiration, curated for innovation and rapid execution",
       "url": "https://www.uplabs.com/",
       "source": "https://godly.design/resources",
-      "previewStatus": "robots-disallowed"
+      "previewStatus": "robots-disallowed",
+      "preview": "https://cdn.godly.design/resources/uplabs/og-image/uplabs-og-image.png",
+      "previewSource": "publisher-thumbnail"
     },
     {
       "name": "Web Designer News",
@@ -3850,7 +4000,9 @@
       "description": "Master design mastery with expert-led courses, tools, and resources for UI/UX, prototyping, and innovation",
       "url": "https://www.lapa.ninja/learn/",
       "source": "https://godly.design/resources",
-      "previewStatus": "interstitial"
+      "previewStatus": "interstitial",
+      "preview": "https://cdn.godly.design/resources/lapa-learn/screenshot-image/lapa-learn-screenshot-image.png",
+      "previewSource": "publisher-thumbnail"
     },
     {
       "name": "Sketch Repo",
@@ -3859,7 +4011,9 @@
       "description": "Unlock curated Sketch assets, plugins, and inspiration to elevate every design project effortlessly",
       "url": "https://sketchrepo.com/",
       "source": "https://godly.design/resources",
-      "previewStatus": "robots-disallowed"
+      "previewStatus": "robots-disallowed",
+      "preview": "https://cdn.godly.design/resources/sketch-repo/screenshot-image/sketch-repo-screenshot-image.png",
+      "previewSource": "publisher-thumbnail"
     },
     {
       "name": "Wireframe.cc",
@@ -4012,7 +4166,9 @@
       "description": "Premium-grade, effortlessly curated design assets—free for creative professionals",
       "url": "https://freebiesupply.com/",
       "source": "https://godly.design/resources",
-      "previewStatus": "robots-disallowed"
+      "previewStatus": "robots-disallowed",
+      "preview": "https://cdn.godly.design/resources/freebie-supply/og-image/freebie-supply-og-image.png",
+      "previewSource": "publisher-thumbnail"
     },
     {
       "name": "Flinto",
@@ -4033,7 +4189,9 @@
       "description": "IBM Design: Elevating human-centric innovation through purposeful, scalable design practices",
       "url": "https://www.ibm.com/design/practices",
       "source": "https://godly.design/resources",
-      "previewStatus": "robots-disallowed"
+      "previewStatus": "robots-disallowed",
+      "preview": "https://cdn.godly.design/resources/ibm-design/og-image/ibm-design-og-image.jpg",
+      "previewSource": "publisher-thumbnail"
     },
     {
       "name": "Interfaces Pro",
@@ -4114,7 +4272,9 @@
       "description": "Master UX excellence with curated, actionable insights from industry-leading product experiences",
       "url": "https://www.reallygoodux.io/",
       "source": "https://godly.design/resources",
-      "previewStatus": "interstitial"
+      "previewStatus": "interstitial",
+      "preview": "https://cdn.godly.design/resources/really-good-ux/og-image/really-good-ux-og-image.png",
+      "previewSource": "publisher-thumbnail"
     },
     {
       "name": "Scrnshts",
@@ -4231,7 +4391,9 @@
       "description": "Material Design 3: A dynamic, emotion-driven design system for adaptive, expressive, and future-ready digital experiences",
       "url": "https://m3.material.io/",
       "source": "https://godly.design/resources",
-      "previewStatus": "robots-disallowed"
+      "previewStatus": "robots-disallowed",
+      "preview": "https://cdn.godly.design/resources/material-design-3/og-image/material-design-3-og-image.png",
+      "previewSource": "publisher-thumbnail"
     },
     {
       "name": "LottieFiles",
@@ -4240,7 +4402,9 @@
       "description": "Native, scalable animations—effortlessly embedded for seamless web and mobile experiences",
       "url": "https://lottiefiles.com/",
       "source": "https://godly.design/resources",
-      "previewStatus": "robots-disallowed"
+      "previewStatus": "robots-disallowed",
+      "preview": "https://cdn.godly.design/resources/lottiefiles/screenshot-image/lottiefiles-screenshot-image.png",
+      "previewSource": "publisher-thumbnail"
     },
     {
       "name": "Fontpair",
@@ -4333,7 +4497,9 @@
       "description": "Unlock 800M+ openly licensed assets—creative freedom, effortless discovery, and boundless inspiration for designers and developers.",
       "url": "https://openverse.org/",
       "source": "https://godly.design/resources",
-      "previewStatus": "robots-disallowed"
+      "previewStatus": "robots-disallowed",
+      "preview": "https://cdn.godly.design/resources/openverse/screenshot-image/openverse-screenshot-image.png",
+      "previewSource": "publisher-thumbnail"
     },
     {
       "name": "Style Dictionary",
@@ -4366,7 +4532,9 @@
       "description": "Instantly craft modular type scales with precision—design faster, refine cleaner, and deploy effortlessly.",
       "url": "https://typescale.com/",
       "source": "https://godly.design/resources",
-      "previewStatus": "robots-disallowed"
+      "previewStatus": "robots-disallowed",
+      "preview": "https://cdn.godly.design/resources/type-scale/screenshot-image/type-scale-screenshot-image.png",
+      "previewSource": "publisher-thumbnail"
     },
     {
       "name": "Realtime Colors",
@@ -4411,7 +4579,9 @@
       "description": "Instant, actionable accessibility audits for seamless, compliant web design—no dev environment needed.",
       "url": "https://wave.webaim.org/",
       "source": "https://godly.design/resources",
-      "previewStatus": "robots-disallowed"
+      "previewStatus": "robots-disallowed",
+      "preview": "https://cdn.godly.design/resources/wave/screenshot-image/wave-screenshot-image.png",
+      "previewSource": "publisher-thumbnail"
     },
     {
       "name": "Tokens Studio",
@@ -4432,7 +4602,9 @@
       "description": "Seamlessly audit accessibility in real-time across browsers and CI pipelines",
       "url": "https://www.deque.com/axe/",
       "source": "https://godly.design/resources",
-      "previewStatus": "robots-disallowed"
+      "previewStatus": "robots-disallowed",
+      "preview": "https://cdn.godly.design/resources/axe-devtools/screenshot-image/axe-devtools-screenshot-image.png",
+      "previewSource": "publisher-thumbnail"
     },
     {
       "name": "ICONES",
@@ -4453,7 +4625,9 @@
       "description": "Master design craft with curated, actionable insights for intentional, high-quality interfaces",
       "url": "https://www.interfacecraft.dev/",
       "source": "https://godly.design/resources",
-      "previewStatus": "robots-disallowed"
+      "previewStatus": "robots-disallowed",
+      "preview": "https://cdn.godly.design/resources/interface-craft/screenshot-image/interface-craft-screenshot-image.png",
+      "previewSource": "publisher-thumbnail"
     },
     {
       "name": "WebAIM Contrast Checker",
@@ -4474,7 +4648,9 @@
       "description": "Discover refined, real-time web design inspiration—curated for modern creators to spark creativity and elevate projects effortlessly.",
       "url": "https://recent.design/",
       "source": "https://godly.design/resources",
-      "previewStatus": "robots-disallowed"
+      "previewStatus": "robots-disallowed",
+      "preview": "https://cdn.godly.design/resources/recent/screenshot-image/recent-screenshot-image.png",
+      "previewSource": "publisher-thumbnail"
     },
     {
       "name": "Lucide",
@@ -4627,7 +4803,9 @@
       "description": "Google’s definitive resource for modern web excellence—performance, accessibility, and best practices distilled for designers and…",
       "url": "https://web.dev/",
       "source": "https://godly.design/resources",
-      "previewStatus": "robots-disallowed"
+      "previewStatus": "robots-disallowed",
+      "preview": "https://cdn.godly.design/resources/web-dev/screenshot-image/web-dev-screenshot-image.png",
+      "previewSource": "publisher-thumbnail"
     },
     {
       "name": "Refactoring UI",
@@ -4636,7 +4814,9 @@
       "description": "Master UI design principles with actionable insights for builders, elevating interfaces from functional to intuitive and delightful",
       "url": "https://www.refactoringui.com/",
       "source": "https://godly.design/resources",
-      "previewStatus": "robots-disallowed"
+      "previewStatus": "robots-disallowed",
+      "preview": "https://cdn.godly.design/resources/refactoring-ui/screenshot-image/refactoring-ui-screenshot-image.png",
+      "previewSource": "publisher-thumbnail"
     },
     {
       "name": "Landingfolio",
@@ -4657,7 +4837,9 @@
       "description": "Discover authentic, real-world user flows—end-to-end, unfiltered, and actionable for seamless design and development.",
       "url": "https://pageflows.com/",
       "source": "https://godly.design/resources",
-      "previewStatus": "robots-disallowed"
+      "previewStatus": "robots-disallowed",
+      "preview": "https://cdn.godly.design/resources/page-flows/screenshot-image/page-flows-screenshot-image.png",
+      "previewSource": "publisher-thumbnail"
     },
     {
       "name": "Refero",
@@ -4666,7 +4848,9 @@
       "description": "A meticulously curated UI reference library where every pattern is searchable, elevating design precision for modern creators",
       "url": "https://refero.design/",
       "source": "https://godly.design/resources",
-      "previewStatus": "robots-disallowed"
+      "previewStatus": "robots-disallowed",
+      "preview": "https://cdn.godly.design/resources/refero/screenshot-image/refero-screenshot-image.png",
+      "previewSource": "publisher-thumbnail"
     },
     {
       "name": "Storyset",
@@ -4759,7 +4943,9 @@
       "description": "Collaborative whiteboarding for seamless workflows, workshops, and early product structure—unified in Figma’s FigJam",
       "url": "https://www.figma.com/figjam/",
       "source": "https://godly.design/resources",
-      "previewStatus": "robots-disallowed"
+      "previewStatus": "robots-disallowed",
+      "preview": "https://cdn.godly.design/resources/figjam/og-image/figjam-og-image.png",
+      "previewSource": "publisher-thumbnail"
     },
     {
       "name": "Storybook",
@@ -4780,7 +4966,9 @@
       "description": "Unify design systems, AI agents, and engineering workflows into a single, scalable knowledge platform",
       "url": "https://www.supernova.io/",
       "source": "https://godly.design/resources",
-      "previewStatus": "robots-disallowed"
+      "previewStatus": "robots-disallowed",
+      "preview": "https://cdn.godly.design/resources/supernova/og-image/supernova-og-image.png",
+      "previewSource": "publisher-thumbnail"
     },
     {
       "name": "zeroheight",
@@ -6863,6 +7051,1642 @@
       "previewSource": "local-render",
       "previewCaptured": "2026-12-10",
       "previewPage": "https://www.thoseguys.studio/projets/spcb"
+    },
+    {
+      "name": "ShadcnSpace",
+      "section": "tools",
+      "category": "All",
+      "description": "The best tools and software curated for designers, creative technologists, and engineers.",
+      "url": "https://shadcnspace.com/",
+      "source": "https://godly.design/tools",
+      "preview": "https://cdn.godly.design/resources/shadcnspace/og-image/shadcnspace-og-image.webp",
+      "previewSource": "publisher-thumbnail"
+    },
+    {
+      "name": "Framer",
+      "section": "tools",
+      "category": "No-code / site builders",
+      "description": "BLACKFRIDAY26Copied!FFramerNo-code / site buildersInteractive visual website builder with CMS, built-in hosting, and freeform canvas.",
+      "url": "https://www.framer.com/black-friday",
+      "source": "https://godly.design/tools",
+      "preview": "https://cdn.godly.design/sponsor/Framer.jpg",
+      "previewSource": "publisher-thumbnail"
+    },
+    {
+      "name": "Viktor",
+      "section": "tools",
+      "category": "AI",
+      "description": "The AI employee for your team living in Slack and Teams, connecting to 9,800+ tools.",
+      "url": "https://ref.viktor.com/godly-design",
+      "source": "https://godly.design/tools"
+    },
+    {
+      "name": "VoiceOS",
+      "section": "tools",
+      "category": "AI",
+      "description": "Voice-to-text AI that turns natural speech into polished writing instantly across all apps.",
+      "url": "https://voiceos.com/r",
+      "source": "https://godly.design/tools"
+    },
+    {
+      "name": "Postiz",
+      "section": "tools",
+      "category": "AI",
+      "description": "Open-source social media scheduling and AI-powered publishing platform.",
+      "url": "https://postiz.pro/godly-design",
+      "source": "https://godly.design/tools",
+      "preview": "https://cdn.godly.design/tools/postiz/og-image/postiz-og-image.png",
+      "previewSource": "publisher-thumbnail"
+    },
+    {
+      "name": "Adobe Creative Cloud Pro",
+      "section": "tools",
+      "category": "Design apps",
+      "description": "The essential suite of industry-standard creative desktop apps and services.",
+      "url": "https://www.adobe.com/products/special-offers.html",
+      "source": "https://godly.design/tools",
+      "preview": "https://cdn.godly.design/tools/adobe-xd/logo-image/adobe-xd-logo-image.png",
+      "previewSource": "publisher-thumbnail"
+    },
+    {
+      "name": "CleanShot",
+      "section": "tools",
+      "category": "Design apps",
+      "description": "Premier macOS screenshot and screen recording application with built-in cloud sharing.",
+      "url": "https://cleanshot.com/pricing",
+      "source": "https://godly.design/tools",
+      "preview": "https://cdn.godly.design/tools/cleanshot-x/logo-image/cleanshot-x-logo-image.png",
+      "previewSource": "publisher-thumbnail"
+    },
+    {
+      "name": "ElevenLabs",
+      "section": "tools",
+      "category": "SaaS / AI creative tools",
+      "description": "Realistic AI voice cloning, text-to-speech, and generative audio technology.",
+      "url": "https://elevenlabs.io/black-friday-promo",
+      "source": "https://godly.design/tools",
+      "preview": "https://cdn.godly.design/tools/elevenlabs/logo-image/elevenlabs-logo-image.png",
+      "previewSource": "publisher-thumbnail"
+    },
+    {
+      "name": "Runable",
+      "section": "tools",
+      "category": "No-code / site builders",
+      "description": "Autonomous AI design and development agent that crafts functional websites and content.",
+      "url": "https://runable.com/pricing",
+      "source": "https://godly.design/tools",
+      "preview": "https://cdn.godly.design/tools/runable/logo-image/runable-logo-image.png",
+      "previewSource": "publisher-thumbnail"
+    },
+    {
+      "name": "Clip Studio Paint",
+      "section": "tools",
+      "category": "Design apps",
+      "description": "Standard illustration, comic creation, and 2D frame-by-frame animation software.",
+      "url": "https://www.clipstudio.net/en/purchase/",
+      "source": "https://godly.design/tools"
+    },
+    {
+      "name": "ON1 Photo RAW 2027",
+      "section": "tools",
+      "category": "Design apps / photo",
+      "description": "All-in-one professional RAW photo editor, HDR merger, and asset organizer.",
+      "url": "https://www.on1.com/landing/black-friday/",
+      "source": "https://godly.design/tools"
+    },
+    {
+      "name": "Topaz Labs",
+      "section": "tools",
+      "category": "Design apps / photo",
+      "description": "AI video and image quality enhancement software with neural upscaling and noise reduction.",
+      "url": "https://www.topazlabs.com/sale",
+      "source": "https://godly.design/tools"
+    },
+    {
+      "name": "Siter.io",
+      "section": "tools",
+      "category": "No-code / site builders",
+      "description": "No-code visual website builder with complete free-form design freedom on canvas.",
+      "url": "https://siter.io/black-friday",
+      "source": "https://godly.design/tools"
+    },
+    {
+      "name": "Hostinger",
+      "section": "tools",
+      "category": "Hosting",
+      "description": "High-speed cloud, VPS, and WordPress web hosting with integrated AI site builders.",
+      "url": "https://www.hostinger.com/black-friday",
+      "source": "https://godly.design/tools"
+    },
+    {
+      "name": "Kinsta",
+      "section": "tools",
+      "category": "Hosting",
+      "description": "Premium managed WordPress and cloud hosting powered by Google Cloud Platform.",
+      "url": "https://kinsta.com/black-friday/",
+      "source": "https://godly.design/tools"
+    },
+    {
+      "name": "GitKraken Pro",
+      "section": "tools",
+      "category": "Dev tools",
+      "description": "Intuitive visual Git GUI client, merge conflict resolver, and workspace management tool.",
+      "url": "https://www.gitkraken.com/black-friday-2026",
+      "source": "https://godly.design/tools"
+    },
+    {
+      "name": "Tower",
+      "section": "tools",
+      "category": "Dev tools",
+      "description": "Powerful, streamlined desktop Git client for macOS and Windows developer workflows.",
+      "url": "https://www.git-tower.com/pricing",
+      "source": "https://godly.design/tools"
+    },
+    {
+      "name": "Genymotion SaaS Unlimited",
+      "section": "tools",
+      "category": "Dev tools",
+      "description": "Cloud-based virtual Android device emulator for automated QA and app testing.",
+      "url": "https://www.genymotion.com/blog/black-friday-offer-2026/",
+      "source": "https://godly.design/tools"
+    },
+    {
+      "name": "PixelVault",
+      "section": "tools",
+      "category": "Dev tools",
+      "description": "Scalable image hosting, optimization, and edge CDN platform tailored for developers.",
+      "url": "https://pixelvault.dev/blackfriday/",
+      "source": "https://godly.design/tools"
+    },
+    {
+      "name": "Luminar",
+      "section": "tools",
+      "category": "Design apps / photo",
+      "description": "AI photo editing software with sky replacement, portrait retouching, and RAW tools.",
+      "url": "https://skylum.com/pricing",
+      "source": "https://godly.design/tools"
+    },
+    {
+      "name": "DxO",
+      "section": "tools",
+      "category": "Design apps / photo",
+      "description": "Optics-calibrated RAW processing, denoising, and chromatic aberration correction software.",
+      "url": "https://www.dxo.com/",
+      "source": "https://godly.design/tools"
+    },
+    {
+      "name": "Hosting.com",
+      "section": "tools",
+      "category": "Hosting",
+      "description": "High-availability web hosting platform with NVMe SSDs and global CDN caching.",
+      "url": "https://hosting.com/black-friday/",
+      "source": "https://godly.design/tools"
+    },
+    {
+      "name": "Wasmer",
+      "section": "tools",
+      "category": "Dev tools / hosting",
+      "description": "WebAssembly runtime and cloud platform for deploying server-side containers anywhere.",
+      "url": "https://wasmer.io/pricing",
+      "source": "https://godly.design/tools"
+    },
+    {
+      "name": "Cloudways",
+      "section": "tools",
+      "category": "Hosting",
+      "description": "Managed multi-cloud hosting on DigitalOcean, AWS, and GCP with automated caching.",
+      "url": "https://www.cloudways.com/en/",
+      "source": "https://godly.design/tools"
+    },
+    {
+      "name": "MightyShare",
+      "section": "tools",
+      "category": "Design apps / social images",
+      "description": "Dynamic social share and Open Graph image generation API for web applications.",
+      "url": "https://mightyshare.io/pricing",
+      "source": "https://godly.design/tools"
+    },
+    {
+      "name": "AppSumo",
+      "section": "tools",
+      "category": "SaaS marketplace",
+      "description": "Leading marketplace for lifetime software deals and discounted SaaS tools for founders.",
+      "url": "https://appsumo.com/collections/black-friday/",
+      "source": "https://godly.design/tools"
+    },
+    {
+      "name": "DreamHost",
+      "section": "tools",
+      "category": "Hosting",
+      "description": "Reliable web hosting, fast WordPress installations, and custom domain registrations.",
+      "url": "https://www.dreamhost.com/",
+      "source": "https://godly.design/tools"
+    },
+    {
+      "name": "Kittl",
+      "section": "tools",
+      "category": "Design apps",
+      "description": "Browser-based graphic design tool with advanced typography, layouts, and AI generation.",
+      "url": "https://www.kittl.com/blogs/black-friday-2026-our-biggest-deal-yet/",
+      "source": "https://godly.design/tools"
+    },
+    {
+      "name": "Atmos",
+      "section": "tools",
+      "category": "Design apps / color systems",
+      "description": "Modern color palette generator and contrast auditor for digital design systems.",
+      "url": "https://atmos.style/black-friday",
+      "source": "https://godly.design/tools"
+    },
+    {
+      "name": "Elementor",
+      "section": "tools",
+      "category": "No-code / site builders",
+      "description": "Leading visual drag-and-drop website builder for WordPress creators and agencies.",
+      "url": "https://elementor.com/blog/black-friday-2026/",
+      "source": "https://godly.design/tools"
+    },
+    {
+      "name": "CorelDRAW Graphics Suite",
+      "section": "tools",
+      "category": "Design apps",
+      "description": "Professional vector illustration, layout, photo editing, and typography software.",
+      "url": "https://www.coreldraw.com/en/special-offers/",
+      "source": "https://godly.design/tools"
+    },
+    {
+      "name": "Divi (Elegant Themes)",
+      "section": "tools",
+      "category": "No-code / WordPress site builders",
+      "description": "Visual drag-and-drop WordPress website builder and theme ecosystem.",
+      "url": "https://www.elegantthemes.com/black-friday-2026/",
+      "source": "https://godly.design/tools"
+    },
+    {
+      "name": "Namecheap",
+      "section": "tools",
+      "category": "Hosting",
+      "description": "Affordable domain registrar, shared web hosting, and SSL certificate provider.",
+      "url": "https://www.namecheap.com/domain-web-hosting-ssl-deals/black-friday/",
+      "source": "https://godly.design/tools"
+    },
+    {
+      "name": "Vultr",
+      "section": "tools",
+      "category": "Dev tools / hosting",
+      "description": "High-performance cloud compute, GPU infrastructure, and scalable block storage.",
+      "url": "https://www.vultr.com/",
+      "source": "https://godly.design/tools"
+    },
+    {
+      "name": "Magica",
+      "section": "tools",
+      "category": "Design apps / AI",
+      "description": "Generative AI creative suite for synthesizing images, videos, and multi-modal concepts.",
+      "url": "https://magica.com/pricing",
+      "source": "https://godly.design/tools"
+    },
+    {
+      "name": "n8n",
+      "section": "tools",
+      "category": "Dev tools",
+      "description": "Self-hostable workflow automation and node-based AI integration platform.",
+      "url": "https://n8n.io/pricing",
+      "source": "https://godly.design/tools"
+    },
+    {
+      "name": "AI Fiesta",
+      "section": "tools",
+      "category": "Design apps / AI",
+      "description": "One workspace to access and compare many AI models.",
+      "url": "https://aifiesta.ai/",
+      "source": "https://godly.design/tools"
+    },
+    {
+      "name": "Aymo AI",
+      "section": "tools",
+      "category": "Design apps / AI",
+      "description": "Multi-model generative AI workspace combining smart chat, image creation, and writing tools.",
+      "url": "https://aymo.ai/blog/black-friday-deals-on-ai-tools",
+      "source": "https://godly.design/tools"
+    },
+    {
+      "name": "Clico",
+      "section": "tools",
+      "category": "Design apps / AI",
+      "description": "AI content studio tailored for rapid visual asset drafting, copywriting, and media production.",
+      "url": "https://tryclico.com/",
+      "source": "https://godly.design/tools"
+    },
+    {
+      "name": "Poppy AI",
+      "section": "tools",
+      "category": "Design apps / AI",
+      "description": "Visual infinite canvas for orchestrating AI generation, research notes, and creative thought.",
+      "url": "https://getpoppy.ai/",
+      "source": "https://godly.design/tools"
+    },
+    {
+      "name": "Context.dev",
+      "section": "tools",
+      "category": "Dev tools",
+      "description": "Developer APIs for web scraping, intelligent crawling, and LLM-ready structured data extraction.",
+      "url": "https://context.dev/",
+      "source": "https://godly.design/tools"
+    },
+    {
+      "name": "TypeUI",
+      "section": "tools",
+      "category": "Design apps",
+      "description": "AI design inspiration, typography prompts, and visitor conversion tracking platform.",
+      "url": "https://typeui.sh/",
+      "source": "https://godly.design/tools"
+    },
+    {
+      "name": "Replo",
+      "section": "tools",
+      "category": "No-code / site builders",
+      "description": "High-converting Shopify landing page builder with pre-built components and analytics.",
+      "url": "https://www.replo.app/pricing",
+      "source": "https://godly.design/tools"
+    },
+    {
+      "name": "Durable",
+      "section": "tools",
+      "category": "No-code / site builders",
+      "description": "Instant AI website generator with integrated CRM, invoicing, and marketing tools.",
+      "url": "https://durable.com/pricing",
+      "source": "https://godly.design/tools"
+    },
+    {
+      "name": "Firecrawl",
+      "section": "tools",
+      "category": "Dev tools",
+      "description": "High-speed web scraper and crawler that turns any website into clean markdown for AI agents.",
+      "url": "https://www.firecrawl.dev/pricing",
+      "source": "https://godly.design/tools"
+    },
+    {
+      "name": "Shotbase",
+      "section": "tools",
+      "category": "Design apps",
+      "description": "AI-powered macOS screen capture organizer that catalogs and transcribes screen recordings.",
+      "url": "https://shotbase.com/",
+      "source": "https://godly.design/tools"
+    },
+    {
+      "name": "Cap",
+      "section": "tools",
+      "category": "Design apps",
+      "description": "Lightweight open-source screen recorder and instant sharing tool as a Loom alternative.",
+      "url": "https://cap.so/pricing",
+      "source": "https://godly.design/tools"
+    },
+    {
+      "name": "TablePlus",
+      "section": "tools",
+      "category": "Dev tools",
+      "description": "Modern, native visual database management client for macOS, Windows, and Linux.",
+      "url": "https://tableplus.com/pricing",
+      "source": "https://godly.design/tools"
+    },
+    {
+      "name": "Proxyman",
+      "section": "tools",
+      "category": "Dev tools",
+      "description": "High-performance native macOS HTTP debugging proxy with SSL traffic inspection.",
+      "url": "https://proxyman.com/pricing",
+      "source": "https://godly.design/tools"
+    },
+    {
+      "name": "JuxtaCode",
+      "section": "tools",
+      "category": "Dev tools",
+      "description": "Native macOS visual Git diff tool, branch comparison, and 3-way merge resolver.",
+      "url": "https://juxtacode.app/",
+      "source": "https://godly.design/tools"
+    },
+    {
+      "name": "Sitely",
+      "section": "tools",
+      "category": "No-code / site builders",
+      "description": "Intuitive free-form visual website builder and canvas design tool for Mac and iPad.",
+      "url": "https://sitely.app/blog/black-friday-2026.html",
+      "source": "https://godly.design/tools"
+    },
+    {
+      "name": "JetBrains",
+      "section": "tools",
+      "category": "IDEs",
+      "description": "Professional developer IDEs and tools for software teams and developers.",
+      "url": "https://blog.jetbrains.com/blog/2026/11/25/black-friday-2026/",
+      "source": "https://godly.design/tools"
+    },
+    {
+      "name": "ZipWP",
+      "section": "tools",
+      "category": "No-code / site builders",
+      "description": "AI website builder for rapid, full-site WordPress creation.",
+      "url": "https://zipwp.com/black-friday/",
+      "source": "https://godly.design/tools"
+    },
+    {
+      "name": "VEED",
+      "section": "tools",
+      "category": "Design apps / video",
+      "description": "Online video editing, subtitles generator, and screen recording studio.",
+      "url": "https://www.veed.io/tools/black-friday",
+      "source": "https://godly.design/tools"
+    },
+    {
+      "name": "Brizy",
+      "section": "tools",
+      "category": "No-code / site builders",
+      "description": "No-code website and high-converting landing page visual builder.",
+      "url": "https://www.brizy.io/black-friday",
+      "source": "https://godly.design/tools"
+    },
+    {
+      "name": "WP Rocket",
+      "section": "tools",
+      "category": "Dev tools / WordPress",
+      "description": "Leading WordPress caching and performance optimization plugin.",
+      "url": "https://wp-rocket.me/black-friday-2026/",
+      "source": "https://godly.design/tools"
+    },
+    {
+      "name": "Meku",
+      "section": "tools",
+      "category": "No-code / site builders",
+      "description": "AI builder that turns prompts or Figma into web apps.",
+      "url": "https://meku.dev/pricing",
+      "source": "https://godly.design/tools"
+    },
+    {
+      "name": "aescripts + aeplugins",
+      "section": "tools",
+      "category": "Design apps / motion",
+      "description": "After Effects, Premiere, and film plugins and scripts.",
+      "url": "https://aescripts.com/",
+      "source": "https://godly.design/tools"
+    },
+    {
+      "name": "Static.app",
+      "section": "tools",
+      "category": "Hosting",
+      "description": "Static website hosting with custom domains and SSL.",
+      "url": "https://static.app/black-friday",
+      "source": "https://godly.design/tools"
+    },
+    {
+      "name": "RunJS",
+      "section": "tools",
+      "category": "Dev tools",
+      "description": "Desktop JavaScript and TypeScript scratchpad with instant evaluation.",
+      "url": "https://runjs.app/buy",
+      "source": "https://godly.design/tools"
+    },
+    {
+      "name": "TweakTick",
+      "section": "tools",
+      "category": "SaaS for designers",
+      "description": "Client feedback and approval tool for websites, images, PDFs, and video.",
+      "url": "https://tweaktick.com/founding",
+      "source": "https://godly.design/tools"
+    },
+    {
+      "name": "Greyscalegorilla",
+      "section": "tools",
+      "category": "Design apps / 3D",
+      "description": "Cinema 4D plugins, 3D materials, models, and HDRIs.",
+      "url": "https://greyscalegorilla.com/pricing/",
+      "source": "https://godly.design/tools"
+    },
+    {
+      "name": "Krumzi",
+      "section": "tools",
+      "category": "Design apps / AI",
+      "description": "AI tool for editable flyers, social posts, carousels, and video.",
+      "url": "https://www.krumzi.com/pricing",
+      "source": "https://godly.design/tools"
+    },
+    {
+      "name": "Cutfac",
+      "section": "tools",
+      "category": "Design apps / video",
+      "description": "Mac app that uses a coding agent to make product videos.",
+      "url": "https://cutfac.com/pricing",
+      "source": "https://godly.design/tools"
+    },
+    {
+      "name": "Liite",
+      "section": "tools",
+      "category": "No-code / site builders",
+      "description": "Visual, code, and AI website builder with a lifetime Pro bundle.",
+      "url": "https://liite.co/lifetime",
+      "source": "https://godly.design/tools"
+    },
+    {
+      "name": "ChemiCloud",
+      "section": "tools",
+      "category": "Hosting",
+      "description": "Web and WordPress hosting with LiteSpeed and free migration.",
+      "url": "https://chemicloud.com/black-friday-web-hosting-deals",
+      "source": "https://godly.design/tools"
+    },
+    {
+      "name": "HostPapa",
+      "section": "tools",
+      "category": "Hosting",
+      "description": "Web, WordPress, and website-builder hosting.",
+      "url": "https://www.hostpapa.com/deals/",
+      "source": "https://godly.design/tools"
+    },
+    {
+      "name": "SiteGround",
+      "section": "tools",
+      "category": "Hosting",
+      "description": "Managed web and WordPress hosting.",
+      "url": "https://www.siteground.com/web-hosting.htm",
+      "source": "https://godly.design/tools"
+    },
+    {
+      "name": "FlyWP",
+      "section": "tools",
+      "category": "Hosting / WordPress",
+      "description": "Control panel for managing WordPress sites and servers.",
+      "url": "https://flywp.com/black-friday-deals/",
+      "source": "https://godly.design/tools"
+    },
+    {
+      "name": "OpenArt",
+      "section": "tools",
+      "category": "Design apps",
+      "description": "AI image and video platform with 100+ creative models.",
+      "url": "https://openart.ai/pricing",
+      "source": "https://godly.design/tools"
+    },
+    {
+      "name": "Bimg AI",
+      "section": "tools",
+      "category": "Design apps",
+      "description": "AI image and video generator for product and campaign visuals.",
+      "url": "https://bimg.ai/black-friday",
+      "source": "https://godly.design/tools"
+    },
+    {
+      "name": "Bluehost",
+      "section": "tools",
+      "category": "Hosting",
+      "description": "WordPress and shared web hosting with a free domain.",
+      "url": "https://www.bluehost.com/hosting/shared",
+      "source": "https://godly.design/tools"
+    },
+    {
+      "name": "dochost",
+      "section": "tools",
+      "category": "Hosting / dev tools",
+      "description": "Hosts HTML and Markdown pages with shareable links for AI workflows.",
+      "url": "https://dochost.io/",
+      "source": "https://godly.design/tools"
+    },
+    {
+      "name": "Linger",
+      "section": "tools",
+      "category": "Design apps",
+      "description": "Local-first Mac app for saving design references and notes.",
+      "url": "https://withlinger.com/black-friday/",
+      "source": "https://godly.design/tools"
+    },
+    {
+      "name": "Dirstarter",
+      "section": "tools",
+      "category": "Dev tools / templates",
+      "description": "Next.js directory template with payments, SEO, and an MCP server.",
+      "url": "https://dirstarter.com/",
+      "source": "https://godly.design/tools"
+    },
+    {
+      "name": "HDRI Hub",
+      "section": "tools",
+      "category": "Design assets / 3D",
+      "description": "High-res HDRI skies and lights for 3D and arch-viz.",
+      "url": "https://www.hdri-hub.com/shop/hdri",
+      "source": "https://godly.design/tools"
+    },
+    {
+      "name": "ShipRust",
+      "section": "tools",
+      "category": "Dev tools",
+      "description": "Rust SaaS starter with auth, payments, analytics, and AI tooling.",
+      "url": "https://shiprust.com/",
+      "source": "https://godly.design/tools"
+    },
+    {
+      "name": "Laravel Herd",
+      "section": "tools",
+      "category": "Dev tools",
+      "description": "Native PHP and Laravel local development environment for Mac and Windows.",
+      "url": "https://herd.laravel.com/",
+      "source": "https://godly.design/tools"
+    },
+    {
+      "name": "OVHcloud",
+      "section": "tools",
+      "category": "Hosting",
+      "description": "Cloud, VPS, and dedicated server hosting.",
+      "url": "https://us.ovhcloud.com/deals/",
+      "source": "https://godly.design/tools"
+    },
+    {
+      "name": "Insert Frame",
+      "section": "tools",
+      "category": "Framer plugins",
+      "description": "Framer plugins for Shopify, forms, CMS, video, and maps.",
+      "url": "https://insertframe.io/blog/best-framer-black-friday-deals-2026",
+      "source": "https://godly.design/tools"
+    },
+    {
+      "name": "Thenty",
+      "section": "tools",
+      "category": "Framer plugins",
+      "description": "Framer plugin for member accounts, gated content, and payments.",
+      "url": "https://thenty.io/pricing",
+      "source": "https://godly.design/tools"
+    },
+    {
+      "name": "LottieGo",
+      "section": "tools",
+      "category": "Design apps",
+      "description": "Mac app that shrinks Lottie files and exports video locally.",
+      "url": "https://lottiego.com/black-friday",
+      "source": "https://godly.design/tools"
+    },
+    {
+      "name": "Vector Ink",
+      "section": "tools",
+      "category": "Design apps",
+      "description": "Browser SVG editor and vector design tool.",
+      "url": "https://vectorink.io/black-friday",
+      "source": "https://godly.design/tools"
+    },
+    {
+      "name": "Diagramly",
+      "section": "tools",
+      "category": "Design apps / AI",
+      "description": "AI diagram generator from text, screenshots, and whiteboard photos.",
+      "url": "https://diagramly.ai/pricing",
+      "source": "https://godly.design/tools"
+    },
+    {
+      "name": "SoarStarter",
+      "section": "tools",
+      "category": "Dev tools / templates",
+      "description": "Starter kits for web, mobile, and desktop with auth and payments.",
+      "url": "https://soarstarter.com/",
+      "source": "https://godly.design/tools"
+    },
+    {
+      "name": "ThreeDee",
+      "section": "tools",
+      "category": "Design assets / 3D",
+      "description": "Stylized rigged 3D characters, models, and modular packs.",
+      "url": "https://www.threedee.design/black-friday/",
+      "source": "https://godly.design/tools"
+    },
+    {
+      "name": "TanStarter",
+      "section": "tools",
+      "category": "Dev tools / templates",
+      "description": "TanStack Start SaaS boilerplate for Cloudflare Workers.",
+      "url": "https://tanstarter.dev/",
+      "source": "https://godly.design/tools"
+    },
+    {
+      "name": "MkSaaS",
+      "section": "tools",
+      "category": "Dev tools / templates",
+      "description": "Next.js starter with authentication, billing, and AI features.",
+      "url": "https://mksaas.com/",
+      "source": "https://godly.design/tools"
+    },
+    {
+      "name": "Control",
+      "section": "tools",
+      "category": "No-code / site builders",
+      "description": "Freehand website builder for designers, with hosting and a design canvas.",
+      "url": "https://cntrl.site/black-friday-2026",
+      "source": "https://godly.design/tools"
+    },
+    {
+      "name": "LogoGoGo",
+      "section": "tools",
+      "category": "Design apps",
+      "description": "Turns one SVG logo into color versions and a client portal.",
+      "url": "https://logogogo.app/pricing",
+      "source": "https://godly.design/tools"
+    },
+    {
+      "name": "Rindraw",
+      "section": "tools",
+      "category": "Design apps",
+      "description": "Drawing and painting app for iPad, iPhone, and Mac.",
+      "url": "https://rindraw.com/black-friday-2026/",
+      "source": "https://godly.design/tools"
+    },
+    {
+      "name": "Backpack for Laravel",
+      "section": "tools",
+      "category": "Dev tools",
+      "description": "Laravel admin panel with CRUD, add-ons, and Figma templates.",
+      "url": "https://backpackforlaravel.com/black-friday",
+      "source": "https://godly.design/tools"
+    },
+    {
+      "name": "FormBold",
+      "section": "tools",
+      "category": "Dev tools",
+      "description": "Form backend that sends submissions to email, Slack, or Notion.",
+      "url": "https://formbold.com/pricing",
+      "source": "https://godly.design/tools"
+    },
+    {
+      "name": "Flow",
+      "section": "resources",
+      "category": "Books",
+      "description": "Unlock deep flow states to elevate creativity, productivity, and fulfillment in design and development",
+      "url": "https://www.amazon.co.uk/Flow-Psychology-Happiness-Mihaly-Csikszentmihalyi-ebook/dp/B00GO8HZIW/ref=as_li_ss_tl?dchild=1&keywords=Flow%3A+The+Psychology+of+Happiness&qid=1586805829&sr=8-1&linkCode=ll1&tag=kylerdesign-21&linkId=98e347e57ea21a04d426ed1c0d4a25f7&language=en_GB",
+      "source": "https://godly.design/resources",
+      "preview": "https://cdn.godly.design/resources/flow/screenshot-image/flow-screenshot-image.png",
+      "previewSource": "publisher-thumbnail"
+    },
+    {
+      "name": "Flux Academy AI Web Design Collection",
+      "section": "resources",
+      "category": "Courses",
+      "description": "Comprehensive masterclass series on designing and launching high-converting AI-driven websites.",
+      "url": "https://www.flux-academy.com/black-friday",
+      "source": "https://godly.design/resources",
+      "preview": "https://cdn.godly.design/resources/flux/logo-image/flux-logo-image.jpg",
+      "previewSource": "publisher-thumbnail"
+    },
+    {
+      "name": "Ui8 All Access",
+      "section": "resources",
+      "category": "Design assets marketplace",
+      "description": "Vast marketplace of curated UI kits, design systems, illustrations, and 3D icons.",
+      "url": "https://ui8.net/sale",
+      "source": "https://godly.design/resources",
+      "preview": "https://cdn.godly.design/resources/ui8/logo-image/ui8-logo-image.jpg",
+      "previewSource": "publisher-thumbnail"
+    },
+    {
+      "name": "TNCFlow",
+      "section": "resources",
+      "category": "Webflow, Framer & Figma templates",
+      "description": "Modular Webflow template library and component system for client websites.",
+      "url": "https://tncflow.com/black-friday-website-template-deals-2026/",
+      "source": "https://godly.design/resources",
+      "preview": "https://cdn.godly.design/resources/flow/logo-image/flow-logo-image.jpg",
+      "previewSource": "publisher-thumbnail"
+    },
+    {
+      "name": "Lineicons",
+      "section": "resources",
+      "category": "Icons",
+      "description": "Consistent vector icon system featuring thousands of essential UI symbols for developers.",
+      "url": "https://lineicons.com/pricing",
+      "source": "https://godly.design/resources",
+      "preview": "https://cdn.godly.design/resources/line-icons/logo-image/line-icons-logo-image.jpg",
+      "previewSource": "publisher-thumbnail"
+    },
+    {
+      "name": "Craftwork Lifetime Pro",
+      "section": "resources",
+      "category": "UI kits & design assets",
+      "description": "All-inclusive design asset subscription with UI kits, fonts, 3D packs, and templates.",
+      "url": "https://craftwork.design/black-friday",
+      "source": "https://godly.design/resources"
+    },
+    {
+      "name": "shadcncraft",
+      "section": "resources",
+      "category": "UI kits / Figma & React",
+      "description": "Production-ready shadcn/ui blocks and design kits for Figma and React applications.",
+      "url": "https://shadcncraft.com/blog/black-friday-2026",
+      "source": "https://godly.design/resources"
+    },
+    {
+      "name": "LS Graphics",
+      "section": "resources",
+      "category": "Mockups",
+      "description": "Ultra-realistic device mockups, branding scenes, and in-browser mockups visualizer.",
+      "url": "https://www.ls.graphics/",
+      "source": "https://godly.design/resources"
+    },
+    {
+      "name": "Pixelbuddha",
+      "section": "resources",
+      "category": "Design assets",
+      "description": "Curated membership library of premium fonts, mockups, vectors, and UI design assets.",
+      "url": "https://pixelbuddha.net/pricing",
+      "source": "https://godly.design/resources"
+    },
+    {
+      "name": "Mr.Mockup",
+      "section": "resources",
+      "category": "Mockups",
+      "description": "Photorealistic packaging, device, and stationery PSD mockups for visual branding.",
+      "url": "https://mrmockup.com/",
+      "source": "https://godly.design/resources"
+    },
+    {
+      "name": "RetroSupply Co.",
+      "section": "resources",
+      "category": "Brushes & design assets",
+      "description": "Authentic vintage brushes, half-tones, and texture kits for Photoshop and Procreate.",
+      "url": "https://www.retrosupply.co/",
+      "source": "https://godly.design/resources"
+    },
+    {
+      "name": "Yellow Images",
+      "section": "resources",
+      "category": "Mockups",
+      "description": "High-resolution 3D object and product packaging mockups with customizable layers.",
+      "url": "https://www.yellowimages.com/",
+      "source": "https://godly.design/resources"
+    },
+    {
+      "name": "True Grit Texture Supply",
+      "section": "resources",
+      "category": "Brushes & textures",
+      "description": "Distressed ink, grain textures, and realistic print effects for digital illustrators.",
+      "url": "https://www.truegrittexturesupply.com/",
+      "source": "https://godly.design/resources"
+    },
+    {
+      "name": "SaaSykit",
+      "section": "resources",
+      "category": "Boilerplates & starter kits",
+      "description": "Production-ready Laravel starter kit and SaaS boilerplate with billing and auth.",
+      "url": "https://saasykit.com/",
+      "source": "https://godly.design/resources"
+    },
+    {
+      "name": "Tailkit",
+      "section": "resources",
+      "category": "UI kits",
+      "description": "Modern Tailwind CSS UI component kit, accessible layouts, and design templates.",
+      "url": "https://tailkit.com/",
+      "source": "https://godly.design/resources"
+    },
+    {
+      "name": "The Futur",
+      "section": "resources",
+      "category": "Courses",
+      "description": "Practical business, branding, and career mastery courses for modern creative professionals.",
+      "url": "https://thefutur.com/content/best-black-friday-deals-for-creatives",
+      "source": "https://godly.design/resources"
+    },
+    {
+      "name": "Uxcel",
+      "section": "resources",
+      "category": "Courses",
+      "description": "Gamified UX design learning platform with interactive skill assessments and certifications.",
+      "url": "https://uxcel.com/uxcel-bfcm-live",
+      "source": "https://godly.design/resources"
+    },
+    {
+      "name": "Certificates.dev",
+      "section": "resources",
+      "category": "Courses",
+      "description": "Official developer certification programs and practical exam prep for modern web frameworks.",
+      "url": "https://certificates.dev/black-friday",
+      "source": "https://godly.design/resources"
+    },
+    {
+      "name": "Coursera Plus",
+      "section": "resources",
+      "category": "Courses",
+      "description": "Unlimited access to thousands of top university online courses, degrees, and certificates.",
+      "url": "https://www.coursera.org/courseraplus",
+      "source": "https://godly.design/resources"
+    },
+    {
+      "name": "Freepik (Magnific)",
+      "section": "resources",
+      "category": "Design assets / stock & AI",
+      "description": "Expansive library of stock vectors, photos, and next-gen AI image upscaling tools.",
+      "url": "https://www.freepik.com/pricing",
+      "source": "https://godly.design/resources"
+    },
+    {
+      "name": "Creative Market Cyber Sale",
+      "section": "resources",
+      "category": "Design assets marketplace",
+      "description": "Independent marketplace for creative fonts, graphics, illustrations, and templates.",
+      "url": "https://creativemarket.com/finds/black-friday-cyber-monday-sale",
+      "source": "https://godly.design/resources"
+    },
+    {
+      "name": "UIdeck All-Access",
+      "section": "resources",
+      "category": "UI kits & templates",
+      "description": "Collection of responsive Tailwind CSS and HTML landing page templates and UI kits.",
+      "url": "https://uideck.com/all-access",
+      "source": "https://godly.design/resources"
+    },
+    {
+      "name": "TailTemplates",
+      "section": "resources",
+      "category": "Templates",
+      "description": "Professionally crafted Tailwind CSS website templates and production-ready layouts.",
+      "url": "https://tailtemplates.com/",
+      "source": "https://godly.design/resources"
+    },
+    {
+      "name": "TailGrids All-Access",
+      "section": "resources",
+      "category": "UI kits",
+      "description": "Over 600 Tailwind CSS UI components, sections, and landing page blocks.",
+      "url": "https://tailgrids.com/pricing",
+      "source": "https://godly.design/resources"
+    },
+    {
+      "name": "Get Illustrations",
+      "section": "resources",
+      "category": "Illustrations & icons",
+      "description": "Library of commercial vector illustrations, isometric scenes, and SVG graphics.",
+      "url": "https://getillustrations.com/black-friday",
+      "source": "https://godly.design/resources"
+    },
+    {
+      "name": "shadcnblocks",
+      "section": "resources",
+      "category": "UI kits / shadcn",
+      "description": "Clean, modular UI blocks and pre-designed landing sections built with shadcn/ui.",
+      "url": "https://www.shadcnblocks.com/pricing",
+      "source": "https://godly.design/resources"
+    },
+    {
+      "name": "Laracasts",
+      "section": "resources",
+      "category": "Courses",
+      "description": "Premier video tutorial platform for full-stack Laravel, Vue, PHP, and modern web development.",
+      "url": "https://laracasts.com/paypal",
+      "source": "https://godly.design/resources"
+    },
+    {
+      "name": "BYQ Supply",
+      "section": "resources",
+      "category": "UI kits / Figma & Framer templates",
+      "description": "Authentic vintage graphic assets, weathered textures, and retro design tools.",
+      "url": "https://www.byq.supply/legal/black-friday-2026",
+      "source": "https://godly.design/resources"
+    },
+    {
+      "name": "GrabUI",
+      "section": "resources",
+      "category": "Figma, Framer & Webflow templates",
+      "description": "Tailwind CSS and Figma UI component library for building modern SaaS interfaces.",
+      "url": "https://grabui.com/pricing",
+      "source": "https://godly.design/resources"
+    },
+    {
+      "name": "Envato Elements",
+      "section": "resources",
+      "category": "Design assets",
+      "description": "Unlimited subscription service for royalty-free stock video, audio, fonts, and graphics.",
+      "url": "https://elements.envato.com/pricing",
+      "source": "https://godly.design/resources"
+    },
+    {
+      "name": "Supercharge Design",
+      "section": "resources",
+      "category": "Courses",
+      "description": "Advanced product design courses, Figma masterclasses, and practical UI/UX training.",
+      "url": "https://supercharge.design/black-friday",
+      "source": "https://godly.design/resources"
+    },
+    {
+      "name": "Piccalilli",
+      "section": "resources",
+      "category": "Courses",
+      "description": "In-depth CSS tutorials, modern frontend guides, and resilient web design patterns.",
+      "url": "https://piccalil.li/links/black-friday-2026-is-live/",
+      "source": "https://godly.design/resources"
+    },
+    {
+      "name": "Framebite",
+      "section": "resources",
+      "category": "Framer, Webflow & Figma templates",
+      "description": "High-converting Framer landing page templates and reusable UI blocks.",
+      "url": "https://framebite.com/",
+      "source": "https://godly.design/resources"
+    },
+    {
+      "name": "CoreUI",
+      "section": "resources",
+      "category": "UI kits / admin templates",
+      "description": "Open-source admin dashboard template and UI library for Bootstrap and React.",
+      "url": "https://coreui.io/pricing/",
+      "source": "https://godly.design/resources"
+    },
+    {
+      "name": "Pagifye",
+      "section": "resources",
+      "category": "UI kits / Figma, Framer & Webflow",
+      "description": "Shopify page builder app for designing custom high-converting e-commerce stores.",
+      "url": "https://pagifye.com/pricing",
+      "source": "https://godly.design/resources"
+    },
+    {
+      "name": "Mockup Cloud",
+      "section": "resources",
+      "category": "Mockups",
+      "description": "Photorealistic branding, device, and print mockups with smart object editing.",
+      "url": "https://www.mockupcloud.com/",
+      "source": "https://godly.design/resources"
+    },
+    {
+      "name": "Shadcn Studio",
+      "section": "resources",
+      "category": "UI kits / shadcn components",
+      "description": "Customizable shadcn/ui building blocks, component libraries, and Figma design kits.",
+      "url": "https://shadcnstudio.com/pricing",
+      "source": "https://godly.design/resources"
+    },
+    {
+      "name": "Frameblox",
+      "section": "resources",
+      "category": "Framer UI kits & templates",
+      "description": "Modular Framer component library and site templates for rapid prototype builds.",
+      "url": "https://www.frameblox.com/pricing",
+      "source": "https://godly.design/resources"
+    },
+    {
+      "name": "Shadcn.io",
+      "section": "resources",
+      "category": "UI kits / shadcn",
+      "description": "Curated registry of community-crafted shadcn/ui components, templates, and animations.",
+      "url": "https://www.shadcn.io/pricing",
+      "source": "https://godly.design/resources"
+    },
+    {
+      "name": "Udemy",
+      "section": "resources",
+      "category": "Courses",
+      "description": "Global online learning marketplace with tens of thousands of developer and design courses.",
+      "url": "https://www.udemy.com/",
+      "source": "https://godly.design/resources"
+    },
+    {
+      "name": "Flowbite Pro + TypeUI Creative",
+      "section": "resources",
+      "category": "UI kits",
+      "description": "Comprehensive Tailwind UI components library, Figma design system, and AI design tool.",
+      "url": "https://flowbite.com/black-friday/",
+      "source": "https://godly.design/resources"
+    },
+    {
+      "name": "Obra shadcn/ui Pro",
+      "section": "resources",
+      "category": "UI kits / Figma & React",
+      "description": "Figma design system and copy-paste React components crafted for shadcn/ui.",
+      "url": "https://shadcn.obra.studio/blog/black-friday-2026",
+      "source": "https://godly.design/resources"
+    },
+    {
+      "name": "Cruip",
+      "section": "resources",
+      "category": "Templates / Tailwind",
+      "description": "Production-ready Tailwind CSS landing page templates for modern SaaS startups.",
+      "url": "https://cruip.com/unlimited-access",
+      "source": "https://godly.design/resources"
+    },
+    {
+      "name": "Designlab",
+      "section": "resources",
+      "category": "Courses",
+      "description": "Mentor-led online courses and UX/UI design bootcamps for creative professionals.",
+      "url": "https://designlab.com/black-friday-cyber-sale-2026",
+      "source": "https://godly.design/resources"
+    },
+    {
+      "name": "TailAdmin",
+      "section": "resources",
+      "category": "UI kits / admin templates",
+      "description": "Customizable Tailwind CSS admin dashboard templates with dark mode and React/Vue support.",
+      "url": "https://tailadmin.com/pricing",
+      "source": "https://godly.design/resources"
+    },
+    {
+      "name": "Scrimba",
+      "section": "resources",
+      "category": "Courses",
+      "description": "Interactive code learning platform with screencasts you can edit and run in the browser.",
+      "url": "https://scrimba.com/our-pricing",
+      "source": "https://godly.design/resources"
+    },
+    {
+      "name": "GreatFrontEnd",
+      "section": "resources",
+      "category": "Courses",
+      "description": "Front-end engineering interview preparation platform with real-world coding challenges.",
+      "url": "https://www.greatfrontend.com/pricing",
+      "source": "https://godly.design/resources"
+    },
+    {
+      "name": "GeneratePress",
+      "section": "resources",
+      "category": "Templates / WordPress themes",
+      "description": "Lightweight, ultra-fast WordPress theme and site framework.",
+      "url": "https://generatepress.com/pricing/",
+      "source": "https://godly.design/resources"
+    },
+    {
+      "name": "ShadcnStore",
+      "section": "resources",
+      "category": "UI kits / Figma & React",
+      "description": "Curated shadcn/ui templates, themes, and blocks for React and Next.js.",
+      "url": "https://shadcnstore.com/pricing",
+      "source": "https://godly.design/resources"
+    },
+    {
+      "name": "NateUI",
+      "section": "resources",
+      "category": "UI kits",
+      "description": "Modern Tailwind CSS UI component kit and templates for web apps.",
+      "url": "https://nateui.com/pricing",
+      "source": "https://godly.design/resources"
+    },
+    {
+      "name": "TailThemes",
+      "section": "resources",
+      "category": "Templates",
+      "description": "Tailwind CSS themes and templates for React and HTML.",
+      "url": "https://tailthemes.com/",
+      "source": "https://godly.design/resources"
+    },
+    {
+      "name": "The Joy of React",
+      "section": "resources",
+      "category": "Courses",
+      "description": "Interactive, in-depth course on modern React from Josh Comeau.",
+      "url": "https://www.joyofreact.com/",
+      "source": "https://godly.design/resources"
+    },
+    {
+      "name": "CSS for JavaScript Developers",
+      "section": "resources",
+      "category": "Courses",
+      "description": "Interactive video course mastering modern CSS layout and animations.",
+      "url": "https://css-for-js.dev/",
+      "source": "https://godly.design/resources"
+    },
+    {
+      "name": "Frontend Mentor Pro",
+      "section": "resources",
+      "category": "Courses",
+      "description": "Real-world frontend design challenges and portfolio builder.",
+      "url": "https://www.frontendmentor.io/pro",
+      "source": "https://godly.design/resources"
+    },
+    {
+      "name": "Codecademy",
+      "section": "resources",
+      "category": "Courses",
+      "description": "Interactive coding platform with courses in web development, Python, and AI.",
+      "url": "https://www.codecademy.com/pricing",
+      "source": "https://godly.design/resources"
+    },
+    {
+      "name": "Code with Mosh",
+      "section": "resources",
+      "category": "Courses",
+      "description": "Practical developer courses on full-stack web and mobile development.",
+      "url": "https://codewithmosh.com/p/lifetime-plan",
+      "source": "https://godly.design/resources"
+    },
+    {
+      "name": "Astra",
+      "section": "resources",
+      "category": "Templates / WordPress themes",
+      "description": "Highly customizable, lightweight WordPress theme for creators and agencies.",
+      "url": "https://wpastra.com/pricing/",
+      "source": "https://godly.design/resources"
+    },
+    {
+      "name": "FramerGeeks",
+      "section": "resources",
+      "category": "Templates / Framer",
+      "description": "Framer templates, plugins, and components for client and personal sites.",
+      "url": "https://framergeeks.com/black-friday-waitlist",
+      "source": "https://godly.design/resources"
+    },
+    {
+      "name": "Untitled UI",
+      "section": "resources",
+      "category": "UI kits / Figma & React",
+      "description": "Largest Figma UI kit and design system in the world, with React components.",
+      "url": "https://www.untitledui.com/pricing",
+      "source": "https://godly.design/resources"
+    },
+    {
+      "name": "Quix Studio",
+      "section": "resources",
+      "category": "Templates / Webflow & Framer",
+      "description": "High-end Webflow and Framer templates for creative agencies and SaaS.",
+      "url": "https://www.quixstudio.net/pricing",
+      "source": "https://godly.design/resources"
+    },
+    {
+      "name": "Interaction Design Foundation (IxDF)",
+      "section": "resources",
+      "category": "Courses",
+      "description": "Recognized UX design courses and certifications from industry leaders.",
+      "url": "https://ixdf.org/join",
+      "source": "https://godly.design/resources"
+    },
+    {
+      "name": "Kodeco",
+      "section": "resources",
+      "category": "Courses",
+      "description": "Courses and books on iOS, Android, Flutter, and AI.",
+      "url": "https://www.kodeco.com/subscription",
+      "source": "https://godly.design/resources"
+    },
+    {
+      "name": "21 Draw",
+      "section": "resources",
+      "category": "Courses",
+      "description": "Video courses on drawing, illustration, and digital art.",
+      "url": "https://www.21-draw.com/",
+      "source": "https://godly.design/resources"
+    },
+    {
+      "name": "Vue Mastery",
+      "section": "resources",
+      "category": "Courses",
+      "description": "The ultimate learning resource for Vue.js developers.",
+      "url": "https://www.vuemastery.com/black-friday-bundles/",
+      "source": "https://godly.design/resources"
+    },
+    {
+      "name": "Pluralsight",
+      "section": "resources",
+      "category": "Courses",
+      "description": "Tech and software courses with labs and certification prep.",
+      "url": "https://www.pluralsight.com/individuals/pricing",
+      "source": "https://godly.design/resources"
+    },
+    {
+      "name": "Nielsen Norman Group (NN/G) Membership",
+      "section": "resources",
+      "category": "Courses",
+      "description": "Self-paced UX, AI, and product-design courses from NN/G.",
+      "url": "https://www.nngroup.com/contents/nng-membership/",
+      "source": "https://godly.design/resources"
+    },
+    {
+      "name": "Zero To Mastery",
+      "section": "resources",
+      "category": "Courses",
+      "description": "Video courses and career paths for developers and designers.",
+      "url": "https://zerotomastery.io/ai/pricing/",
+      "source": "https://godly.design/resources"
+    },
+    {
+      "name": "CodedThemes",
+      "section": "resources",
+      "category": "UI kits & templates",
+      "description": "Admin dashboard templates and UI kits for web apps.",
+      "url": "https://codedthemes.com/",
+      "source": "https://godly.design/resources"
+    },
+    {
+      "name": "Creative Tim Ultimate AI Stack",
+      "section": "resources",
+      "category": "UI kits & templates",
+      "description": "UI kits, templates, and an AI app-builder bundle for designers and developers.",
+      "url": "https://www.creative-tim.com/ui/black-friday-2026",
+      "source": "https://godly.design/resources"
+    },
+    {
+      "name": "HextaUI Pro",
+      "section": "resources",
+      "category": "UI kits",
+      "description": "shadcn/ui blocks for AI chat, settings, and commerce interfaces.",
+      "url": "https://hextaui.com/pricing",
+      "source": "https://godly.design/resources"
+    },
+    {
+      "name": "AdminKit PRO",
+      "section": "resources",
+      "category": "UI kits & templates",
+      "description": "Admin dashboard templates and UI kits for HTML, React, and Next.js.",
+      "url": "https://adminkit.io/pricing/",
+      "source": "https://godly.design/resources"
+    },
+    {
+      "name": "Artnap Pro",
+      "section": "resources",
+      "category": "Design assets",
+      "description": "Public-domain museum art archive with high-res master file downloads.",
+      "url": "https://artnap.com/pro",
+      "source": "https://godly.design/resources"
+    },
+    {
+      "name": "LabEx",
+      "section": "resources",
+      "category": "Courses",
+      "description": "Hands-on Linux, DevOps, and cybersecurity labs in the browser.",
+      "url": "https://labex.io/pricing",
+      "source": "https://godly.design/resources"
+    },
+    {
+      "name": "ThemeSelection",
+      "section": "resources",
+      "category": "UI kits & templates",
+      "description": "Admin dashboards, UI kits, and SaaS boilerplates for modern frameworks.",
+      "url": "https://themeselection.com/",
+      "source": "https://godly.design/resources"
+    },
+    {
+      "name": "ReUI",
+      "section": "resources",
+      "category": "UI kits",
+      "description": "shadcn/ui blocks, icons, and templates for React projects.",
+      "url": "https://reui.io/pricing",
+      "source": "https://godly.design/resources"
+    },
+    {
+      "name": "OrdainIT",
+      "section": "resources",
+      "category": "Templates and UI kits",
+      "description": "WordPress, HTML, React/Next.js, and Figma website template bundles.",
+      "url": "https://ordainit.com/website-templates-sale/",
+      "source": "https://godly.design/resources"
+    },
+    {
+      "name": "Next.js Templates All-Access",
+      "section": "resources",
+      "category": "Templates and UI kits",
+      "description": "Lifetime pass to premium Next.js templates, starters, and boilerplates.",
+      "url": "https://nextjstemplates.com/all-access",
+      "source": "https://godly.design/resources"
+    },
+    {
+      "name": "CozyCommerce",
+      "section": "resources",
+      "category": "Templates and UI kits",
+      "description": "Full-stack Next.js eCommerce boilerplate with payments and CMS.",
+      "url": "https://cozycommerce.dev/pricing",
+      "source": "https://godly.design/resources"
+    },
+    {
+      "name": "Skillsaint",
+      "section": "resources",
+      "category": "Templates and UI kits",
+      "description": "Next.js and Sanity LMS boilerplate for course and training sites.",
+      "url": "https://skillsaint.com/pricing",
+      "source": "https://godly.design/resources"
+    },
+    {
+      "name": "NextMerce",
+      "section": "resources",
+      "category": "Templates and UI kits",
+      "description": "Next.js and Sanity eCommerce boilerplate for online stores.",
+      "url": "https://nextmerce.com/pricing",
+      "source": "https://godly.design/resources"
+    },
+    {
+      "name": "Buildkit for Astro",
+      "section": "resources",
+      "category": "Templates and UI kits",
+      "description": "Astro design system with blocks, themes, and AI editor skills.",
+      "url": "https://pixelcave.com/black-friday-2026",
+      "source": "https://godly.design/resources"
+    },
+    {
+      "name": "Jen Wagner Type",
+      "section": "resources",
+      "category": "Fonts",
+      "description": "Independent type foundry fonts, plus templates and mockups.",
+      "url": "https://jenwagner.co/",
+      "source": "https://godly.design/resources"
+    },
+    {
+      "name": "Lexington Themes",
+      "section": "resources",
+      "category": "Templates",
+      "description": "Astro and Tailwind theme library with lifetime updates.",
+      "url": "https://lexingtonthemes.com/pricing",
+      "source": "https://godly.design/resources"
+    },
+    {
+      "name": "DataCamp",
+      "section": "resources",
+      "category": "Courses",
+      "description": "Interactive data and AI courses, career tracks, and certifications.",
+      "url": "https://www.datacamp.com/promo/biggest-annual-sale-26",
+      "source": "https://godly.design/resources"
+    },
+    {
+      "name": "Framespark",
+      "section": "resources",
+      "category": "Templates / Framer",
+      "description": "Framer templates, blocks, and components with lifetime updates.",
+      "url": "https://framespark.io/templates",
+      "source": "https://godly.design/resources"
+    },
+    {
+      "name": "Taylor Penton",
+      "section": "resources",
+      "category": "Fonts",
+      "description": "Independent type foundry fonts, including a full-catalog bundle.",
+      "url": "https://taylorpenton.com/pages/black-friday",
+      "source": "https://godly.design/resources"
+    },
+    {
+      "name": "Up Up Creative",
+      "section": "resources",
+      "category": "Fonts",
+      "description": "Independent type foundry desktop fonts in a full-catalog bundle.",
+      "url": "https://upupcreative.com/products/bfcm-2026-full-catalog-font-bundle",
+      "source": "https://godly.design/resources"
+    },
+    {
+      "name": "Topshelf",
+      "section": "resources",
+      "category": "Templates / Framer",
+      "description": "Framer Shopify e-commerce template with a full store layout.",
+      "url": "https://frameship.io/topshelf",
+      "source": "https://godly.design/resources"
+    },
+    {
+      "name": "Textmock",
+      "section": "resources",
+      "category": "Mockups",
+      "description": "Web and Mac app for iMessage-style conversation mockups.",
+      "url": "https://textmock.com/pricing",
+      "source": "https://godly.design/resources"
+    },
+    {
+      "name": "Iconly Pro",
+      "section": "resources",
+      "category": "Icons",
+      "description": "Icon library with 40,000+ flat, 3D, and animated icons.",
+      "url": "https://iconly.pro/black-friday",
+      "source": "https://godly.design/resources"
+    },
+    {
+      "name": "Pixels71",
+      "section": "resources",
+      "category": "Templates / Framer & Figma",
+      "description": "Website templates for Framer, Next.js, and Astro, plus Figma files.",
+      "url": "https://pixels71.com/pricing",
+      "source": "https://godly.design/resources"
+    },
+    {
+      "name": "Clonify",
+      "section": "resources",
+      "category": "UI kits / Figma & Framer",
+      "description": "UI library of sections and templates for Figma and Framer.",
+      "url": "https://clonify.io/pricing",
+      "source": "https://godly.design/resources"
+    },
+    {
+      "name": "Jiggicons",
+      "section": "resources",
+      "category": "Icons",
+      "description": "Animated SVG icons with sound, for React, Vue, and Flutter.",
+      "url": "https://jiggicons.com",
+      "source": "https://godly.design/resources"
+    },
+    {
+      "name": "Liniqo",
+      "section": "resources",
+      "category": "Design assets / illustrations",
+      "description": "Hairline isometric illustration library built for AI coding tools.",
+      "url": "https://liniqo.com/pricing",
+      "source": "https://godly.design/resources"
+    },
+    {
+      "name": "SaaSBold",
+      "section": "resources",
+      "category": "Boilerplates & starter kits",
+      "description": "Next.js SaaS boilerplate with auth, payments, and admin dashboards.",
+      "url": "https://saasbold.com/pricing",
+      "source": "https://godly.design/resources"
+    },
+    {
+      "name": "NextAdmin",
+      "section": "resources",
+      "category": "UI kits & templates",
+      "description": "Next.js admin dashboard templates with Figma source files.",
+      "url": "https://nextadmin.co/pricing",
+      "source": "https://godly.design/resources"
+    },
+    {
+      "name": "AI Code Reviews",
+      "section": "sections",
+      "category": "Feature",
+      "description": "Feature section of coderabbit.ai",
+      "url": "https://godly.design/website/coderabbit#feature",
+      "source": "https://godly.design/sections",
+      "preview": "https://cdn.godly.design/sites/coderabbit/feature4-desktop.webp",
+      "previewSource": "publisher-thumbnail"
+    },
+    {
+      "name": "Lightspark",
+      "section": "sections",
+      "category": "Testimonial",
+      "description": "Testimonial section of lightspark.com",
+      "url": "https://godly.design/website/lightspark#testimonial",
+      "source": "https://godly.design/sections",
+      "preview": "https://cdn.godly.design/sites/lightspark/testimonial-desktop.webp",
+      "previewSource": "publisher-thumbnail"
+    },
+    {
+      "name": "Pryzm",
+      "section": "sections",
+      "category": "Faq",
+      "description": "FAQ section of pryzm.design",
+      "url": "https://godly.design/website/pryzm#faq",
+      "source": "https://godly.design/sections",
+      "preview": "https://cdn.godly.design/sites/pryzm/faq-desktop.webp",
+      "previewSource": "publisher-thumbnail"
+    },
+    {
+      "name": "Cofounder",
+      "section": "sections",
+      "category": "Feature",
+      "description": "Feature section of cofounder.co",
+      "url": "https://godly.design/website/cofounder#feature",
+      "source": "https://godly.design/sections",
+      "preview": "https://cdn.godly.design/sites/cofounder/feature-desktop.webp",
+      "previewSource": "publisher-thumbnail"
+    },
+    {
+      "name": "Vessa",
+      "section": "sections",
+      "category": "Faq",
+      "description": "FAQ section of vessa.design",
+      "url": "https://godly.design/website/vessa#faq",
+      "source": "https://godly.design/sections",
+      "preview": "https://cdn.godly.design/sites/vessa/faq-desktop.webp",
+      "previewSource": "publisher-thumbnail"
+    },
+    {
+      "name": "Teak",
+      "section": "sections",
+      "category": "Testimonial",
+      "description": "Testimonial section of teak.io",
+      "url": "https://godly.design/website/teak#testimonial",
+      "source": "https://godly.design/sections",
+      "preview": "https://cdn.godly.design/sites/teak/testimonial-desktop.webp",
+      "previewSource": "publisher-thumbnail"
+    },
+    {
+      "name": "AI Code Reviews",
+      "section": "sections",
+      "category": "Testimonial",
+      "description": "Testimonial section of coderabbit.ai",
+      "url": "https://godly.design/website/coderabbit#testimonial",
+      "source": "https://godly.design/sections",
+      "preview": "https://cdn.godly.design/sites/coderabbit/testimonial-desktop.webp",
+      "previewSource": "publisher-thumbnail"
+    },
+    {
+      "name": "Vessa",
+      "section": "sections",
+      "category": "Pricing",
+      "description": "Pricing section of vessa.design",
+      "url": "https://godly.design/website/vessa#pricing",
+      "source": "https://godly.design/sections",
+      "preview": "https://cdn.godly.design/sites/vessa/pricing-desktop.webp",
+      "previewSource": "publisher-thumbnail"
+    },
+    {
+      "name": "Agentwork",
+      "section": "sections",
+      "category": "Faq",
+      "description": "FAQ section of agentwork.com",
+      "url": "https://godly.design/website/agentwork#faq",
+      "source": "https://godly.design/sections",
+      "preview": "https://cdn.godly.design/sites/agentwork/faq-desktop.webp",
+      "previewSource": "publisher-thumbnail"
+    },
+    {
+      "name": "Teak",
+      "section": "sections",
+      "category": "Feature",
+      "description": "Feature section of teak.io",
+      "url": "https://godly.design/website/teak#feature",
+      "source": "https://godly.design/sections",
+      "preview": "https://cdn.godly.design/sites/teak/feature-desktop.webp",
+      "previewSource": "publisher-thumbnail"
     }
   ]
 }

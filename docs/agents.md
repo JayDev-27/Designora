@@ -33,6 +33,8 @@ python3 scripts/query-library.py combobox --type fluent-ui --json
 python3 scripts/query-library.py "view transitions" --type webdx-baseline --json
 python3 scripts/query-library.py "color-mix" --type mdn-compat --json
 python3 scripts/query-library.py "camera" --type visual-demos --json
+python3 scripts/query-library.py meditation --type godly-apps --json
+python3 scripts/query-library.py wordmark --type godly-logos --json
 python3 scripts/query-library.py --help
 ```
 
@@ -45,13 +47,15 @@ Configure an MCP client to launch Python with the **absolute** server path. A cl
 ```json
 {
   "mcpServers": {
-    "frontend-library": {
+    "designora": {
       "command": "python3",
       "args": ["/absolute/path/to/Designora/scripts/library-mcp.py"]
     }
   }
 }
 ```
+
+The name `designora` is only a label in your client. If you connected earlier as `frontend-library`, that still works and you don't need to change it.
 
 Clients have different configuration files; use their documented configuration location. This example does not modify your client settings. The server uses newline-delimited JSON-RPC over stdio, implements MCP tools, performs no network requests, and exposes no writes or browser controls. It supports protocol negotiation for 2024-11-05, 2025-03-26 and 2025-06-18; clients requiring a different protocol need compatibility support.
 

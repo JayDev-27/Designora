@@ -53,6 +53,8 @@ README_COLLECTIONS = {
     "Sites and showcases": {
         "captures": ("Captured pages: screenshots, recordings and layout facts", "docs/reference-library/", "[Lusion](https://lusion.co/) and brands found through [Refero](https://styles.refero.design/)"),
         "godly": ("Websites, sections, tools and templates", "inspiration/godly/", "[Godly](https://godly.design/)"),
+        "godly-apps": ("Mobile app screenshots", "data/godly-apps.json", "[Godly](https://godly.design/apps)"),
+        "godly-logos": ("Logos, wordmarks and symbols", "data/godly-logos.json", "[Godly](https://godly.design/logos)"),
         "lusion": ("3D case studies and labs", "inspiration/lusion/", "[Lusion](https://lusion.co/projects)"),
         "showcases": ("Showcases with build prompts", "inspiration/showcases/", "Creators' repositories"),
     },
@@ -102,6 +104,20 @@ def write_readme_collections(collections):
     for marker, value in (("total", f"{sum(counts.values()):,}"), ("collections", f"\n{table}")):
         text = re.sub(rf"(<!-- {marker}:start -->).*?(<!-- {marker}:end -->)", lambda m: m[1] + value + m[2], text, flags=re.S)
     readme.write_text(text)
+    # the agent guide lists every collection with the name agents search by
+    guide = ROOT / "agents/index.html"
+    if guide.exists():
+        inside = (f"<p>Your agent can search {sum(counts.values()):,} entries in {len(counts)} collections. "
+                  "Give it a collection’s short name to search only that one.</p>")
+        for group, rows in README_COLLECTIONS.items():
+            lines = "".join(f"<li><span>{label.split(':')[0]}</span><b>{counts[name]:,}</b><code>{name}</code></li>" for name, (label, _, _) in rows.items())
+            inside += f'<h3>{group}</h3><ul class="inside">{lines}</ul>'
+        guide.write_text(re.sub(r"(<!-- inside:start -->).*?(<!-- inside:end -->)", lambda m: m[1] + inside + m[2], guide.read_text(), flags=re.S))
+    # the homepage shows the same total before its script runs, and in its share text
+    home = ROOT / "index.html"
+    if home.exists():
+        page = re.sub(r"(<\w+ data-total>|Search )[\d,]+(?=</| design references)", lambda m: m[1] + f"{sum(counts.values()):,}", home.read_text())
+        home.write_text(page)
 
 
 def build():
@@ -191,7 +207,7 @@ def build():
     write("docs/reference-library/README.md", out)
     collections = []
     for name, filename in [("styles", "refero-styles.json"), ("lusion", "lusion.json"), ("motion", "motion-examples.json"),
-                           ("transitions", "transitions.json"), ("godly", "godly.json"), ("fonts", "envato-award-fonts.json"),
+                           ("transitions", "transitions.json"), ("godly", "godly.json"), ("godly-apps", "godly-apps.json"), ("godly-logos", "godly-logos.json"), ("fonts", "envato-award-fonts.json"),
                            ("captures", "landing-pages.json"), ("codrops", "codrops-webgl.json"),
                            ("design-md", "design-md.json"), ("media-resources", "video-resources.json"),
                            ("google-fonts", "google-fonts.json"), ("threejs", "threejs-examples.json"), ("icons", "open-icons.json"), ("showcases", "showcases.json"),
@@ -208,6 +224,8 @@ def build():
             "webdx-baseline": "versioned-browser-support-metadata",
             "mdn-compat": "versioned-browser-support-metadata",
             "visual-demos": "linked-demos-and-publisher-thumbnails",
+            "godly-apps": "linked-metadata-and-publisher-thumbnails",
+            "godly-logos": "linked-metadata-and-publisher-thumbnails",
         }
         collections.append({"name": name, "path": f"data/{filename}", "count": len(data["items"]),
                             "evidence": evidence.get(name, "linked-metadata")})

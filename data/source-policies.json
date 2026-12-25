@@ -256,6 +256,13 @@
       "checkedOn": "2026-12-08",
       "result": "public-unfiltered-gallery-allowed; Motion UI gallery HTTP 403",
       "capture": "Links to preview stills and clips found on the public examples index. Filtered gallery routes, gated pages, and media downloads were excluded."
+    },
+    {
+      "url": "https://godly.design/",
+      "robots": "https://godly.design/robots.txt",
+      "checkedOn": "2026-12-26",
+      "result": "public-paths-allowed",
+      "capture": "names, taglines, categories and links from the public listing pages and sitemap; images stay on cdn.godly.design. Deals, promo codes and reposted social posts are not indexed."
     }
   ]
 }

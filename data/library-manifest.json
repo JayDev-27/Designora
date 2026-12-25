@@ -28,8 +28,20 @@
     {
       "name": "godly",
       "path": "data/godly.json",
-      "count": 597,
+      "count": 796,
       "evidence": "linked-metadata"
+    },
+    {
+      "name": "godly-apps",
+      "path": "data/godly-apps.json",
+      "count": 834,
+      "evidence": "linked-metadata-and-publisher-thumbnails"
+    },
+    {
+      "name": "godly-logos",
+      "path": "data/godly-logos.json",
+      "count": 1186,
+      "evidence": "linked-metadata-and-publisher-thumbnails"
     },
     {
       "name": "fonts",

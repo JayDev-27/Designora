@@ -49,7 +49,7 @@
 
   /* shelves */
   const NAMES = {
-    captures: 'Captured pages', styles: 'Design systems', godly: 'Sites and templates', 'ui-patterns': 'UI patterns', motion: 'Motion examples',
+    captures: 'Captured pages', styles: 'Design systems', godly: 'Sites and templates', 'godly-apps': 'App screenshots', 'godly-logos': 'Logos', 'ui-patterns': 'UI patterns', motion: 'Motion examples',
     transitions: 'Transitions', 'visual-demos': 'Visual demos', threejs: 'Three.js examples', codrops: 'WebGL demos', lusion: 'Lusion projects', showcases: 'Showcases',
     'google-fonts': 'Google Fonts', fonts: 'Award fonts', icons: 'Open icons', 'design-md': 'DESIGN.md files', 'framework-examples': 'Framework examples',
     'fluent-ui': 'Fluent UI', 'web-demos': 'Web platform demos', 'webdx-baseline': 'Baseline features', 'mdn-compat': 'Browser support', 'media-resources': 'Media resources',

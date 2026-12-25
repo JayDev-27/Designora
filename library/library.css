@@ -35,6 +35,7 @@
 .card-visual video { z-index: 1; opacity: 0; transition: opacity .35s; }
 .card-visual.is-playing video { opacity: 1; }
 .card-visual img.mobile { object-fit: contain; background: var(--panel-2); }
+.card-visual img.center { object-position: center; }
 .card-visual img.contain { object-fit: contain; padding: 14px; background: #fff; }
 .card-visual img.demo-preview, .card-visual video.motion-preview { object-fit: contain; object-position: center; background: #0f1012; }
 .card-visual img.demo-preview--chart { background: #fff; }
