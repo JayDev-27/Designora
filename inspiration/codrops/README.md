@@ -18,7 +18,7 @@ Repository rows show a small preview: 117 screenshots of the demo rendered local
 
 ## Use with an agent
 
-Choose a reference by its tags, then open the repository, its README and its declared demo through permitted access. Inspect the actual effect before adapting it. Verify the current dependency versions, LICENSE and asset notices; an MIT repository may contain separately credited images, fonts or models. Match the user’s project stack and keep layout, motion and assets as distinct implementation requirements. Follow the [frontend-library skill](../../.agents/skills/frontend-library/SKILL.md).
+Choose a reference by its tags, then open the repository, its README and its declared demo through permitted access. Inspect the actual effect before adapting it. Verify the current dependency versions, LICENSE and asset notices; an MIT repository may contain separately credited images, fonts or models. Match the user’s project stack and keep layout, motion and assets as distinct implementation requirements. Follow the [designora skill](../../.agents/skills/designora/SKILL.md).
 
 ## Article references
 

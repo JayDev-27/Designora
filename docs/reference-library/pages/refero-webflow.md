@@ -21,4 +21,4 @@ This package records the route above. A studio case study may show videos of a c
 
 All source work retains its original rights.
 
-[Agent workflow](../../../.agents/skills/frontend-library/SKILL.md) · [Implementation guidance](../../../.agents/skills/frontend-library/references/implementation.md)
+[Agent workflow](../../../.agents/skills/designora/SKILL.md) · [Implementation guidance](../../../.agents/skills/designora/references/implementation.md)

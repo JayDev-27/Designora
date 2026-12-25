@@ -15,7 +15,7 @@
 | | |
 |:--|:--|
 | **What it is** | Finished 3D worlds, each with an art-directed camera journey. Feed one scroll progress from 0 to 1 and the camera flies, the light changes and the story unfolds. |
-| **Author** | [JayDev-27](https://github.com/JayDev-27). The scroll worlds are integrated and adapted from Threejs scroll showcases by satiricalguru (MIT). |
+| **Author** | [JayDev-27](https://github.com/JayDev-27). The scroll worlds are integrated and adapted from Threejs scroll showcases by the same author (MIT). |
 | **Stack** | WebGL 2 and GLSL. The worlds are plain ES modules on a bundled three.js r180. The doorway app uses three.js r181, GSAP ScrollTrigger, Lenis and Vite. |
 | **Assets** | The scroll worlds are procedural. Suzume Doorway also uses photographic image plates and local fonts. |
 | **Rendering** | HDR pipeline with bloom, light shafts, ambient occlusion, ACES grading and planar water reflections. |

@@ -213,4 +213,4 @@ Designora's own code, components and snippets use the [MIT License](LICENSE).
 
 That license does not cover the work Designora links to or shows. Designs, fonts, icons, media and trademarks belong to their owners, so check the original source before you reuse anything. Imported DESIGN.md analyses keep their [upstream MIT license](styles/design-md/UPSTREAM-LICENSE).
 
-<div align="center"><sub>Formerly Frontend Library · <a href="#top">Back to top</a></sub></div>
+<div align="center"><sub><a href="#top">Back to top</a></sub></div>

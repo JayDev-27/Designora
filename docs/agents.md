@@ -4,18 +4,18 @@ Designora supports three access paths: a portable skill, a dependency-free searc
 
 ## Portable skill
 
-The repository includes [`.agents/skills/frontend-library/SKILL.md`](../.agents/skills/frontend-library/SKILL.md) for agents that discover repository skills. For Codex across projects, run this from the checkout:
+The repository includes [`.agents/skills/designora/SKILL.md`](../.agents/skills/designora/SKILL.md) for agents that discover repository skills. For Codex across projects, run this from the checkout:
 
 ```bash
 mkdir -p "$HOME/.codex/skills"
-ln -s "$PWD/.agents/skills/frontend-library" "$HOME/.codex/skills/frontend-library"
+ln -s "$PWD/.agents/skills/designora" "$HOME/.codex/skills/designora"
 ```
 
-The command intentionally does not overwrite an existing skill. Restart or refresh your agent's skill discovery if necessary. Other agents can read the same SKILL.md or copy its folder into their documented skills directory. If the skill is copied away from the checkout, set `FRONTEND_LIBRARY_ROOT` or pass `--library` when searching.
+The command intentionally does not overwrite an existing skill. Restart or refresh your agent's skill discovery if necessary. Other agents can read the same SKILL.md or copy its folder into their documented skills directory. If the skill is copied away from the checkout, set `DESIGNORA_ROOT` or pass `--library` when searching.
 
 Example request:
 
-> Use $frontend-library to study Lusion's homepage. Inspect the desktop and mobile evidence, write a section and motion brief, then implement that direction in this project's existing stack. Identify missing assets and verify matching viewport checkpoints.
+> Use $designora to study Lusion's homepage. Inspect the desktop and mobile evidence, write a section and motion brief, then implement that direction in this project's existing stack. Identify missing assets and verify matching viewport checkpoints.
 
 ## Offline search
 
@@ -55,7 +55,7 @@ Configure an MCP client to launch Python with the **absolute** server path. A cl
 }
 ```
 
-The name `designora` is only a label in your client. If you connected earlier as `frontend-library`, that still works and you don't need to change it.
+The name `designora` is only a label in your client, so a server you connected earlier under another name keeps working.
 
 Clients have different configuration files; use their documented configuration location. This example does not modify your client settings. The server uses newline-delimited JSON-RPC over stdio, implements MCP tools, performs no network requests, and exposes no writes or browser controls. It supports protocol negotiation for 2024-11-05, 2025-03-26 and 2025-06-18; clients requiring a different protocol need compatibility support.
 

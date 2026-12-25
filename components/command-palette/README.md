@@ -30,7 +30,7 @@ Open [`index.html`](index.html) in a browser to see it working.
 ```js
 commandPalette(document.getElementById('palette'), [
   { label: 'Browse design systems', hint: '1,342', action: () => go('/styles') },
-  { label: 'Copy the install command', hint: 'npm', action: () => copy('npm i frontend-library') },
+  { label: 'Copy the install command', hint: 'npm', action: () => copy('npm i my-package') },
 ]);
 ```
 

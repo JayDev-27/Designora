@@ -349,6 +349,6 @@ composition; your geometry will differ.
 
 ---
 
-<sub>Prompt written for Frontend Library from the public README, source-file comments and stills of
+<sub>Prompt written for Designora from the public README, source-file comments and stills of
 [ChetasLua/crimson-loong](https://github.com/ChetasLua/crimson-loong) at commit `264b9d1` (2026-11-13). Shot times
 marked "~" are estimates from the beat sheet, not measured from the film.</sub>

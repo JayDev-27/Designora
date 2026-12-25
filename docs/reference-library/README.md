@@ -6,7 +6,7 @@ Status: **85 captured**, **8 need review**, **1 failed**. Recordings of failed o
 
 This collection extends the link catalogs with visual evidence for agents and contributors. It contains landing pages, studio pages, case studies and lab experiments; the type is explicit in every row. It is not an offline mirror or a source-code recovery.
 
-[Open the searchable viewer](../../library/index.html) (serve the repo over HTTP) · [Agent skill](../../.agents/skills/frontend-library/SKILL.md) · [Homepage deep dive](lusion-home.md) · [Capture methodology](methodology.md)
+[Open the searchable viewer](../../library/index.html) (serve the repo over HTTP) · [Agent skill](../../.agents/skills/designora/SKILL.md) · [Homepage deep dive](lusion-home.md) · [Capture methodology](methodology.md)
 
 | Page | Type | Status | Checkpoints | Video | Evidence |
 |:--|:--|:--|--:|:--|:--|

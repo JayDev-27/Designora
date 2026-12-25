@@ -1,8 +1,10 @@
-# Frontend Library expansion research
+# Library expansion research
+
+On 2026-12-26 the library has 31,264 rows in 23 collections. The notes below record how it grew.
 
 Checked 2026-12-07. At commit `13937b1`, the manifest contained 14,522 collection rows and 94 capture packages. Doubling those baselines would mean 29,044 collection rows or 188 capture packages, respectively. Collection rows can overlap across evidence types, and a site can have multiple capture packages. [Library manifest](../data/library-manifest.json) · [Capture methodology](reference-library/methodology.md)
 
-The first import added 1,362 linked references across UI patterns, web platform demos and framework examples. The second added 12,638 Fluent UI, WebDX and MDN records. The third added 522 frontend demos with publisher thumbnails on 2026-12-08, bringing the manifest to 29,044 rows. [Visual demo galleries](implementation-references.md#visual-demos)
+The first import added 1,362 linked references across UI patterns, web platform demos and framework examples. The second added 12,638 Fluent UI, WebDX and MDN records. The third added 522 frontend demos with publisher thumbnails on 2026-12-08, bringing the manifest to 29,044 rows. [Visual demo galleries](implementation-references.md#visual-demos) On 2026-12-26, apps, logos and more references from Godly brought it to 31,264 rows in 23 collections.
 
 ## First-party sources for the first import
 
@@ -33,7 +35,7 @@ Combobox is a useful check for whether the catalog serves different jobs. APG do
 
 ## Collection and verification
 
-1. Record the item name, canonical URL, exact discovery index or package, attribution, and collection date. Use the package version or commit when available. Keep documentation links, interactive demos, and local captures labeled with their evidence type in the catalog. [Agent contribution guidance](../.agents/skills/frontend-library/references/records.md)
+1. Record the item name, canonical URL, exact discovery index or package, attribution, and collection date. Use the package version or commit when available. Keep documentation links, interactive demos, and local captures labeled with their evidence type in the catalog. [Agent contribution guidance](../.agents/skills/designora/references/records.md)
 2. Deduplicate canonical URLs after redirects. Preserve fragments when the destination identifies a distinct demo or specification section. Review item totals by collection and measure capture expansion independently. [Library manifest](../data/library-manifest.json) · [Capture contribution template](reference-library/contribution-template.md)
 3. For a visual expansion, start with selected demos that give reproducible desktop, mobile, or keyboard checkpoints. Record page type, viewport, loaded URL, and run status. Count verified capture packages and review access failures separately. [Capture methodology](reference-library/methodology.md)
 4. Rebuild the catalog and visual indexes after catalog changes, and rebuild the reference library after capture changes. Run the repository data, reference, and code checks. [Repository instructions](../AGENTS.md)

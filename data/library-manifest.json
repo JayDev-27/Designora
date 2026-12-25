@@ -140,7 +140,7 @@
       "evidence": "linked-demos-and-publisher-thumbnails"
     }
   ],
-  "skill": ".agents/skills/frontend-library/SKILL.md",
+  "skill": ".agents/skills/designora/SKILL.md",
   "query": "scripts/query-library.py",
   "viewer": "library/index.html",
   "sourcePolicies": "data/source-policies.json",

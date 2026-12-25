@@ -14,7 +14,7 @@ Notable changes to Designora, newest first. Dates are year-month-day.
 
 ### Changed
 
-- New MCP setups are named `designora`. Setups named `frontend-library` keep working.
+- The skill, its folder and the MCP server are now named `designora`, and the setting is `DESIGNORA_ROOT`. MCP servers you already connected keep working. If you linked the old skill folder (`frontend-library`) into your agent, link `.agents/skills/designora` instead.
 
 ## 2026-12-25
 
@@ -29,7 +29,7 @@ Notable changes to Designora, newest first. Dates are year-month-day.
 
 ### Changed
 
-- The project was called Frontend Library. Old GitHub links redirect. The skill id, MCP server name and `FRONTEND_LIBRARY_ROOT` are the same.
+- The project was called Frontend Library. Old GitHub links redirect.
 - The website moved to [designora-library.vercel.app](https://designora-library.vercel.app)
 - The detail view shows every scene of a showcase, and its controls stay in reach on small screens
 - The README collection table and total are now built from the data

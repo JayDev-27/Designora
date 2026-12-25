@@ -1,8 +1,8 @@
 # Designora for coding agents
 
-Designora was called Frontend Library. The skill id and `FRONTEND_LIBRARY_ROOT` keep the old name so existing setups keep working. The MCP server is `designora`.
+The skill and the MCP server are both named `designora`. Set `DESIGNORA_ROOT` when a tool runs outside the checkout.
 
-For reference-led frontend work, read [.agents/skills/frontend-library/SKILL.md](.agents/skills/frontend-library/SKILL.md). Search with `python3 scripts/query-library.py "query" --json` before reading large catalogs. `data/library-manifest.json` describes the collections; `data/landing-pages.json` points to local image, video and page evidence.
+For reference-led frontend work, read [.agents/skills/designora/SKILL.md](.agents/skills/designora/SKILL.md). Search with `python3 scripts/query-library.py "query" --json` before reading large catalogs. `data/library-manifest.json` describes the collections; `data/landing-pages.json` points to local image, video and page evidence.
 
 Distinguish link-only entries, captured case studies, captured landing pages and proposed implementation recipes. Do not claim that a studio's case-study recording captures its client's live website or that a canvas proves Three.js. Record observed/inferred/proposed claims separately. Keep the chosen product and reference direction.
 

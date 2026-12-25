@@ -11,7 +11,7 @@ Palette/typeface metadata and links to Refero's design-system pages, grouped by 
 > [!NOTE]
 > This is a **curated index of links**. Everything listed belongs to its original creators; open the link to view, license or buy it. The exact page every entry was taken from is logged in [SOURCES.md](../../SOURCES.md) and [data/sources.csv](../../data/sources.csv).
 
-**Coverage:** all 1,342 URLs in the inspected public style sitemap are indexed. Refero disallows AI crawlers; no new style detail crawl was performed. See [source policies](../../data/source-policies.json) and the [agent workflow](../../.agents/skills/frontend-library/SKILL.md).
+**Coverage:** all 1,342 URLs in the inspected public style sitemap are indexed. Refero disallows AI crawlers; no new style detail crawl was performed. See [source policies](../../data/source-policies.json) and the [agent workflow](../../.agents/skills/designora/SKILL.md).
 
 **Themes:** ☀️ 916 light · 🌙 293 dark · 🌓 133 mixed
 

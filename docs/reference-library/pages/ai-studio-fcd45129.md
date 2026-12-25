@@ -53,4 +53,4 @@ This package records the route above. A studio case study may show videos of a c
 
 Google AI Studio applet and community content retain their respective owners' rights; reference capture for study and inspection only.
 
-[Agent workflow](../../../.agents/skills/frontend-library/SKILL.md) · [Implementation guidance](../../../.agents/skills/frontend-library/references/implementation.md)
+[Agent workflow](../../../.agents/skills/designora/SKILL.md) · [Implementation guidance](../../../.agents/skills/designora/references/implementation.md)
