@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Code input</title>
+<link rel="stylesheet" href="../_shared/demo.css">
+<style>
+/* ── snippet ─────────────────────────────────────────── */
+.otp { margin: 0; padding: 0; border: 0; text-align: center; font: 500 14px/1.4 var(--font, system-ui, sans-serif); }
+.otp legend { margin: 0 auto 16px; padding: 0; font-size: 17px; font-weight: 600; letter-spacing: -.02em; }
+.otp__row { display: flex; justify-content: center; gap: clamp(5px, 2vw, 10px); }
+.otp input { width: clamp(38px, 13vw, 52px); height: 62px; border: 0; border-radius: 14px; outline: 0; background: var(--panel, #fff); box-shadow: 0 0 0 1px var(--line, #d3d8e0); color: var(--text, #17181c); text-align: center; font: 600 25px/1 var(--font, system-ui, sans-serif); caret-color: var(--accent, #1769ff); transition: box-shadow .15s, transform .3s cubic-bezier(.34, 1.5, .64, 1); }
+.otp input:nth-child(3) { margin-right: 10px; }
+.otp input:focus { box-shadow: 0 0 0 2px var(--accent, #1769ff); transform: translateY(-2px); }
+.otp p { min-height: 20px; margin: 14px 0 0; color: var(--muted, #626977); }
+.otp[data-state="ok"] input { box-shadow: 0 0 0 2px var(--ok, #14804a); } .otp[data-state="ok"] p { color: var(--ok, #14804a); }
+.otp[data-state="bad"] input { box-shadow: 0 0 0 2px var(--bad, #c42b3a); } .otp[data-state="bad"] p { color: var(--bad, #c42b3a); }
+.otp[data-state="bad"] .otp__row { animation: otp-no .35s; }
+@keyframes otp-no { 25% { transform: translateX(-7px); } 50% { transform: translateX(6px); } 75% { transform: translateX(-3px); } }
+@media (prefers-reduced-motion: reduce) { .otp * { transition: none !important; animation: none !important; } }
+</style>
+</head>
+<body>
+<div class="stage">
+  <fieldset class="otp" id="otp">
+    <legend>Enter the 6-digit code</legend>
+    <div class="otp__row"></div>
+    <p role="status">For this demo, the code is 482 913</p>
+  </fieldset>
+  <div class="caption">Code input</div>
+</div>
+<script>
+// ── snippet ───────────────────────────────────────────
+function otpInput(root, { length = 6, verify }) {
+  const row = root.querySelector('.otp__row'), status = root.querySelector('[role=status]');
+  const boxes = Array.from({ length }, (_, i) => {
+    const b = Object.assign(document.createElement('input'), { inputMode: 'numeric', autocomplete: i ? 'off' : 'one-time-code' });
+    b.setAttribute('aria-label', `Digit ${i + 1} of ${length}`);
+    return b;
+  });
+  row.append(...boxes);
+  let run = 0;
+  async function check() {
+    const code = boxes.map((b) => b.value).join(''), id = ++run;
+    delete root.dataset.state;
+    if (code.length < length) return;
+    status.textContent = 'Checking…';
+    const ok = await verify(code);
+    if (id !== run) return; // the visitor kept typing
+    root.dataset.state = ok ? 'ok' : 'bad';
+    status.textContent = ok ? 'Code accepted' : 'That code doesn’t match. Check it and try again';
+    if (!ok) boxes[length - 1].select();
+  }
+  // one digit, a pasted code and phone autofill all arrive here
+  function fill(from, text) {
+    const digits = text.replace(/\D/g, '').slice(0, length - from);
+    [...digits].forEach((d, k) => { boxes[from + k].value = d; });
+    if (digits) boxes[Math.min(from + digits.length, length - 1)].focus();
+    check();
+  }
+  boxes.forEach((b, i) => {
+    b.addEventListener('focus', () => b.select());
+    b.addEventListener('input', () => { const v = b.value; b.value = ''; fill(i, v); });
+    b.addEventListener('paste', (e) => { e.preventDefault(); const t = e.clipboardData.getData('text'); fill(t.replace(/\D/g, '').length >= length ? 0 : i, t); });
+    b.addEventListener('keydown', (e) => {
+      if (e.key === 'Backspace') { e.preventDefault(); if (b.value) b.value = ''; else if (i) { boxes[i - 1].value = ''; boxes[i - 1].focus(); } check(); }
+      if (e.key === 'ArrowLeft' && i) { e.preventDefault(); boxes[i - 1].focus(); }
+      if (e.key === 'ArrowRight' && i < length - 1) { e.preventDefault(); boxes[i + 1].focus(); }
+    });
+  });
+}
+
+// demo
+otpInput(document.getElementById('otp'), { verify: async (code) => { await new Promise((r) => setTimeout(r, 500)); return code === '482913'; } });
+</script>
+  <script>
+    window.va = window.va || function () { (window.vaq = window.vaq || []).push(arguments); };
+  </script>
+  <script defer src="/_vercel/insights/script.js"></script>
+</body>
+</html>

@@ -42,6 +42,6 @@ function. Everything under `// demo loop` only animates the preview, so leave it
 
 ## Credits
 
-Original code written for Frontend Library, inspired by the stacked-notification pattern in the
+Original code written for Designora, inspired by the stacked-notification pattern in the
 library's [Motion "Toast: Stacked notifications"](https://motion.dev/examples/react-toast-stack)
 entry. No code was copied. [MIT licence](../../animations/snippets/LICENSE), same as the other components.

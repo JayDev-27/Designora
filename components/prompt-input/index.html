@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Prompt input</title>
+<link rel="stylesheet" href="../_shared/demo.css">
+<style>
+/* ── snippet ─────────────────────────────────────────── */
+.prompt { width: min(560px, 88vw); padding: 14px; border-radius: 24px; background: var(--panel, #fff); box-shadow: 0 0 0 1px var(--line, #e1e4ea), 0 12px 32px -12px rgba(17, 27, 51, .18); transition: box-shadow .2s; }
+.prompt:focus-within { box-shadow: 0 0 0 2px var(--accent, #1769ff), 0 12px 32px -12px rgba(17, 27, 51, .18); }
+.prompt textarea { display: block; width: 100%; min-height: 52px; max-height: 180px; padding: 4px 8px; resize: none; border: 0; outline: 0; background: none; color: var(--text, #17181c); font: 500 16px/1.5 var(--font, system-ui, sans-serif); }
+.prompt textarea::placeholder { color: var(--muted, #626977); opacity: 1; }
+.prompt__files { display: flex; flex-wrap: wrap; gap: 6px; padding: 0 4px 8px; }
+.prompt__files:empty { display: none; }
+.prompt__files button { display: inline-flex; gap: 8px; padding: 6px 12px; border: 0; border-radius: 99px; background: color-mix(in srgb, var(--accent, #1769ff) 12%, transparent); color: var(--text, #17181c); font: 500 13px/1.3 var(--font, system-ui, sans-serif); cursor: pointer; }
+.prompt__row { display: flex; align-items: center; justify-content: space-between; margin-top: 6px; }
+.prompt__add, .prompt__send { display: grid; place-items: center; width: 40px; height: 40px; border: 0; border-radius: 50%; cursor: pointer; transition: background .2s, color .2s, transform .2s; }
+.prompt__add { background: none; color: var(--muted, #626977); box-shadow: inset 0 0 0 1px var(--line, #e1e4ea); }
+.prompt__send { background: var(--accent, #1769ff); color: #fff; }
+.prompt__send:disabled { background: var(--line, #e1e4ea); color: var(--muted, #626977); cursor: default; }
+.prompt__send:not(:disabled):active { transform: scale(.92); }
+.prompt :is(button):focus-visible { outline: 2px solid var(--accent, #1769ff); outline-offset: 2px; }
+.prompt svg { width: 19px; height: 19px; fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
+.prompt .is-stop { display: none; }
+.prompt[data-busy] .is-send { display: none; } .prompt[data-busy] .is-stop { display: block; fill: currentColor; }
+@media (prefers-reduced-motion: reduce) { .prompt, .prompt * { transition: none !important; animation: none !important; } }
+</style>
+</head>
+<body>
+<div class="stage">
+  <form class="prompt" id="prompt">
+    <div class="prompt__files"></div>
+    <textarea rows="1" aria-label="Message" placeholder="Describe the page you want to build"></textarea>
+    <div class="prompt__row">
+      <button class="prompt__add" type="button" aria-label="Attach files"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></button>
+      <input type="file" multiple hidden>
+      <button class="prompt__send" type="submit" aria-label="Send" disabled>
+        <svg class="is-send" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 19V5m-6 6 6-6 6 6"/></svg>
+        <svg class="is-stop" viewBox="0 0 24 24" aria-hidden="true"><rect x="7" y="7" width="10" height="10" rx="2"/></svg>
+      </button>
+    </div>
+  </form>
+  <div class="caption">Prompt input</div>
+</div>
+<script>
+// ── snippet ───────────────────────────────────────────
+function promptInput(form, { onSend }) {
+  const text = form.querySelector('textarea'), send = form.querySelector('[type=submit]');
+  const picker = form.querySelector('[type=file]'), list = form.querySelector('.prompt__files');
+  let files = [], abort = null;
+  const sync = () => {
+    text.style.height = 'auto';
+    text.style.height = `${text.scrollHeight}px`;
+    send.disabled = !abort && !text.value.trim();
+    send.setAttribute('aria-label', abort ? 'Stop' : 'Send');
+    form.toggleAttribute('data-busy', !!abort);
+  };
+  const paintFiles = () => list.replaceChildren(...files.map((f) => {
+    const b = document.createElement('button');
+    b.type = 'button';
+    b.textContent = `${f.name} ×`;
+    b.setAttribute('aria-label', `Remove ${f.name}`);
+    b.addEventListener('click', () => { files = files.filter((x) => x !== f); paintFiles(); text.focus(); });
+    return b;
+  }));
+  form.querySelector('.prompt__add').addEventListener('click', () => picker.click());
+  picker.addEventListener('change', () => { files.push(...picker.files); picker.value = ''; paintFiles(); });
+  text.addEventListener('input', sync);
+  text.addEventListener('keydown', (e) => {
+    // isComposing: Enter also confirms a word in Japanese, Chinese and Korean keyboards
+    if (e.key === 'Enter' && !e.shiftKey && !e.isComposing) { e.preventDefault(); if (!abort) form.requestSubmit(); }
+  });
+  form.addEventListener('submit', async (e) => {
+    e.preventDefault();
+    if (abort) { abort.abort(); return; }
+    const message = text.value.trim();
+    if (!message) return;
+    abort = new AbortController();
+    const sent = files;
+    text.value = ''; files = []; paintFiles(); sync();
+    try { await onSend({ message, files: sent, signal: abort.signal }); } finally { abort = null; sync(); }
+  });
+  sync();
+}
+
+// demo: pretend to answer for two seconds, or until Stop
+promptInput(document.getElementById('prompt'), {
+  onSend: ({ signal }) => new Promise((done) => { const t = setTimeout(done, 2000); signal.addEventListener('abort', () => { clearTimeout(t); done(); }); }),
+});
+</script>
+  <script>
+    window.va = window.va || function () { (window.vaq = window.vaq || []).push(arguments); };
+  </script>
+  <script defer src="/_vercel/insights/script.js"></script>
+</body>
+</html>

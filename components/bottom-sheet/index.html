@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bottom sheet</title>
+<link rel="stylesheet" href="../_shared/demo.css">
+<style>
+/* ── snippet ─────────────────────────────────────────── */
+.sheet { width: min(480px, 100vw); max-width: none; max-height: 86dvh; margin: auto auto 0; padding: 8px 22px 26px; border: 0; border-radius: 26px 26px 0 0; background: var(--panel, #fff); color: var(--text, #17181c); box-shadow: 0 -20px 60px -20px rgba(17, 27, 51, .35); font: 500 15px/1.5 var(--font, system-ui, sans-serif); translate: 0 var(--pull, 0); }
+.sheet[open] { animation: sheet-in .42s cubic-bezier(.2, .9, .25, 1); }
+.sheet.is-closing { translate: 0 110%; transition: translate .24s ease-in; }
+.sheet.is-back { transition: translate .3s cubic-bezier(.34, 1.4, .64, 1); }
+.sheet::backdrop { background: rgba(14, 17, 26, .4); }
+@keyframes sheet-in { from { translate: 0 100%; } }
+.sheet__grip { display: grid; place-items: center; height: 26px; margin: 0 -22px; cursor: grab; touch-action: none; } .sheet__grip::before { content: ""; width: 42px; height: 5px; border-radius: 9px; background: var(--line, #d3d8e0); }
+.sheet h2 { margin: 8px 0 4px; font-size: 21px; letter-spacing: -.03em; } .sheet p { margin: 0 0 18px; color: var(--muted, #626977); }
+.sheet label { display: flex; justify-content: space-between; align-items: center; padding: 14px 0; border-top: 1px solid var(--line, #e1e4ea); } .sheet input { width: 19px; height: 19px; accent-color: var(--accent, #1769ff); }
+.sheet-btn { padding: 13px 22px; border: 0; border-radius: 99px; background: var(--accent, #1769ff); color: #fff; font: 550 15px/1.3 var(--font, system-ui, sans-serif); cursor: pointer; } .sheet .sheet-btn { width: 100%; margin-top: 12px; }
+.sheet-btn:focus-visible { outline: 2px solid var(--accent, #1769ff); outline-offset: 3px; }
+@media (prefers-reduced-motion: reduce) { .sheet, .sheet[open], .sheet.is-closing { transition: none !important; animation: none !important; } }
+</style>
+</head>
+<body>
+<div class="stage">
+  <button class="sheet-btn" type="button" id="open-sheet">Open filters</button>
+  <dialog class="sheet" id="sheet" aria-labelledby="sheet-title">
+    <div class="sheet__grip"></div>
+    <h2 id="sheet-title">Filters</h2>
+    <p>Drag the handle down to close.</p>
+    <label>Free to use <input type="checkbox" checked></label>
+    <label>Has a recording <input type="checkbox"></label>
+    <label>Dark theme <input type="checkbox"></label>
+    <button class="sheet-btn" type="button" data-close>Show results</button>
+  </dialog>
+  <div class="caption">Bottom sheet</div>
+</div>
+<script>
+// ── snippet ───────────────────────────────────────────
+function bottomSheet(dialog) {
+  const grip = dialog.querySelector('.sheet__grip');
+  let from = null, pull = 0, stamp = 0;
+  function close() {
+    if (matchMedia('(prefers-reduced-motion: reduce)').matches) { dialog.close(); return; }
+    dialog.classList.add('is-closing');
+    setTimeout(() => dialog.close(), 240);
+  }
+  dialog.addEventListener('close', () => { dialog.classList.remove('is-closing'); dialog.style.removeProperty('--pull'); });
+  dialog.addEventListener('cancel', (e) => { e.preventDefault(); close(); }); // Escape and the Android back gesture
+  dialog.addEventListener('click', (e) => { if (e.target === dialog && e.clientY < dialog.getBoundingClientRect().top) close(); if (e.target.closest('[data-close]')) close(); });
+  grip.addEventListener('pointerdown', (e) => { grip.setPointerCapture(e.pointerId); dialog.classList.remove('is-back'); from = e.clientY; pull = 0; stamp = e.timeStamp; });
+  grip.addEventListener('pointermove', (e) => { if (from === null) return; pull = Math.max(0, e.clientY - from); dialog.style.setProperty('--pull', `${pull}px`); });
+  const drop = (e) => {
+    if (from === null) return;
+    from = null;
+    const speed = pull / Math.max(1, e.timeStamp - stamp);
+    if (pull > dialog.offsetHeight * .35 || (pull > 30 && speed > .6)) close();
+    else { dialog.classList.add('is-back'); dialog.style.setProperty('--pull', '0px'); }
+  };
+  grip.addEventListener('pointerup', drop);
+  grip.addEventListener('pointercancel', drop);
+  return { open: () => dialog.showModal(), close };
+}
+
+// demo
+const sheet = bottomSheet(document.getElementById('sheet'));
+document.getElementById('open-sheet').addEventListener('click', sheet.open);
+</script>
+  <script>
+    window.va = window.va || function () { (window.vaq = window.vaq || []).push(arguments); };
+  </script>
+  <script defer src="/_vercel/insights/script.js"></script>
+</body>
+</html>

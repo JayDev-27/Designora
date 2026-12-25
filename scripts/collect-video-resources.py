@@ -45,7 +45,7 @@ PURPOSES = {
 
 
 def fetch(url):
-    request = urllib.request.Request(url, headers={"User-Agent": "Frontend-Library-reference-index/1.0", "Accept": "application/vnd.github+json"})
+    request = urllib.request.Request(url, headers={"User-Agent": "Designora-reference-index/1.0", "Accept": "application/vnd.github+json"})
     with urllib.request.urlopen(request, timeout=30) as response:
         return response.read().decode("utf-8")
 

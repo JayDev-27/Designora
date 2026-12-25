@@ -1,0 +1,266 @@
+[
+ {
+  "id": "command-palette",
+  "name": "Command palette",
+  "path": "components/command-palette/",
+  "category": "Navigation",
+  "description": "Search and run commands from the keyboard.",
+  "tech": "CSS + JS"
+ },
+ {
+  "id": "toast-stack",
+  "name": "Toast stack",
+  "path": "components/toast-stack/",
+  "category": "Feedback",
+  "description": "Notifications that tuck behind each other and fan out on hover.",
+  "tech": "CSS + JS"
+ },
+ {
+  "id": "toast-notification",
+  "name": "Toast notification",
+  "path": "components/toast-notification/",
+  "category": "Feedback",
+  "description": "A single message that slides in and dismisses itself.",
+  "tech": "CSS + JS"
+ },
+ {
+  "id": "segmented-control",
+  "name": "Segmented control",
+  "path": "components/segmented-control/",
+  "category": "Navigation",
+  "description": "Switch between a few related views.",
+  "tech": "CSS + JS"
+ },
+ {
+  "id": "prompt-input",
+  "name": "Prompt input",
+  "path": "components/prompt-input/",
+  "category": "AI",
+  "description": "A chat composer that grows with the text, takes attachments, and swaps Send for Stop while a reply is running.",
+  "tech": "CSS + JS"
+ },
+ {
+  "id": "pricing-toggle",
+  "name": "Pricing toggle",
+  "path": "components/pricing-toggle/",
+  "category": "Marketing",
+  "description": "Plans that switch between monthly and yearly billing, with prices that count to their new value.",
+  "tech": "CSS + JS"
+ },
+ {
+  "id": "file-dropzone",
+  "name": "File dropzone",
+  "path": "components/file-dropzone/",
+  "category": "Forms",
+  "description": "Drag, drop or browse for files, with checks, upload progress and errors that say what to do.",
+  "tech": "CSS + JS"
+ },
+ {
+  "id": "data-table",
+  "name": "Data table",
+  "path": "components/data-table/",
+  "category": "Data",
+  "description": "A sortable table with row selection, a select-all box and an action that appears when rows are picked.",
+  "tech": "CSS + JS"
+ },
+ {
+  "id": "date-picker",
+  "name": "Date picker",
+  "path": "components/date-picker/",
+  "category": "Forms",
+  "description": "A month calendar with full keyboard control, localized names and an optional earliest date.",
+  "tech": "CSS + JS"
+ },
+ {
+  "id": "tag-combobox",
+  "name": "Tag combobox",
+  "path": "components/tag-combobox/",
+  "category": "Forms",
+  "description": "Search a list and collect several choices as removable tags.",
+  "tech": "CSS + JS"
+ },
+ {
+  "id": "otp-input",
+  "name": "Code input",
+  "path": "components/otp-input/",
+  "category": "Forms",
+  "description": "A one-time code field that handles typing, pasting and phone autofill, then checks the code itself.",
+  "tech": "CSS + JS"
+ },
+ {
+  "id": "stat-cards",
+  "name": "Stat cards",
+  "path": "components/stat-cards/",
+  "category": "Data",
+  "description": "Key numbers with a trend line and a change that knows when lower is better.",
+  "tech": "CSS + SVG + JS"
+ },
+ {
+  "id": "mega-menu",
+  "name": "Morphing menu",
+  "path": "components/mega-menu/",
+  "category": "Navigation",
+  "description": "One dropdown panel that glides and resizes between menu items instead of closing and reopening.",
+  "tech": "CSS + JS"
+ },
+ {
+  "id": "bottom-sheet",
+  "name": "Bottom sheet",
+  "path": "components/bottom-sheet/",
+  "category": "Overlays",
+  "description": "A sheet that slides up from the edge and can be dragged or flicked away.",
+  "tech": "Native dialog + CSS + JS"
+ },
+ {
+  "id": "number-pop-in",
+  "name": "Number pop-in",
+  "path": "animations/snippets/number-pop-in/",
+  "category": "Motion",
+  "description": "Digits roll into place when a value changes.",
+  "tech": "CSS + 30 lines JS"
+ },
+ {
+  "id": "shimmer-text",
+  "name": "Shimmer text",
+  "path": "animations/snippets/shimmer-text/",
+  "category": "Motion",
+  "description": "A soft highlight for text that is still loading.",
+  "tech": "Pure CSS"
+ },
+ {
+  "id": "sliding-tabs",
+  "name": "Sliding tabs",
+  "path": "animations/snippets/sliding-tabs/",
+  "category": "Navigation",
+  "description": "A pill that slides to the selected tab.",
+  "tech": "CSS + 15 lines JS"
+ },
+ {
+  "id": "success-check",
+  "name": "Success check",
+  "path": "animations/snippets/success-check/",
+  "category": "Feedback",
+  "description": "A checkmark that draws itself.",
+  "tech": "SVG + CSS"
+ },
+ {
+  "id": "like-burst",
+  "name": "Like burst",
+  "path": "animations/snippets/like-burst/",
+  "category": "Feedback",
+  "description": "A heart that pops when it is pressed.",
+  "tech": "SVG + CSS + JS"
+ },
+ {
+  "id": "split-text-reveal",
+  "name": "Split text reveal",
+  "path": "animations/snippets/split-text-reveal/",
+  "category": "Motion",
+  "description": "A headline that rises word by word.",
+  "tech": "CSS + JS word splitter"
+ },
+ {
+  "id": "magnetic-button",
+  "name": "Magnetic button",
+  "path": "animations/snippets/magnetic-button/",
+  "category": "Motion",
+  "description": "A button that leans toward the pointer.",
+  "tech": "CSS variables + pointer JS"
+ },
+ {
+  "id": "skeleton-reveal",
+  "name": "Skeleton → content",
+  "path": "animations/snippets/skeleton-reveal/",
+  "category": "Feedback",
+  "description": "A placeholder that fades into real content.",
+  "tech": "Pure CSS (class toggle)"
+ },
+ {
+  "id": "error-shake",
+  "name": "Error shake",
+  "path": "animations/snippets/error-shake/",
+  "category": "Forms",
+  "description": "A field that shakes when a value is wrong.",
+  "tech": "CSS keyframes"
+ },
+ {
+  "id": "spring-toggle",
+  "name": "Spring toggle",
+  "path": "animations/snippets/spring-toggle/",
+  "category": "Forms",
+  "description": "A switch with a springy knob.",
+  "tech": "Pure CSS + ARIA switch"
+ },
+ {
+  "id": "tooltip-open-close",
+  "name": "Tooltip open/close",
+  "path": "animations/snippets/tooltip-open-close/",
+  "category": "Overlays",
+  "description": "A label that eases in above its button.",
+  "tech": "CSS + JS positioning"
+ },
+ {
+  "id": "accordion",
+  "name": "Accordion",
+  "path": "animations/snippets/accordion/",
+  "category": "Navigation",
+  "description": "Rows that open to their natural height.",
+  "tech": "CSS grid-rows + ARIA"
+ },
+ {
+  "id": "text-scramble",
+  "name": "Text scramble",
+  "path": "animations/snippets/text-scramble/",
+  "category": "Motion",
+  "description": "Letters that settle into the final word.",
+  "tech": "40 lines JS"
+ },
+ {
+  "id": "glass-lens",
+  "name": "Liquid lens",
+  "path": "animations/snippets/glass-lens/",
+  "category": "Liquid glass",
+  "description": "Drag a lens that bends what is behind it.",
+  "tech": "SVG displacement filter + spring JS"
+ },
+ {
+  "id": "glass-switch",
+  "name": "Glass switch",
+  "path": "animations/snippets/glass-switch/",
+  "category": "Liquid glass",
+  "description": "The knob turns to clear glass as it moves.",
+  "tech": "SVG displacement filter + spring JS"
+ },
+ {
+  "id": "glass-tabs",
+  "name": "Glass tabs",
+  "path": "animations/snippets/glass-tabs/",
+  "category": "Liquid glass",
+  "description": "A glass pill that stretches between tabs.",
+  "tech": "SVG displacement filter + spring JS"
+ },
+ {
+  "id": "glass-slider",
+  "name": "Glass slider",
+  "path": "animations/snippets/glass-slider/",
+  "category": "Liquid glass",
+  "description": "A thumb that magnifies the track.",
+  "tech": "SVG displacement filter + spring JS"
+ },
+ {
+  "id": "glass-slide-confirm",
+  "name": "Slide to confirm",
+  "path": "animations/snippets/glass-slide-confirm/",
+  "category": "Liquid glass",
+  "description": "Slide the lens across to confirm.",
+  "tech": "SVG displacement filter + spring JS"
+ },
+ {
+  "id": "glass-dock",
+  "name": "Glass dock",
+  "path": "animations/snippets/glass-dock/",
+  "category": "Liquid glass",
+  "description": "Icons that swell under a glass shelf.",
+  "tech": "SVG displacement filter + spring JS"
+ }
+]

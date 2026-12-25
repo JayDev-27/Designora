@@ -1,6 +1,6 @@
-# Contributing to Frontend Library
+# Contributing to Designora
 
-Thanks for your interest in contributing to **Frontend Library**! Contributions of reusable frontend assets, improvements, bug fixes, and documentation updates are welcome via Pull Requests.
+Thanks for your interest in contributing to **Designora**! Contributions of reusable frontend assets, improvements, bug fixes, and documentation updates are welcome via Pull Requests.
 
 ## What You Can Contribute
 
@@ -30,8 +30,8 @@ Thanks for your interest in contributing to **Frontend Library**! Contributions 
 1. **Fork** the repository to your GitHub account.
 2. **Clone** your fork locally:
    ```bash
-   git clone https://github.com/<your-username>/Frontend-Library.git
-   cd Frontend-Library
+   git clone https://github.com/<your-username>/Designora.git
+   cd Designora
    ```
 3. **Create a branch** from `main`:
    ```bash
@@ -74,6 +74,8 @@ Run the local checks before pushing:
 python3 scripts/build-reference-library.py
 python3 scripts/build-catalog.py
 python3 scripts/build-visuals.py
+python3 scripts/build-index-previews.py
+python3 scripts/build-components.py
 python3 scripts/validate-data.py
 python3 scripts/validate-references.py
 python3 scripts/check-library-mcp.py
