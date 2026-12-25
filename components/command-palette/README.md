@@ -49,7 +49,7 @@ preview — leave it out of your project.
 
 ## Credits & licence
 
-Original work for Frontend Library, released under the
+Original work for Designora, released under the
 [MIT licence](../../animations/snippets/LICENSE).
 
 The interaction pattern is inspired by the command palettes in Linear and

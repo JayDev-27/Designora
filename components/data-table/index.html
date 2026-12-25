@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Data table</title>
+<link rel="stylesheet" href="../_shared/demo.css">
+<style>
+/* ── snippet ─────────────────────────────────────────── */
+.table { width: min(640px, 92vw); overflow: hidden; border-radius: 18px; background: var(--panel, #fff); box-shadow: 0 0 0 1px var(--line, #e1e4ea); font: 500 14px/1.4 var(--font, system-ui, sans-serif); }
+.table__bar { display: flex; align-items: center; justify-content: space-between; min-height: 54px; padding: 8px 12px 8px 18px; border-bottom: 1px solid var(--line, #e1e4ea); }
+.table__bar button { padding: 8px 14px; border: 0; border-radius: 99px; background: var(--accent, #1769ff); color: #fff; font: inherit; cursor: pointer; }
+.table__scroll { overflow-x: auto; }
+.table table { width: 100%; border-collapse: collapse; }
+.table :is(th, td) { padding: 0 12px; height: 48px; text-align: left; white-space: nowrap; border-bottom: 1px solid var(--line, #e1e4ea); }
+.table tbody tr:last-child td { border-bottom: 0; }
+.table tbody tr { transition: background .15s; }
+.table tbody tr:hover { background: color-mix(in srgb, var(--text, #17181c) 3%, transparent); }
+.table tbody tr:has(:checked) { background: color-mix(in srgb, var(--accent, #1769ff) 9%, transparent); }
+.table th button { display: inline-flex; align-items: center; gap: 6px; padding: 6px 8px; margin-left: -8px; border: 0; border-radius: 8px; background: none; color: var(--muted, #626977); font: inherit; cursor: pointer; }
+.table th button::after { content: "↑"; opacity: 0; transition: transform .25s, opacity .15s; }
+.table th button:hover::after { opacity: .4; }
+.table th[aria-sort] button { color: var(--text, #17181c); } .table th[aria-sort] button::after { opacity: 1; } .table th[aria-sort="descending"] button::after { transform: rotate(180deg); }
+.table .num { text-align: right; font-variant-numeric: tabular-nums; } .table th.num button { margin: 0 -8px 0 0; }
+.table input { width: 17px; height: 17px; margin: 0 0 0 6px; accent-color: var(--accent, #1769ff); }
+.table :focus-visible { outline: 2px solid var(--accent, #1769ff); outline-offset: 2px; }
+@media (prefers-reduced-motion: reduce) { .table * { transition: none !important; animation: none !important; } }
+</style>
+</head>
+<body>
+<div class="stage">
+  <section class="table" id="table" aria-label="Invoices">
+    <div class="table__bar"><span role="status"></span><button type="button" hidden>Export</button></div>
+    <div class="table__scroll"><table><thead></thead><tbody></tbody></table></div>
+  </section>
+  <div class="caption">Data table</div>
+</div>
+<script>
+// ── snippet ───────────────────────────────────────────
+function dataTable(root, { columns, rows, id = 'id', onAction }) {
+  const head = root.querySelector('thead'), body = root.querySelector('tbody'), status = root.querySelector('[role=status]'), action = root.querySelector('.table__bar button');
+  const picked = new Set();
+  let sort = { key: columns[0].key, dir: 1 };
+  const make = (tag, props = {}, ...kids) => { const n = Object.assign(document.createElement(tag), props); n.append(...kids); return n; };
+  const box = (label, checked, change) => { const b = make('input', { type: 'checkbox', checked }); b.setAttribute('aria-label', label); b.addEventListener('change', () => change(b.checked)); return b; };
+  const all = box('Select all rows', false, (on) => { rows.forEach((r) => (on ? picked.add(r[id]) : picked.delete(r[id]))); paint(); });
+  const heads = columns.map((c) => {
+    const b = make('button', { type: 'button', textContent: c.label });
+    b.addEventListener('click', () => { sort = { key: c.key, dir: sort.key === c.key ? -sort.dir : 1 }; paint(); });
+    return make('th', { scope: 'col', className: c.format ? 'num' : '' }, b);
+  });
+  head.append(make('tr', {}, make('th', { scope: 'col' }, all), ...heads));
+  function paint() {
+    const list = [...rows].sort((a, b) => { const x = a[sort.key], y = b[sort.key]; return (typeof x === 'number' ? x - y : String(x).localeCompare(String(y))) * sort.dir; });
+    heads.forEach((th, i) => { if (columns[i].key === sort.key) th.setAttribute('aria-sort', sort.dir > 0 ? 'ascending' : 'descending'); else th.removeAttribute('aria-sort'); });
+    const focus = body.contains(document.activeElement) ? document.activeElement.getAttribute('aria-label') : '';
+    body.replaceChildren(...list.map((r) => make('tr', {},
+      make('td', {}, box(`Select ${r[columns[0].key]}`, picked.has(r[id]), (on) => { if (on) picked.add(r[id]); else picked.delete(r[id]); paint(); })),
+      ...columns.map((c) => make('td', { className: c.format ? 'num' : '', textContent: c.format ? c.format(r[c.key]) : r[c.key] })))));
+    if (focus) [...body.querySelectorAll('input')].find((i) => i.getAttribute('aria-label') === focus)?.focus();
+    all.checked = picked.size === rows.length; all.indeterminate = picked.size > 0 && !all.checked;
+    status.textContent = picked.size ? `${picked.size} selected` : `${rows.length} rows`;
+    action.hidden = !picked.size;
+  }
+  action.addEventListener('click', () => onAction?.(rows.filter((r) => picked.has(r[id]))));
+  paint();
+}
+
+// demo
+dataTable(document.getElementById('table'), {
+  id: 'client',
+  columns: [{ key: 'client', label: 'Client' }, { key: 'status', label: 'Status' }, { key: 'due', label: 'Due' }, { key: 'amount', label: 'Amount', format: (n) => `$${n.toLocaleString('en-US')}` }],
+  rows: [
+    { client: 'Alder Studio', status: 'Paid', due: '2027-01-04', amount: 4200 }, { client: 'Brightwater', status: 'Open', due: '2027-01-18', amount: 960 },
+    { client: 'Kestrel Labs', status: 'Overdue', due: '2026-12-12', amount: 12750 }, { client: 'Northgate', status: 'Open', due: '2027-02-01', amount: 3380 },
+    { client: 'Vale & Co', status: 'Paid', due: '2026-12-20', amount: 7100 },
+  ],
+});
+</script>
+  <script>
+    window.va = window.va || function () { (window.vaq = window.vaq || []).push(arguments); };
+  </script>
+  <script defer src="/_vercel/insights/script.js"></script>
+</body>
+</html>

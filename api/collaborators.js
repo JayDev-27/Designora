@@ -10,7 +10,7 @@
  */
 'use strict';
 
-const REPO = 'JayDev-27/Frontend-Library';
+const REPO = 'JayDev-27/Designora';
 const SIZE = 64;
 const GAP = 8;
 const COLUMNS = 12;
@@ -43,7 +43,7 @@ const esc = (s) => String(s).replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&
 const avatarCache = new Map();
 
 async function gh(path) {
-  const headers = { Accept: 'application/vnd.github+json', 'User-Agent': 'Frontend-Library-Collaborators' };
+  const headers = { Accept: 'application/vnd.github+json', 'User-Agent': 'Designora-Collaborators' };
   const token = process.env.GITHUB_TOKEN || process.env.GH_TOKEN;
   if (token) headers.Authorization = `Bearer ${token}`;
   const r = await fetch(`https://api.github.com${path}`, { headers });
@@ -168,7 +168,7 @@ function render(items) {
     );
   });
 
-  const title = `Frontend Library collaborators and invited members (${items.length})`;
+  const title = `Designora collaborators and invited members (${items.length})`;
   return `<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="${w}" height="${h}" viewBox="0 0 ${w} ${h}" role="img" aria-label="${esc(title)}"><title>${esc(title)}</title><defs>${defs.join('')}</defs>${nodes.join('')}</svg>`;
 }
 

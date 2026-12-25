@@ -42,7 +42,7 @@ def collect(commit, collected, checkout=None):
     else:
         request = urllib.request.Request(
             f"https://codeload.github.com/VoltAgent/awesome-design-md/tar.gz/{commit}",
-            headers={"User-Agent": "Frontend-Library-reference-import/1.0"})
+            headers={"User-Agent": "Designora-reference-import/1.0"})
         with urllib.request.urlopen(request, timeout=90) as response:
             archive = response.read(30 * 1024 * 1024)
         files = {}

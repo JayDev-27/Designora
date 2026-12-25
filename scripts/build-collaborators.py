@@ -24,7 +24,7 @@ from xml.sax.saxutils import escape
 ROOT = Path(__file__).resolve().parent.parent
 OUT_SVG = ROOT / ".github/assets/generated/collaborators.svg"
 README_PATH = ROOT / "README.md"
-REPO = os.environ.get("GITHUB_REPOSITORY", "JayDev-27/Frontend-Library")
+REPO = os.environ.get("GITHUB_REPOSITORY", "JayDev-27/Designora")
 
 LIVE_URL = "https://frontendlibrary.vercel.app/api/collaborators/"
 
@@ -77,7 +77,7 @@ def github_get_json(endpoint: str):
     url = f"https://api.github.com/repos/{REPO}/{endpoint}?per_page=100"
     headers = {
         "Accept": "application/vnd.github+json",
-        "User-Agent": "Frontend-Library-Collaborators-Builder",
+        "User-Agent": "Designora-Collaborators-Builder",
     }
     if token:
         headers["Authorization"] = f"Bearer {token}"
@@ -97,7 +97,7 @@ def fetch_avatar_data_uri(avatar_url: str) -> str:
     sized_url = f"{avatar_url}{sep}s=96"
     req = urllib.request.Request(
         sized_url,
-        headers={"User-Agent": "Frontend-Library-Collaborators-Builder"},
+        headers={"User-Agent": "Designora-Collaborators-Builder"},
     )
     try:
         with urllib.request.urlopen(req, timeout=15) as resp:
@@ -227,7 +227,7 @@ def update_readme() -> None:
     block = (
         f"{START_MARKER}\n"
         f'<a href="https://github.com/{REPO}">\n'
-        f'  <img src="{LIVE_URL}" alt="Frontend Library collaborators and invited members (updates automatically)">\n'
+        f'  <img src="{LIVE_URL}" alt="Designora collaborators and invited members (updates automatically)">\n'
         f"</a>\n"
         f"{END_MARKER}"
     )
@@ -253,7 +253,7 @@ def main() -> None:
     OUT_SVG.parent.mkdir(parents=True, exist_ok=True)
     members = gather_members()
     OUT_SVG.write_text(
-        render_grid_svg(members, f"Frontend Library collaborators and invited members ({len(members)})"),
+        render_grid_svg(members, f"Designora collaborators and invited members ({len(members)})"),
         encoding="utf-8",
     )
     update_readme()

@@ -89,7 +89,7 @@ def hero():
     w, h = 1280, 420
     body = f'<g transform="translate(0,{h - 8})">{stripes}</g>'
     body += f'<text x="64" y="120" fill="{MUTED}" font-family="{MONO}" font-size="16" letter-spacing="3">OPEN-SOURCE · CURATED · SOURCE-TRACKED</text>'
-    body += f'<text x="62" y="196" fill="{TEXT}" font-family="{FONT}" font-size="74" font-weight="800" letter-spacing="-2">Frontend Library</text>'
+    body += f'<text x="62" y="196" fill="{TEXT}" font-family="{FONT}" font-size="74" font-weight="800" letter-spacing="-2">Designora</text>'
     body += f'<text x="64" y="246" fill="{MUTED}" font-family="{FONT}" font-size="23">Landing-page references, design data &amp; motion — <tspan fill="url(#g)" font-weight="700">{TOTAL:,} indexed entries</tspan>, all source-linked.</text>'
     x = 64
     featured = ["Design systems", "Design analyses", "WebGL references", "Motion examples", "Visual demos", "3D projects & labs"]
@@ -100,7 +100,7 @@ def hero():
         body += f'<text x="16" y="62" fill="{TEXT}" font-family="{FONT}" font-size="28" font-weight="800">{n:,}</text>'
         body += f'<text x="16" y="78" fill="{MUTED}" font-family="{FONT}" font-size="11">{escape(label)}</text></g>'
         x += 194
-    (OUT / "hero.svg").write_text(svg(w, h, body, f"Frontend Library — {TOTAL:,} curated frontend entries"))
+    (OUT / "hero.svg").write_text(svg(w, h, body, f"Designora — {TOTAL:,} curated frontend entries"))
 
 
 # ---------------------------------------------------------------- source bars

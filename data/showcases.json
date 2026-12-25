@@ -1,7 +1,7 @@
 {
   "source": "Hand-picked standout WebGL / creative-coding pieces, each linked to its own repository and live page",
-  "collected": "2026-11-16",
-  "count": 3,
+  "collected": "2026-12-25",
+  "count": 4,
   "items": [
     {
       "id": "crimson-loong",
@@ -259,6 +259,52 @@
       "buildPrompt": "inspiration/showcases/abyssal-garden/BUILD-PROMPT.md",
       "originalPrompt": "https://github.com/Noniv/abyssal-garden/blob/a596354eff400d458bc2aeb9bdf5e0a9734b2bcf/prompt.txt",
       "notes": "Screenshots linked from the repository at the pinned commit. The author's original prompt.txt is reproduced in BUILD-PROMPT.md under the MIT licence."
+    },
+    {
+      "id": "webgpu-storm-clouds",
+      "name": "WebGPU Storm Clouds",
+      "url": "https://anriku-ventures.github.io/webgpu-storm-clouds/",
+      "source": "https://github.com/anriku-ventures/webgpu-storm-clouds",
+      "collected": "2026-12-25",
+      "kind": "realtime-webgpu-hero",
+      "author": "Anriku Ventures",
+      "attribution": "WebGPU storm clouds by Anriku Ventures OÜ (MIT)",
+      "description": "A volumetric sky built for a homepage hero: sunlit clouds on one side, a storm with forked lightning on the other. One strip of cloud is redrawn per frame while lightning is drawn live on every frame. Includes a viewer for every WGSL shader and a painted fallback for slower GPUs.",
+      "tags": [
+        "webgpu",
+        "wgsl",
+        "no-engine",
+        "volumetric",
+        "ray-marching",
+        "clouds",
+        "lightning",
+        "temporal-accumulation",
+        "hero",
+        "performance-budget",
+        "fallback",
+        "shader-viewer",
+        "single-file"
+      ],
+      "category": "Real-time hero",
+      "theme": "mixed",
+      "stack": [
+        "WebGPU (no engine)",
+        "WGSL",
+        "TypeScript",
+        "Bun build"
+      ],
+      "repository": "https://github.com/anriku-ventures/webgpu-storm-clouds",
+      "commit": "d9993c400e26281c0db811baa01762a0617f2dd48cc367017f453ed8c6dd3c88",
+      "license": "MIT. Reuse with attribution. The demo's Anriku Sans Wordmark font is SIL OFL 1.1.",
+      "demo": "https://anriku-ventures.github.io/webgpu-storm-clouds/",
+      "code": "https://github.com/anriku-ventures/webgpu-storm-clouds/tree/v1.0.3/src/storm",
+      "preview": "captures/previews/showcases/webgpu-storm-clouds.jpg",
+      "previewSource": "local-render",
+      "previewCaptured": "2026-12-25",
+      "previewPage": "https://anriku-ventures.github.io/webgpu-storm-clouds/",
+      "guide": "inspiration/showcases/webgpu-storm-clouds/README.md",
+      "buildPrompt": "inspiration/showcases/webgpu-storm-clouds/BUILD-PROMPT.md",
+      "notes": "Suggested by the author in issue #6. Preview captured at 1440 × 900 with the demo's speed check off; lightning is not visible in the still."
     }
   ]
 }

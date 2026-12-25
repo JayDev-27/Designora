@@ -2,16 +2,18 @@
 
 <div align="center">
 
-<a href="https://frontendlibrary.vercel.app"><img src=".github/assets/fl-logo.svg" width="96" alt="Frontend Library logo: a white F and a blue L"></a>
+<a href="https://frontendlibrary.vercel.app"><img src=".github/assets/designora-logo.svg" width="88" alt="Designora logo: a blue letter D with a dot in its center"></a>
 
-<h3>The reference shelf for people who build interfaces.</h3>
+<h1>Designora</h1>
 
-<p>Design systems, captured landing pages, UI patterns, browser compatibility, web demos, framework examples, motion, fonts and icons. Browse <b>29,044 entries</b> with links to their discovery sources.</p>
+<h3>Start from work you admire.</h3>
+
+<p>Design systems, captured landing pages, UI patterns, browser compatibility, web demos, framework examples, motion, fonts and icons. Browse <b>29,045 entries</b> with links to their discovery sources.<br><sub>Formerly Frontend Library.</sub></p>
 
 <p>
-  <a href="https://frontendlibrary.vercel.app"><img src="https://img.shields.io/badge/OPEN%20THE%20WEBSITE-%E2%86%97-eef0f7?style=for-the-badge&labelColor=07080c" alt="Open the website"></a>
-  <a href="https://frontendlibrary.vercel.app/library/"><img src="https://img.shields.io/badge/BROWSE%20THE%20LIBRARY-reference%20catalog-4d65ff?style=for-the-badge&labelColor=07080c" alt="Browse the reference catalog"></a>
-  <a href="https://github.com/JayDev-27/Frontend-Library/stargazers"><img src="https://img.shields.io/github/stars/JayDev-27/Frontend-Library?style=for-the-badge&label=STARS&color=4d65ff&labelColor=07080c" alt="GitHub stars"></a>
+  <a href="https://frontendlibrary.vercel.app"><img src="https://img.shields.io/badge/OPEN%20THE%20WEBSITE-%E2%86%97-eef0f7?style=for-the-badge&labelColor=17181c" alt="Open the website"></a>
+  <a href="https://frontendlibrary.vercel.app/library/"><img src="https://img.shields.io/badge/BROWSE%20THE%20LIBRARY-reference%20catalog-1769ff?style=for-the-badge&labelColor=17181c" alt="Browse the reference catalog"></a>
+  <a href="https://github.com/JayDev-27/Designora/stargazers"><img src="https://img.shields.io/github/stars/JayDev-27/Designora?style=for-the-badge&label=STARS&color=1769ff&labelColor=17181c" alt="GitHub stars"></a>
 </p>
 
 <p>
@@ -27,26 +29,23 @@
   <a href="SOURCES.md">Source tracker</a>
 </p>
 
-<a href="https://frontendlibrary.vercel.app"><img src=".github/assets/readme/banner.jpg" width="100%" alt="Frontend Library"></a>
+<a href="https://frontendlibrary.vercel.app"><img src=".github/assets/readme/home.jpg" width="100%" alt="The Designora homepage"></a>
 
 </div>
 
 ## 🌐 The website
 
-**[frontendlibrary.vercel.app](https://frontendlibrary.vercel.app)** — a Three.js scroll story where every tile is a real brand palette from the library (nebula → shelf → wall), an index where every collection previews itself on hover, six live liquid-glass demos, and a searchable viewer for all 21 collections.
-
-<a href="https://frontendlibrary.vercel.app"><img src=".github/assets/readme/hero-scroll.gif" width="100%" alt="Scrolling the Frontend Library homepage: thousands of colored tiles gather from a cloud into a spiral shelf, then settle into a flat wall while the headline dissolves word by word"></a>
+**[frontendlibrary.vercel.app](https://frontendlibrary.vercel.app)** turns the catalog into a workflow: find a reference, save it with a reason, compare it with others, then hand the brief to your coding agent.
 
 <table>
   <tr>
-    <td width="50%"><a href="https://frontendlibrary.vercel.app/library/?type=styles"><img src=".github/assets/readme/library-styles.jpg" width="100%" alt="Library viewer showing brand design-system tiles drawn in each brand's own colors"></a><br><sub><b>Design systems</b> · every brand drawn in its own palette, click to copy colors</sub></td>
-    <td width="50%"><a href="https://frontendlibrary.vercel.app/library/?type=threejs"><img src=".github/assets/readme/library-threejs.jpg" width="100%" alt="Library viewer showing official three.js example screenshots"></a><br><sub><b>Three.js examples</b> · live demo and pinned source for each one</sub></td>
-  </tr>
-  <tr>
-    <td width="50%"><a href="https://frontendlibrary.vercel.app/#index"><img src=".github/assets/readme/index-hover.jpg" width="100%" alt="The homepage index with a hover card showing real brand screenshots for the design systems collection"></a><br><sub><b>Index hover previews</b> · each row shows its collection: thumbnails, icons, support tables, type specimens</sub></td>
-    <td width="50%"><a href="https://frontendlibrary.vercel.app/#snippets"><img src=".github/assets/readme/glass-snippets.jpg" width="100%" alt="Six live liquid glass demos: a refracting lens, switch, tabs, slider, slide to confirm and dock"></a><br><sub><b>Liquid glass</b> · six live demos with real refraction, no dependencies</sub></td>
+    <td width="50%"><a href="https://frontendlibrary.vercel.app/library/"><img src=".github/assets/readme/library.jpg" width="100%" alt="The library filtered to design systems, each drawn in its own brand colors"></a><br><sub><b>Library</b> · all 21 collections, grouped by what you are looking for</sub></td>
+    <td width="50%"><a href="https://frontendlibrary.vercel.app/components/"><img src=".github/assets/readme/components.jpg" width="100%" alt="The component gallery with live demos of a prompt input, file dropzone, date picker and tag combobox"></a><br><sub><b>Components</b> · 33 live demos, with code you can copy</sub></td>
   </tr>
 </table>
+
+- **[Board](https://frontendlibrary.vercel.app/board/)**: write why each reference works, mark what to avoid, and put up to three side by side with notes pinned to the exact spot. Boards stay in your browser and export as Markdown or JSON.
+- **[Agents](https://frontendlibrary.vercel.app/agents/)**: connect Claude Code, Codex, Cursor or VS Code to the same references through a local, read-only MCP server.
 
 ## ✦ Showcases
 
@@ -60,11 +59,13 @@ Complete WebGL pieces studied in depth, each with a breakdown and a **full build
 
 **[Abyssal Garden](https://noniv.github.io/abyssal-garden/)** by [Noniv](https://github.com/Noniv/abyssal-garden): a swimmable underwater world in raw WebGPU, no engine, one 97 KB file. MIT. [Breakdown](inspiration/showcases/abyssal-garden/README.md) · [Build prompt](inspiration/showcases/abyssal-garden/BUILD-PROMPT.md) (includes the author's original prompt)
 
+**[WebGPU Storm Clouds](https://anriku-ventures.github.io/webgpu-storm-clouds/)** by [Anriku Ventures](https://github.com/anriku-ventures/webgpu-storm-clouds): a volumetric sky hero with live lightning, a 15 ms frame budget and a painted fallback. Raw WebGPU, MIT. [Breakdown](inspiration/showcases/webgpu-storm-clouds/README.md) · [Build prompt](inspiration/showcases/webgpu-storm-clouds/BUILD-PROMPT.md)
+
 <sub>Stills © ChetasLua, linked from the author's repository at commit <code>264b9d1</code>, not copied. The repository declares no licence; the build prompt is for an original reimplementation.</sub>
 
 ## Landing-page references for people and AI agents
 
-**29,044 indexed references**, including local capture packages for 35 brand homepages discovered through the Refero index. The library also includes 19 original animations (six of them liquid glass) and two reusable components.
+**29,045 indexed references**, including local capture packages for 35 brand homepages discovered through the Refero index. The library also includes 19 original animations (six of them liquid glass) and 14 reusable components.
 
 <!-- capture-stats:start -->
 **94 evidence packages across 93 source routes · 93 browser recordings · 558 visual checkpoints · 5148 unique observed resource URLs.**
@@ -106,7 +107,7 @@ Open [the local viewer](http://127.0.0.1:8000/library/), or use the hosted one a
 
 ### Give agents useful evidence
 
-The [portable Frontend Library skill](.agents/skills/frontend-library/SKILL.md) guides retrieval, visual inspection, a motion brief, implementation and comparison. The offline CLI and read-only MCP connector use the same data:
+The [portable skill](.agents/skills/frontend-library/SKILL.md) guides retrieval, visual inspection, a motion brief, implementation and comparison. The offline CLI and read-only MCP connector use the same data:
 
 ```bash
 python3 scripts/query-library.py Lusion --type captures --has-video --json
@@ -115,7 +116,7 @@ python3 scripts/query-library.py Linear --type design-md --json
 python3 scripts/query-library.py --type media-resources --tag "Stock Videos" --limit 20 --json
 ```
 
-From another project, pass `--library /absolute/path/to/Frontend-Library` or set `FRONTEND_LIBRARY_ROOT`. [Skill installation and MCP configuration →](docs/agents.md)
+From another project, pass `--library /absolute/path/to/Designora` or set `FRONTEND_LIBRARY_ROOT`. [Skill installation and MCP configuration →](docs/agents.md)
 
 The local MCP server exposes `list_collections`, `search_references`, `get_reference` and `read_design`. It can return an actual checkpoint JPEG to a multimodal agent or a complete local DESIGN.md analysis. It reads local evidence and performs no network requests or writes.
 
@@ -131,13 +132,13 @@ Contributors can upload permitted screenshots, recordings, original assets and c
 
 The [viewer](library/LICENSE) and [agent skill](.agents/skills/frontend-library/LICENSE) are MIT licensed. The imported design analyses retain their [upstream licence](styles/design-md/UPSTREAM-LICENSE). Third-party branding and website assets retain their creators' rights.
 
-## ✨ Why Frontend Library
+## ✨ Why Designora
 
 - 🌐 **A real website.** Browse everything at [frontendlibrary.vercel.app](https://frontendlibrary.vercel.app) — no clone or build needed.
 - 🧭 **One place to look.** Design-and-motion sources, local page evidence and licensed design analyses, indexed into searchable Markdown tables and JSON.
 - 🧾 **Every entry is traceable.** Each row links to the original, and [SOURCES.md](SOURCES.md) plus [data/sources.csv](data/sources.csv) record the exact page it was collected from.
 - 🎨 **Real design data.** Brand palettes and typefaces for 1,342 websites, plus a ready-to-import [`palettes.css`](styles/refero-design-systems/palettes.css).
-- 🎬 **Code you can paste today.** Nineteen original, dependency-free animations, six of them real liquid glass, and two components with live demos. All of them respect `prefers-reduced-motion`.
+- 🎬 **Code you can paste today.** Nineteen original, dependency-free animations, six of them real liquid glass, and 14 components with live demos. All of them respect `prefers-reduced-motion`.
 - ♻️ **Rebuildable.** The catalogs and the charts on this page are generated from [`data/`](data/) by two small Python scripts.
 
 ## 📦 What's inside
@@ -146,7 +147,7 @@ The [viewer](library/LICENSE) and [agent skill](.agents/skills/frontend-library/
 
 | Collection | Entries | Folder | Collected from |
 |:--|--:|:--|:--|
-| ✦ Showcases with build prompts | 3 | [inspiration/showcases](inspiration/showcases/) | [ChetasLua/crimson-loong](https://github.com/ChetasLua/crimson-loong) |
+| ✦ Showcases with build prompts | 4 | [inspiration/showcases](inspiration/showcases/) | [ChetasLua/crimson-loong](https://github.com/ChetasLua/crimson-loong) |
 | UI patterns and component guides | 429 | [UI patterns catalog](data/ui-patterns.json) | [W3C APG](https://www.w3.org/WAI/ARIA/apg/) and [design systems](docs/implementation-references.md) |
 | Web platform and graphics demos | 714 | [Web demos catalog](data/web-demos.json) | [MDN, OGL and WebGPU Samples](docs/implementation-references.md) |
 | Visual demos with published previews | 522 | [Visual demos catalog](data/visual-demos.json) | [React Three Fiber, PlayCanvas, MapLibre and ECharts](docs/implementation-references.md#visual-demos) |
@@ -165,7 +166,7 @@ The [viewer](library/LICENSE) and [agent skill](.agents/skills/frontend-library/
 | ✨ UI micro-transitions | 44 | [animations/transitions-dev](animations/transitions-dev/) | [transitions.dev](https://transitions.dev/) |
 | 🪐 3D case studies & labs | 36 | [inspiration/lusion](inspiration/lusion/) | [lusion.co](https://lusion.co/projects) |
 | 🎬 Original animation snippets | 19 | [animations/snippets](animations/snippets/) | Our own code |
-| 🧩 Original UI components | 2 | [components](components/) | Our own code |
+| 🧩 Original UI components | 14 | [components](components/) | Our own code |
 
 ## 🎬 Animation snippets
 
@@ -212,8 +213,8 @@ Real refraction with zero libraries: an SVG displacement filter bends whatever s
 <summary><b>Use a snippet in 30 seconds</b></summary>
 
 ```bash
-git clone https://github.com/JayDev-27/Frontend-Library.git
-open Frontend-Library/animations/snippets/sliding-tabs/index.html   # macOS; use xdg-open on Linux
+git clone https://github.com/JayDev-27/Designora.git
+open Designora/animations/snippets/sliding-tabs/index.html   # macOS; use xdg-open on Linux
 ```
 
 Copy the blocks marked `── snippet ──` into your project and skip anything under `// demo loop`.
@@ -231,7 +232,9 @@ Reusable UI pieces with live demos — same rules as the snippets: one HTML file
   </tr>
 </table>
 
-[Browse components →](components/)
+Also here: prompt input, file dropzone, date picker, tag combobox, code input, data table, stat cards, morphing menu, segmented control, bottom sheet, toast notification and pricing toggle.
+
+[Browse components →](components/README.md) · [Try them live](https://frontendlibrary.vercel.app/components/)
 
 ## 🎨 Design systems
 
@@ -342,21 +345,21 @@ Visit our [contributing guide](CONTRIBUTING.md) to learn how to contribute, and 
 
 ## 💬 Community
 
-Have questions, comments, or feedback? Start a [GitHub Discussion](https://github.com/JayDev-27/Frontend-Library/discussions) or open an [issue](https://github.com/JayDev-27/Frontend-Library/issues/new/choose).
+Have questions, comments, or feedback? Start a [GitHub Discussion](https://github.com/JayDev-27/Designora/discussions) or open an [issue](https://github.com/JayDev-27/Designora/issues/new/choose).
 
 ## 👥 Contributors
 
 <!-- CONTRIBUTORS:START -->
-<a href="https://github.com/JayDev-27/Frontend-Library/graphs/contributors">
-  <img src="https://frontendlibrary.vercel.app/api/contributors/" alt="Frontend Library contributors (updates automatically)">
+<a href="https://github.com/JayDev-27/Designora/graphs/contributors">
+  <img src="https://frontendlibrary.vercel.app/api/contributors/" alt="Designora contributors (updates automatically)">
 </a>
 <!-- CONTRIBUTORS:END -->
 
 ## 🤝 Collaborators
 
 <!-- COLLABORATORS:START -->
-<a href="https://github.com/JayDev-27/Frontend-Library">
-  <img src="https://frontendlibrary.vercel.app/api/collaborators/" alt="Frontend Library collaborators and invited members (updates automatically)">
+<a href="https://github.com/JayDev-27/Designora">
+  <img src="https://frontendlibrary.vercel.app/api/collaborators/" alt="Designora collaborators and invited members (updates automatically)">
 </a>
 <!-- COLLABORATORS:END -->
 
@@ -367,5 +370,5 @@ Link catalogs store **links and short factual metadata** (names, colors, typefac
 ---
 
 <div align="center">
-  <sub>If <b>Frontend Library</b> saves you a search, give it a ⭐ · <a href="#top">Back to top ↑</a></sub>
+  <sub>If <b>Designora</b> saves you a search, give it a ⭐ · <a href="#top">Back to top ↑</a></sub>
 </div>

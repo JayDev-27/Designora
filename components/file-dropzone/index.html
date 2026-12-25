@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>File dropzone</title>
+<link rel="stylesheet" href="../_shared/demo.css">
+<style>
+/* ── snippet ─────────────────────────────────────────── */
+.drop { width: min(440px, 88vw); font: 500 15px/1.45 var(--font, system-ui, sans-serif); }
+.drop__area { display: grid; justify-items: center; gap: 4px; padding: 30px 20px; border: 2px dashed var(--line, #d3d8e0); border-radius: 20px; background: var(--panel, #fff); text-align: center; cursor: pointer; transition: border-color .2s, background .2s; }
+.drop__area:hover, .drop__area.is-over { border-color: var(--accent, #1769ff); }
+.drop__area.is-over { background: color-mix(in srgb, var(--accent, #1769ff) 8%, var(--panel, #fff)); }
+.drop__area:has(:focus-visible) { outline: 2px solid var(--accent, #1769ff); outline-offset: 3px; }
+.drop__area input { position: absolute; opacity: 0; pointer-events: none; }
+.drop__area svg { width: 34px; height: 34px; margin-bottom: 6px; fill: none; stroke: var(--accent, #1769ff); stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; transition: transform .35s cubic-bezier(.34, 1.45, .64, 1); }
+.drop__area.is-over svg { transform: translateY(-6px); }
+.drop__area small, .drop li small { color: var(--muted, #626977); font-size: 13px; }
+.drop ul { display: grid; gap: 8px; margin: 10px 0 0; padding: 0; list-style: none; }
+.drop li { display: grid; grid-template-columns: 1fr auto; gap: 2px 12px; align-items: center; padding: 11px 8px 11px 16px; border-radius: 14px; background: var(--panel, #fff); box-shadow: 0 0 0 1px var(--line, #e1e4ea); font-size: 14px; }
+.drop li b { overflow: hidden; font-weight: 550; text-overflow: ellipsis; white-space: nowrap; }
+.drop li button { grid-row: span 2; width: 36px; height: 36px; border: 0; border-radius: 50%; background: none; color: var(--muted, #626977); font-size: 19px; cursor: pointer; }
+.drop li button:hover { background: var(--line, #e1e4ea); }
+.drop progress { grid-column: 1 / -1; width: calc(100% - 8px); height: 5px; margin-top: 6px; appearance: none; border: 0; border-radius: 9px; overflow: hidden; background: var(--line, #e1e4ea); }
+.drop progress::-webkit-progress-bar { background: var(--line, #e1e4ea); } .drop progress::-webkit-progress-value { background: var(--accent, #1769ff); transition: width .2s; } .drop progress::-moz-progress-bar { background: var(--accent, #1769ff); }
+.drop li.is-bad small { color: var(--bad, #c42b3a); }
+@media (prefers-reduced-motion: reduce) { .drop * { transition: none !important; animation: none !important; } }
+</style>
+</head>
+<body>
+<div class="stage">
+  <div class="drop" id="drop">
+    <label class="drop__area">
+      <input type="file" multiple accept="image/*">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 15V4m-4 4 4-4 4 4M4 15v3a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-3"/></svg>
+      <span>Drop images here, or choose files</span><small>PNG, JPG or WebP, up to 5 MB</small>
+    </label>
+    <ul aria-live="polite"></ul>
+  </div>
+  <div class="caption">File dropzone</div>
+</div>
+<script>
+// ── snippet ───────────────────────────────────────────
+function fileDropzone(root, { maxBytes = 5e6, upload }) {
+  const area = root.querySelector('.drop__area'), input = root.querySelector('input'), list = root.querySelector('ul');
+  const size = (n) => (n < 1e6 ? `${Math.max(1, Math.round(n / 1e3))} KB` : `${(n / 1e6).toFixed(1)} MB`);
+  const make = (tag, text) => Object.assign(document.createElement(tag), text ? { textContent: text } : {});
+  async function add(file) {
+    const li = make('li'), note = make('small', size(file.size)), remove = make('button', '×'), stop = new AbortController();
+    remove.type = 'button';
+    remove.setAttribute('aria-label', `Remove ${file.name}`);
+    remove.addEventListener('click', () => { stop.abort(); li.remove(); input.focus(); });
+    li.append(make('b', file.name), remove, note);
+    list.prepend(li);
+    const problem = !file.type.startsWith('image/') ? 'This isn’t an image' : file.size > maxBytes ? `Too large. The limit is ${size(maxBytes)}` : '';
+    if (problem) { li.classList.add('is-bad'); note.textContent = problem; return; }
+    const bar = make('progress');
+    bar.max = 1; bar.value = 0;
+    bar.setAttribute('aria-label', `Uploading ${file.name}`);
+    li.append(bar);
+    try {
+      await upload(file, { signal: stop.signal, onProgress: (n) => { bar.value = n; } });
+      note.textContent = `${size(file.size)}, uploaded`;
+    } catch (err) {
+      li.classList.add('is-bad');
+      note.textContent = 'Upload failed. Remove the file and try again';
+    }
+    bar.remove();
+  }
+  const addAll = (files) => [...files].forEach(add);
+  input.addEventListener('change', () => { addAll(input.files); input.value = ''; });
+  area.addEventListener('dragover', (e) => { e.preventDefault(); area.classList.add('is-over'); });
+  area.addEventListener('dragleave', (e) => { if (!area.contains(e.relatedTarget)) area.classList.remove('is-over'); });
+  area.addEventListener('drop', (e) => { e.preventDefault(); area.classList.remove('is-over'); addAll(e.dataTransfer.files); });
+  return { add };
+}
+
+// demo: nothing leaves the page, the upload is a timer
+const zone = fileDropzone(document.getElementById('drop'), {
+  upload: async (file, { signal, onProgress }) => { for (let n = 0; n <= 1 && !signal.aborted; n += .04) { onProgress(n); await new Promise((r) => setTimeout(r, 70)); } },
+});
+zone.add(new File([new Uint8Array(842000)], 'homepage-hero.png', { type: 'image/png' }));
+</script>
+  <script>
+    window.va = window.va || function () { (window.vaq = window.vaq || []).push(arguments); };
+  </script>
+  <script defer src="/_vercel/insights/script.js"></script>
+</body>
+</html>

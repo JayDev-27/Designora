@@ -22,7 +22,7 @@ from urllib.parse import quote_plus
 
 ROOT = Path(__file__).resolve().parent.parent
 DATA = ROOT / "data"
-UA = {"User-Agent": "Frontend-Library-reference-index/1.0"}
+UA = {"User-Agent": "Designora-reference-index/1.0"}
 TODAY = date.today().isoformat()
 
 

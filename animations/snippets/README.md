@@ -3,7 +3,7 @@
 # 🎬 Animation snippets
 
 Nineteen small, dependency-free UI animations you can copy straight into a project.<br>
-Original MIT-licensed code written for Frontend Library. Each one is our own take on a pattern from the catalogs.
+Original MIT-licensed code written for Designora. Each one is our own take on a pattern from the catalogs.
 
 <sub>Open any <code>index.html</code> in a browser to see the demo · all respect <code>prefers-reduced-motion</code> · <a href="../../README.md">← Back to library</a></sub>
 
@@ -70,7 +70,7 @@ Every `index.html` has the reusable code between `── snippet ──` comment
 <!-- 3. copy the <script> block marked “snippet” (if there is one) -->
 ```
 
-The demos share [`_shared/demo.css`](_shared/demo.css) for the dark stage and color tokens (`--accent`, `--panel`, …). Each snippet falls back to its own values, so the stage file is optional.
+The demos share [`_shared/demo.css`](_shared/demo.css) for the light and dark stage and the color tokens (`--accent`, `--panel`, …). Each snippet falls back to its own values, so the stage file is optional.
 
 ## Credits & inspiration
 

@@ -1,4 +1,4 @@
-# GitHub Copilot Instructions — Frontend Library
+# GitHub Copilot Instructions for Designora
 
 This repository is a curated, source-tracked frontend library containing catalog indexes (`data/*.json`), self-contained HTML/CSS/JS animations (`animations/snippets/`), UI components (`components/`), design system palettes (`styles/`), and build/validation scripts (`scripts/`).
 

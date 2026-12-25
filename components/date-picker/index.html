@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Date picker</title>
+<link rel="stylesheet" href="../_shared/demo.css">
+<style>
+/* ── snippet ─────────────────────────────────────────── */
+.cal { width: min(324px, 90vw); padding: 18px; border-radius: 22px; background: var(--panel, #fff); box-shadow: 0 0 0 1px var(--line, #e1e4ea), 0 16px 40px -16px rgba(17, 27, 51, .2); font: 500 14px/1 var(--font, system-ui, sans-serif); }
+.cal__top { display: flex; align-items: center; gap: 4px; margin-bottom: 12px; }
+.cal__top b { margin-right: auto; padding-left: 8px; font-size: 16px; font-weight: 600; letter-spacing: -.02em; }
+.cal button { border: 0; background: none; color: inherit; font: inherit; cursor: pointer; }
+.cal__top button { width: 36px; height: 36px; border-radius: 50%; font-size: 20px; }
+.cal table { width: 100%; border-collapse: collapse; }
+.cal th { height: 30px; color: var(--muted, #626977); font-size: 12.5px; font-weight: 500; }
+.cal td { padding: 1px 0; text-align: center; }
+.cal td button { width: 40px; max-width: 100%; height: 40px; border-radius: 50%; font-variant-numeric: tabular-nums; transition: background .15s, color .15s; }
+.cal button:hover { background: var(--line, #e1e4ea); }
+.cal td .is-out { color: var(--muted, #626977); opacity: .6; }
+.cal td [aria-current="date"] { box-shadow: inset 0 0 0 1.5px var(--accent, #1769ff); }
+.cal td [aria-pressed="true"] { background: var(--accent, #1769ff); color: #fff; opacity: 1; }
+.cal button:focus-visible { outline: 2px solid var(--accent, #1769ff); outline-offset: 2px; }
+.cal button:disabled { opacity: .35; text-decoration: line-through; cursor: default; background: none; }
+@media (prefers-reduced-motion: reduce) { .cal * { transition: none !important; animation: none !important; } }
+</style>
+</head>
+<body>
+<div class="stage">
+  <div class="cal" id="cal" role="group" aria-label="Choose a date"></div>
+  <div class="caption">Date picker</div>
+</div>
+<script>
+// ── snippet ───────────────────────────────────────────
+function datePicker(root, { value = null, min = null, weekStart = 1, locale, onChange } = {}) {
+  const same = (a, b) => a && b && a.toDateString() === b.toDateString();
+  const day = (d, n) => new Date(d.getFullYear(), d.getMonth(), d.getDate() + n);
+  const month = (d, n) => { const last = new Date(d.getFullYear(), d.getMonth() + n + 1, 0).getDate(); return new Date(d.getFullYear(), d.getMonth() + n, Math.min(d.getDate(), last)); };
+  const make = (tag, props = {}, ...kids) => { const n = Object.assign(document.createElement(tag), props); n.append(...kids); return n; };
+  const fmt = (o) => new Intl.DateTimeFormat(locale, o);
+  const title = make('b'), grid = make('table');
+  title.setAttribute('aria-live', 'polite');
+  let at = value || new Date();
+  const go = (d, focus) => { at = d; paint(); if (focus) grid.querySelector('[tabindex="0"]').focus(); };
+  const nav = (text, label, n) => { const b = make('button', { type: 'button', textContent: text }); b.setAttribute('aria-label', label); b.addEventListener('click', () => go(month(at, n))); return b; };
+  function paint() {
+    title.textContent = fmt({ month: 'long', year: 'numeric' }).format(at);
+    const first = new Date(at.getFullYear(), at.getMonth(), 1), start = day(first, -((first.getDay() - weekStart + 7) % 7));
+    const names = make('tr', {}, ...Array.from({ length: 7 }, (_, i) => { const d = day(start, i), th = make('th', { scope: 'col', textContent: fmt({ weekday: 'narrow' }).format(d) }); th.setAttribute('aria-label', fmt({ weekday: 'long' }).format(d)); return th; }));
+    const weeks = Array.from({ length: 6 }, (_, w) => make('tr', {}, ...Array.from({ length: 7 }, (_, i) => {
+      const d = day(start, w * 7 + i), b = make('button', { type: 'button', textContent: d.getDate(), tabIndex: same(d, at) ? 0 : -1, disabled: !!min && d < day(min, 0) });
+      if (d.getMonth() !== at.getMonth()) b.className = 'is-out';
+      if (same(d, new Date())) b.setAttribute('aria-current', 'date');
+      b.setAttribute('aria-pressed', String(!!same(d, value)));
+      b.setAttribute('aria-label', fmt({ dateStyle: 'full' }).format(d));
+      b.addEventListener('click', () => { value = d; go(d, true); onChange?.(d); });
+      return make('td', {}, b);
+    })));
+    grid.replaceChildren(make('thead', {}, names), make('tbody', {}, ...weeks));
+  }
+  grid.addEventListener('keydown', (e) => {
+    const rtl = getComputedStyle(root).direction === 'rtl' ? -1 : 1;
+    const move = { ArrowLeft: () => day(at, -rtl), ArrowRight: () => day(at, rtl), ArrowUp: () => day(at, -7), ArrowDown: () => day(at, 7), PageUp: () => month(at, e.shiftKey ? -12 : -1), PageDown: () => month(at, e.shiftKey ? 12 : 1), Home: () => day(at, -((at.getDay() - weekStart + 7) % 7)), End: () => day(at, 6 - ((at.getDay() - weekStart + 7) % 7)) }[e.key];
+    if (!move) return;
+    e.preventDefault();
+    const to = move();
+    go(min && to < day(min, 0) ? day(min, 0) : to, true);
+  });
+  root.append(make('div', { className: 'cal__top' }, title, nav('‹', 'Previous month', -1), nav('›', 'Next month', 1)), grid);
+  if (min && at < day(min, 0)) at = day(min, 0);
+  paint();
+}
+
+// demo: pick a date five days from today
+const soon = new Date();
+soon.setDate(soon.getDate() + 5);
+datePicker(document.getElementById('cal'), { value: soon });
+</script>
+  <script>
+    window.va = window.va || function () { (window.vaq = window.vaq || []).push(arguments); };
+  </script>
+  <script defer src="/_vercel/insights/script.js"></script>
+</body>
+</html>

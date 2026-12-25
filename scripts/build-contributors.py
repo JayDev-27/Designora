@@ -23,7 +23,7 @@ from xml.sax.saxutils import escape
 ROOT = Path(__file__).resolve().parent.parent
 OUT_SVG = ROOT / ".github/assets/generated/contributors.svg"
 README_PATH = ROOT / "README.md"
-REPO = os.environ.get("GITHUB_REPOSITORY", "JayDev-27/Frontend-Library")
+REPO = os.environ.get("GITHUB_REPOSITORY", "JayDev-27/Designora")
 
 # The README shows the live grid served by api/contributors.js on the website, so new
 # contributors appear without a commit. This script still writes OUT_SVG as an offline copy.
@@ -52,7 +52,7 @@ def github_get_json(url: str):
         raise ValueError(f"Unsupported API URL: {url}")
     headers = {
         "Accept": "application/vnd.github+json",
-        "User-Agent": "Frontend-Library-Contributors-Builder",
+        "User-Agent": "Designora-Contributors-Builder",
     }
     token = os.environ.get("GITHUB_TOKEN") or os.environ.get("GH_TOKEN")
     if token:
@@ -75,7 +75,7 @@ def fetch_avatar_data_uri(avatar_url: str) -> str:
     sized_url = f"{avatar_url}{sep}s=128"
     req = urllib.request.Request(
         sized_url,
-        headers={"User-Agent": "Frontend-Library-Contributors-Builder"},
+        headers={"User-Agent": "Designora-Contributors-Builder"},
     )
     with urllib.request.urlopen(req, timeout=15) as resp:
         ctype = resp.headers.get_content_type() or "image/png"
@@ -194,7 +194,7 @@ def update_readme() -> None:
     block = (
         f"{START_MARKER}\n"
         f'<a href="https://github.com/{REPO}/graphs/contributors">\n'
-        f'  <img src="{LIVE_URL}" alt="Frontend Library contributors (updates automatically)">\n'
+        f'  <img src="{LIVE_URL}" alt="Designora contributors (updates automatically)">\n'
         f"</a>\n"
         f"{END_MARKER}"
     )
@@ -211,7 +211,7 @@ def main() -> None:
     OUT_SVG.parent.mkdir(parents=True, exist_ok=True)
     contributors = gather_contributors()
     OUT_SVG.write_text(
-        render_grid_svg(contributors, f"Frontend Library contributors ({len(contributors)})"),
+        render_grid_svg(contributors, f"Designora contributors ({len(contributors)})"),
         encoding="utf-8",
     )
     update_readme()

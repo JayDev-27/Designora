@@ -1,6 +1,6 @@
 # Give agents a reference library
 
-Frontend Library supports three access paths: a portable skill, a dependency-free search CLI, and a local read-only MCP server. They read the same catalogs and evidence; no hosted service or account is required.
+Designora supports three access paths: a portable skill, a dependency-free search CLI, and a local read-only MCP server. They read the same catalogs and evidence; no hosted service or account is required.
 
 ## Portable skill
 
@@ -36,7 +36,7 @@ python3 scripts/query-library.py "camera" --type visual-demos --json
 python3 scripts/query-library.py --help
 ```
 
-From another project, add `--library /absolute/path/to/Frontend-Library`. Results include stable IDs, original sources, coverage and absolute paths to available evidence. The query tool does not fetch live websites. Captures, design analyses and link indexes are distinct collection types.
+From another project, add `--library /absolute/path/to/Designora`. Results include stable IDs, original sources, coverage and absolute paths to available evidence. The query tool does not fetch live websites. Captures, design analyses and link indexes are distinct collection types.
 
 ## MCP connection
 
@@ -47,7 +47,7 @@ Configure an MCP client to launch Python with the **absolute** server path. A cl
   "mcpServers": {
     "frontend-library": {
       "command": "python3",
-      "args": ["/absolute/path/to/Frontend-Library/scripts/library-mcp.py"]
+      "args": ["/absolute/path/to/Designora/scripts/library-mcp.py"]
     }
   }
 }

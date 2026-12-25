@@ -17,7 +17,7 @@
 @media (prefers-reduced-motion: reduce) { .magnetic, .magnetic span { transform: none; } }
 
 /* demo only: fake cursor so the GIF shows the effect */
-.zone { position: relative; width: 360px; height: 220px; display: grid; place-items: center; }
+.zone { position: relative; width: min(360px, 92vw); overflow: clip; height: 220px; display: grid; place-items: center; }
 .cursor { position: absolute; left: 0; top: 0; width: 18px; height: 18px; border-radius: 50%; border: 2px solid #fff; pointer-events: none; transform: translate(-50%, -50%); mix-blend-mode: difference; }
 </style>
 </head>

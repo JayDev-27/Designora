@@ -1,0 +1,16 @@
+[
+  {"folder": "command-palette", "name": "Command palette", "category": "Navigation", "description": "Search and run commands from the keyboard.", "tech": "CSS + JS"},
+  {"folder": "toast-stack", "name": "Toast stack", "category": "Feedback", "description": "Notifications that tuck behind each other and fan out on hover.", "tech": "CSS + JS"},
+  {"folder": "toast-notification", "name": "Toast notification", "category": "Feedback", "description": "A single message that slides in and dismisses itself.", "tech": "CSS + JS"},
+  {"folder": "segmented-control", "name": "Segmented control", "category": "Navigation", "description": "Switch between a few related views.", "tech": "CSS + JS"},
+  {"folder": "prompt-input", "name": "Prompt input", "category": "AI", "description": "A chat composer that grows with the text, takes attachments, and swaps Send for Stop while a reply is running.", "tech": "CSS + JS"},
+  {"folder": "pricing-toggle", "name": "Pricing toggle", "category": "Marketing", "description": "Plans that switch between monthly and yearly billing, with prices that count to their new value.", "tech": "CSS + JS"},
+  {"folder": "file-dropzone", "name": "File dropzone", "category": "Forms", "description": "Drag, drop or browse for files, with checks, upload progress and errors that say what to do.", "tech": "CSS + JS"},
+  {"folder": "data-table", "name": "Data table", "category": "Data", "description": "A sortable table with row selection, a select-all box and an action that appears when rows are picked.", "tech": "CSS + JS"},
+  {"folder": "date-picker", "name": "Date picker", "category": "Forms", "description": "A month calendar with full keyboard control, localized names and an optional earliest date.", "tech": "CSS + JS"},
+  {"folder": "tag-combobox", "name": "Tag combobox", "category": "Forms", "description": "Search a list and collect several choices as removable tags.", "tech": "CSS + JS"},
+  {"folder": "otp-input", "name": "Code input", "category": "Forms", "description": "A one-time code field that handles typing, pasting and phone autofill, then checks the code itself.", "tech": "CSS + JS"},
+  {"folder": "stat-cards", "name": "Stat cards", "category": "Data", "description": "Key numbers with a trend line and a change that knows when lower is better.", "tech": "CSS + SVG + JS"},
+  {"folder": "mega-menu", "name": "Morphing menu", "category": "Navigation", "description": "One dropdown panel that glides and resizes between menu items instead of closing and reopening.", "tech": "CSS + JS"},
+  {"folder": "bottom-sheet", "name": "Bottom sheet", "category": "Overlays", "description": "A sheet that slides up from the edge and can be dragged or flicked away.", "tech": "Native dialog + CSS + JS"}
+]
