@@ -4,7 +4,7 @@
 
 Every entry in this library records the **exact page it was taken from**.
 
-<sub><b>29,063</b> tracked entries · machine-readable log: <a href="data/sources.csv">data/sources.csv</a> · raw data: <a href="data/">data/</a></sub>
+<sub><b>29,064</b> tracked entries · machine-readable log: <a href="data/sources.csv">data/sources.csv</a> · raw data: <a href="data/">data/</a></sub>
 
 </div>
 
@@ -25,7 +25,7 @@ Every entry in this library records the **exact page it was taken from**.
 | [fonts/google-fonts/README.md](fonts/google-fonts/README.md) | 1,961 | <https://fonts.google.com/metadata/fonts> |
 | [animations/threejs-examples/README.md](animations/threejs-examples/README.md) | 623 | <https://github.com/mrdoob/three.js/blob/5ec3113785ff183027f320335b1907a4be6bcd0a/examples/files.json> |
 | [icons/open-icons/README.md](icons/open-icons/README.md) | 7,285 | <https://unpkg.com/@tabler/icons@3.51.0/icons.json><br><https://unpkg.com/lucide-static@1.72.0/tags.json> |
-| [inspiration/showcases/README.md](inspiration/showcases/README.md) | 3 | <https://github.com/ChetasLua/crimson-loong><br><https://github.com/JayDev-27/Threejs-scroll-showcases><br><https://github.com/Noniv/abyssal-garden> |
+| [inspiration/showcases/README.md](inspiration/showcases/README.md) | 4 | <https://github.com/ChetasLua/crimson-loong><br><https://github.com/JayDev-27/threejs-library><br><https://github.com/Noniv/abyssal-garden><br><https://github.com/anriku-ventures/webgpu-storm-clouds> |
 | [data/ui-patterns.json](data/ui-patterns.json) | 429 | <https://base-ui.com/react/overview/quick-start><br><https://design-system.service.gov.uk/components/><br><https://design-system.service.gov.uk/patterns/><br><https://designsystem.digital.gov/components/overview/><br><https://primer.style/product/components/><br><https://primer.style/product/scenario-patterns/><br><https://primer.style/product/ui-patterns/><br><https://ui.shadcn.com/docs/components><br><https://www.radix-ui.com/primitives/docs/overview/introduction><br><https://www.w3.org/WAI/ARIA/apg/example-index/><br><https://www.w3.org/WAI/ARIA/apg/patterns/> |
 | [data/web-demos.json](data/web-demos.json) | 714 | <https://api.github.com/repos/mdn/css-examples/git/trees/65b08d2236b304d50d28a807a48c35f6889d902d?recursive=1><br><https://api.github.com/repos/mdn/dom-examples/git/trees/a76d323647e0a047f459ee0f5bdb754eeca7a2be?recursive=1><br><https://raw.githubusercontent.com/oframe/ogl/385ce65c352c70734a36dc98c787fdd1d30ddb3b/examples/index.html><br><https://raw.githubusercontent.com/webgpu/webgpu-samples/e040ec1a20dbbe01afed30c812e825b2639cfe5b/src/samples.ts> |
 | [data/framework-examples.json](data/framework-examples.json) | 219 | <https://api.github.com/repos/vercel/next.js/git/trees/1a0e070931925a0446ab651d7f7ec5e73d521bc6?recursive=1><br><https://api.github.com/repos/withastro/astro/git/trees/9d61dda848b0cf1422d5d0ae15070ac97cabff77?recursive=1> |

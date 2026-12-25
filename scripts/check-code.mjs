@@ -1,7 +1,7 @@
 #!/usr/bin/env node
 /**
  * Validate repository hygiene, HTML/CSS/JS snippet quality, JSON/CSV integrity,
- * and script syntax across Frontend Library.
+ * and script syntax across Designora.
  *
  *   node scripts/check-code.mjs
  */

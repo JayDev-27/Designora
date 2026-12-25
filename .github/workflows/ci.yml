@@ -25,10 +25,14 @@ jobs:
           python3 scripts/build-catalog.py
       - name: Rebuild visuals
         run: python3 scripts/build-visuals.py
+      - name: Rebuild website data
+        run: |
+          python3 scripts/build-index-previews.py
+          python3 scripts/build-components.py
       - name: Fail if generated files are out of date
         run: |
           if ! git diff --exit-code; then
-            echo "::error::Generated files are out of date. Run 'python3 scripts/build-catalog.py && python3 scripts/build-visuals.py' and commit the result."
+            echo "::error::Generated files are out of date. Run 'python3 scripts/build-catalog.py && python3 scripts/build-visuals.py && python3 scripts/build-index-previews.py && python3 scripts/build-components.py' and commit the result."
             git --no-pager diff
             exit 1
           fi

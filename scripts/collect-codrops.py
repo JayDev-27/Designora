@@ -259,7 +259,7 @@ def fetch_pages():
         if urlparse(url).hostname != 'api.github.com':
             raise ValueError('Unexpected pagination host')
         request = urllib.request.Request(url, headers={
-            'User-Agent': 'Frontend-Library-reference-index', 'Accept': 'application/vnd.github+json',
+            'User-Agent': 'Designora-reference-index', 'Accept': 'application/vnd.github+json',
         })
         with urllib.request.urlopen(request, timeout=40) as response:
             items = json.load(response)

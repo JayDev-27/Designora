@@ -16,12 +16,13 @@
   box-shadow: 0 6px 20px -6px rgba(37, 99, 235, .8);
   transition: transform .45s cubic-bezier(.3, 1.4, .5, 1), width .45s cubic-bezier(.3, 1.4, .5, 1);
 }
+@media (max-width: 420px) { .tabs button { padding-inline: 10px; font-size: 13.5px; } }
 @media (prefers-reduced-motion: reduce) { .tabs__pill { transition: none; } }
 </style>
 </head>
 <body>
 <div class="stage">
-  <div class="tabs" role="tablist" id="tabs">
+  <div class="tabs" role="tablist" aria-label="Sections" id="tabs">
     <span class="tabs__pill" aria-hidden="true"></span>
     <button role="tab" aria-selected="true">Components</button>
     <button role="tab" aria-selected="false">Styles</button>

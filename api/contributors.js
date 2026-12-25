@@ -10,7 +10,7 @@
  */
 'use strict';
 
-const REPO = 'JayDev-27/Frontend-Library';
+const REPO = 'JayDev-27/Designora';
 const SIZE = 64;
 const GAP = 8;
 const COLUMNS = 12;
@@ -26,7 +26,7 @@ const ALIASES = [
 const esc = (s) => String(s).replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&apos;' }[c]));
 
 async function gh(path) {
-  const headers = { Accept: 'application/vnd.github+json', 'User-Agent': 'Frontend-Library-Contributors' };
+  const headers = { Accept: 'application/vnd.github+json', 'User-Agent': 'Designora-Contributors' };
   if (process.env.GITHUB_TOKEN) headers.Authorization = `Bearer ${process.env.GITHUB_TOKEN}`;
   const r = await fetch(`https://api.github.com${path}`, { headers });
   if (r.status === 404) return null;
@@ -88,7 +88,7 @@ function render(items) {
         : `<text x="${SIZE / 2}" y="${SIZE / 2 + 7}" text-anchor="middle" font-family="Arial,sans-serif" font-size="20" fill="#d0d7de">${esc(p.login.slice(0, 2).toUpperCase())}</text>`) +
       `<circle cx="${SIZE / 2}" cy="${SIZE / 2}" r="${r}" fill="none" stroke="#d0d7de" stroke-opacity="0.7" stroke-width="1.5"/></g>`);
   });
-  const title = `Frontend Library contributors (${items.length})`;
+  const title = `Designora contributors (${items.length})`;
   return `<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="${w}" height="${h}" viewBox="0 0 ${w} ${h}" role="img" aria-label="${esc(title)}"><title>${esc(title)}</title><defs>${defs.join('')}</defs>${nodes.join('')}</svg>`;
 }
 

@@ -3,237 +3,165 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Frontend Library — references for people who build interfaces</title>
-  <meta name="description" content="An open, source-tracked library of design systems, captured landing pages, motion examples, fonts and original animation snippets for frontend builders and their agents.">
-  <meta name="theme-color" content="#07080c">
-  <link rel="icon" href="favicon.svg?v=2" type="image/svg+xml">
-  <link rel="icon" href="favicon.ico?v=2" sizes="48x48">
-  <link rel="apple-touch-icon" href="apple-touch-icon.png?v=2">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600;700&family=Syne:wght@700;800&family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500&display=swap">
-  <link rel="stylesheet" href="site/tokens.css">
-  <link rel="stylesheet" href="site/landing.css">
-  <script type="importmap">
-    {
-      "imports": {
-        "three": "https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.min.js",
-        "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/",
-        "motion": "https://cdn.jsdelivr.net/npm/motion@11.18.2/+esm"
-      }
-    }
-  </script>
-  <script type="module" src="site/landing.js"></script>
+  <title>Designora: design references for people and agents</title>
+  <meta name="description" content="Search 29,045 design references, keep the ones you like with a reason, and hand them to your coding agent. Free and open source.">
+  <link rel="canonical" href="https://designora-library.vercel.app/">
+  <meta property="og:type" content="website"><meta property="og:site_name" content="Designora">
+  <meta property="og:title" content="Designora: design references for people and agents"><meta property="og:description" content="Search 29,045 design references, keep the ones you like with a reason, and hand them to your coding agent. Free and open source.">
+  <meta property="og:url" content="https://designora-library.vercel.app/"><meta property="og:image" content="https://designora-library.vercel.app/site/og.png">
+  <meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="Designora: start from work you admire">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="./favicon.svg?v=3" type="image/svg+xml">
+  <link rel="icon" href="./favicon.ico?v=3" sizes="48x48">
+  <link rel="apple-touch-icon" href="./apple-touch-icon.png?v=3">
+  <script>try { if (localStorage.getItem('fl-theme') === 'dark') document.documentElement.dataset.theme = 'dark'; } catch { /* storage unavailable */ }</script>
+  <link rel="preconnect" href="https://api.fontshare.com"><link rel="preconnect" href="https://cdn.fontshare.com" crossorigin>
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://api.fontshare.com/v2/css?f[]=general-sans@600,700&display=swap">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400..700&display=swap">
+  <link rel="stylesheet" href="./site/tokens.css">
+  <link rel="stylesheet" href="./site/home.css">
 </head>
-<body id="top">
+<body class="p-home">
   <a class="skip" href="#main">Skip to content</a>
-
-  <header class="nav">
-    <a class="brand" href="./" aria-label="Frontend Library home"><svg class="brand-logo" viewBox="352 410 586 438" aria-hidden="true" focusable="false"><path class="f" d="M360 840V578C360 488 432 417 522 417H864L818 480C808 494 793 500 770 500H516C480 500 452 530 452 566V575H641L596 641C589 651 580 660 566 660H452V752Z"/><path class="l" d="M683 532H741L723 733H930L862 821H617L635 612Z"/></svg></a>
-    <nav class="nav-links" aria-label="Primary">
-      <a class="pill hide-sm" href="#index">Index</a>
-      <a class="pill hide-sm" href="#snippets">Snippets</a>
-      <a class="pill hide-sm" href="https://github.com/JayDev-27/Frontend-Library/blob/main/SOURCES.md" target="_blank" rel="noopener noreferrer">Sources</a>
-      <a class="star-btn" href="https://github.com/JayDev-27/Frontend-Library" target="_blank" rel="noopener noreferrer" aria-label="Star Frontend Library on GitHub" data-stars><svg class="gh" viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0016 8c0-4.42-3.58-8-8-8z"/></svg><span class="star-count" data-star-count aria-hidden="true">—</span></a>
-      <a class="pill pill--solid" href="library/"><span class="dot" aria-hidden="true"></span>Open library</a>
-    </nav>
-  </header>
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="i-search" viewBox="0 0 24 24"><circle cx="11" cy="11" r="6.5"/><path d="m20 20-4.2-4.2"/></symbol><symbol id="i-arrow" viewBox="0 0 24 24"><path d="M4 12h16m-6-6 6 6-6 6"/></symbol><symbol id="i-left" viewBox="0 0 24 24"><path d="m14.5 6-6 6 6 6"/></symbol><symbol id="i-right" viewBox="0 0 24 24"><path d="m9.5 6 6 6-6 6"/></symbol><symbol id="i-close" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6 6 18"/></symbol><symbol id="i-plus" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></symbol><symbol id="i-more" viewBox="0 0 24 24"><path d="M5 12h.01M12 12h.01M19 12h.01" stroke-width="3"/></symbol><symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 8h16M4 16h16"/></symbol><symbol id="i-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 3v1.5M12 19.5V21M3 12h1.5M19.5 12H21M5.6 5.6l1 1M17.4 17.4l1 1M5.6 18.4l1-1M17.4 6.6l1-1"/></symbol><symbol id="i-moon" viewBox="0 0 24 24"><path d="M20 14.5A8.5 8.5 0 0 1 9.5 4 8.5 8.5 0 1 0 20 14.5z"/></symbol><symbol id="i-grid" viewBox="0 0 24 24"><rect x="4" y="4" width="6.5" height="6.5" rx="1.5"/><rect x="13.5" y="4" width="6.5" height="6.5" rx="1.5"/><rect x="4" y="13.5" width="6.5" height="6.5" rx="1.5"/><rect x="13.5" y="13.5" width="6.5" height="6.5" rx="1.5"/></symbol><symbol id="i-list" viewBox="0 0 24 24"><path d="M4 6.5h16M4 12h16M4 17.5h16"/></symbol><symbol id="i-shuffle" viewBox="0 0 24 24"><path d="M4 7h3.5c5 0 4 10 9 10H20m-3-3 3 3-3 3M4 17h3.5c1.6 0 2.6-1 3.3-2.4M20 7h-3.500c-1.500 0-2.500.9-3.200 2.200M17 4l3 3-3 3"/></symbol><symbol id="i-trash" viewBox="0 0 24 24"><path d="M5 7h14M10 7V5h4v2M7 7l.8 12h8.400L17 7"/></symbol><symbol id="i-check" viewBox="0 0 24 24"><path d="m5 12.500 4.500 4.500L19 7.500"/></symbol><symbol id="i-github" viewBox="0 0 16 16"><path fill="currentColor" stroke="none" d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82a7.6 7.6 0 0 1 4 0c1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8 8 0 0 0 16 8c0-4.42-3.58-8-8-8z"/></symbol></svg>
+  <header class="top"><div class="top-in">
+    <a class="brand" href="./" aria-label="Designora home"><svg viewBox="3 2 26 28" aria-hidden="true"><path fill-rule="evenodd" d="M6.2 3H15a13 13 0 0 1 0 26H6.2A2.2 2.2 0 0 1 4 26.8V5.2A2.2 2.2 0 0 1 6.2 3zM9.6 8.4v15.2H15a7.6 7.6 0 0 0 0-15.2z"/><circle cx="15.2" cy="16" r="3.7"/></svg>Designora</a>
+    <nav class="top-nav" aria-label="Main"><a href="./library/">Library</a><a href="./components/">Components</a><a href="./board/">Board</a><a href="./agents/">Agents</a></nav>
+    <div class="top-end">
+      <a class="btn btn--sm hide-sm" href="https://github.com/JayDev-27/Designora" target="_blank" rel="noopener noreferrer" aria-label="Designora on GitHub"><svg class="gh"><use href="#i-github"/></svg><span data-stars hidden></span></a>
+      <button class="btn btn--sm btn--icon" type="button" data-theme-toggle aria-label="Switch theme"><svg class="i sun"><use href="#i-sun"/></svg><svg class="i moon"><use href="#i-moon"/></svg></button>
+      <a class="btn btn--sm btn--blue" href="./library/">Open library</a>
+      <button class="btn btn--sm btn--icon menu-btn" type="button" data-menu aria-label="Menu" aria-expanded="false"><svg class="i"><use href="#i-menu"/></svg></button>
+    </div>
+  </div></header>
 
   <main id="main">
-    <!-- ── 1. Hero: sticky WebGL stage over a tall scroll track ───────────── -->
-    <section class="hero-track" id="hero" aria-labelledby="hero-title">
-      <div class="hero">
-        <div class="stage" data-phase="0">
-          <canvas class="stage-canvas" aria-hidden="true"></canvas>
-          <div class="stage-fallback" aria-hidden="true"></div>
-          <span class="corner tl" aria-hidden="true">+</span><span class="corner tr" aria-hidden="true">+</span>
-          <span class="corner bl" aria-hidden="true">+</span><span class="corner br" aria-hidden="true">+</span>
+    <section class="hero wrap" aria-labelledby="hero-title">
+      <div class="hero-glyphs" aria-hidden="true"><img src="site/glyphs/library.svg" alt="" width="54" height="54"><img src="site/glyphs/board.svg" alt="" width="54" height="54"><img src="site/glyphs/compare.svg" alt="" width="54" height="54"></div>
+      <h1 id="hero-title">Start from work you admire</h1>
+      <p>Search <span data-total>29,045</span> design references, keep the ones you like with a reason, and hand them to your coding agent.</p>
+      <div class="hero-cta"><a class="btn btn--blue" href="library/">Browse the library</a><a class="btn" href="agents/"><img src="site/glyphs/agent.svg" alt="">Connect your agent</a></div>
+    </section>
 
-          <div class="hero-copy">
-            <p class="eyebrow on-dark">Open-source · source-tracked · <span data-count="total">29,044</span> references</p>
-            <h1 id="hero-title" class="hero-title">
-              <span class="line"><span>Every great interface</span></span>
-              <span class="line"><span>starts as a <em class="serif">reference.</em></span></span>
-            </h1>
-            <p class="hero-sub">Design systems, captured landing pages, motion, fonts and copy-paste animations — collected in one shelf, every entry linked to where it came from.</p>
-            <div class="hero-actions">
-              <a class="pill pill--light" href="library/">Browse the library <span aria-hidden="true">→</span></a>
-              <a class="pill pill--ghost" href="https://github.com/JayDev-27/Frontend-Library" target="_blank" rel="noopener noreferrer">GitHub <span aria-hidden="true">↗</span></a>
-            </div>
+    <section class="wrap trio" aria-label="How it works">
+      <a class="tile" href="library/">
+        <div class="stage s-find" aria-hidden="true">
+          <div class="find-grid">
+            <img src="captures/refero/refero-notion/checkpoint-00.jpg" alt=""><img src="captures/refero/refero-mercury/checkpoint-00.jpg" alt=""><img src="captures/refero/refero-ramp/checkpoint-00.jpg" alt="">
+            <img src="captures/refero/refero-duolingo/checkpoint-00.jpg" alt=""><img src="captures/refero/refero-stripe/checkpoint-00.jpg" alt=""><img src="captures/refero/refero-github/checkpoint-00.jpg" alt="">
+            <img src="captures/refero/refero-superhuman/checkpoint-00.jpg" alt=""><img src="captures/refero/refero-intercom/checkpoint-00.jpg" alt=""><img src="captures/refero/refero-wise/checkpoint-00.jpg" alt="">
           </div>
+          <div class="find-focus"><img src="captures/refero/refero-stripe/checkpoint-00.jpg" alt=""><span class="chip"><img src="site/glyphs/board.svg" alt=""><span data-swap="Add to board|Saved to board">Add to board</span></span></div>
+          <div class="find-search"><svg class="i"><use href="#i-search"/></svg><span class="typed" data-type="gradient hero|pricing table|scroll reveal|variable serif">gradient hero</span><kbd>/</kbd></div>
+        </div>
+        <h2>Library</h2><p>Sites, design systems, motion, type and icons. Every entry links to where it came from.</p>
+      </a>
+      <a class="tile" href="board/">
+        <div class="stage s-keep" aria-hidden="true">
+          <img class="keep-page" src="captures/refero/refero-mercury/checkpoint-00.jpg" alt="">
+          <span class="keep-badge"><img src="site/glyphs/board.svg" alt=""></span>
+          <span class="chip k1"><img src="site/glyphs/board.svg" alt="">One quiet scene, one headline</span>
+          <span class="chip k2">Why: the page feels calm and expensive</span>
+        </div>
+        <h2>Board</h2><p>Save what you like and say why. The reason is what your agent needs most.</p>
+      </a>
+      <a class="tile" href="board/#compare">
+        <div class="stage s-compare" aria-hidden="true">
+          <span class="chip c0"><img src="site/glyphs/compare.svg" alt="">Homepage directions</span>
+          <figure><figcaption>A · Raycast</figcaption><img src="captures/refero/refero-raycast/checkpoint-00.jpg" alt=""></figure>
+          <figure><figcaption>B · Wise</figcaption><img src="captures/refero/refero-wise/checkpoint-00.jpg" alt=""></figure>
+          <span class="pin">1</span><span class="note">This headline size, with more space around it</span>
+        </div>
+        <h2>Compare</h2><p>Put references side by side, pin a note on the exact spot, and export it all.</p>
+      </a>
+    </section>
 
-          <!-- Scroll-driven kinetic type: words spawn and dissolve with the scene. Decorative; the
-               same story is told once in the visually hidden paragraph for assistive technology. -->
-          <p class="sr-only">As you scroll, scattered references gather into a spiral shelf, then settle into a wall of 1,342 brand palettes.</p>
-          <div class="kinetic" aria-hidden="true">
-            <p class="k-line" data-range="0.30 0.62"><span class="k-tag">02 · The shelf</span><span class="k-words">Collected. Sorted. Linked to every <em class="serif">source.</em></span></p>
-            <p class="k-line" data-range="0.64 1.01"><span class="k-tag">03 · The wall</span><span class="k-words">One tile for every <em class="serif">palette.</em></span><span class="k-sub"><span data-count="styles">1,342</span> real brand color pairs</span></p>
-          </div>
+    <section class="wrap sources" aria-labelledby="src-title">
+      <h2 id="src-title"><b data-total>29,045</b> references, traced to the source</h2>
+      <ul><li>Refero</li><li>Motion</li><li>Godly</li><li>Codrops</li><li>Google Fonts</li><li>three.js</li><li>MDN</li><li>Lucide</li></ul>
+    </section>
 
-          <div class="stage-foot" aria-hidden="true">
-            <span class="eyebrow on-dark">Scroll to explore</span>
-            <span class="progress"><span class="progress-bar"></span></span>
-            <span class="eyebrow on-dark" data-progress-label>000</span>
-          </div>
+    <section class="wrap block" aria-labelledby="real-title">
+      <div class="lead"><h2 id="real-title">Start from real work</h2><p>Shipped products and working code, ready to study.</p></div>
+      <div class="trio">
+        <a class="tile" href="library/?group=sites"><div class="stage fan" aria-hidden="true"><img src="captures/refero/refero-raycast/checkpoint-00.jpg" alt=""><img src="captures/refero/refero-stripe/checkpoint-00.jpg" alt=""><img src="captures/refero/refero-github/checkpoint-00.jpg" alt=""></div><h3>Sites</h3><p>Pages recorded with scroll stills and video</p></a>
+        <a class="tile" href="library/?group=motion"><div class="stage fan fan--dark" aria-hidden="true"><img src="captures/lusion/project-oryzo-ai/checkpoint-01.jpg" alt=""><img src="captures/lusion/labs-particle-love/checkpoint-02.jpg" alt=""><img src="captures/lusion/lusion-home/checkpoint-00.jpg" alt=""></div><h3>Motion and 3D</h3><p>Transitions, shaders and WebGL scenes</p></a>
+        <a class="tile" href="components/"><div class="stage bits" aria-hidden="true">
+          <span class="bit-input">Email me the invoice<i></i></span><span class="bit-toggle"></span><span class="bit-btn">Continue</span><span class="bit-otp"><b>4</b><b>8</b><b>2</b><b></b></span><span class="bit-tags"><b>Design ×</b><b>Motion ×</b></span><span class="bit-card"><small>Revenue</small><strong>$48,210</strong><svg viewBox="0 0 120 34"><path d="M2 28C16 26 20 14 34 17s18 11 32 5 20-16 32-14 14-2 20-5" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"/></svg></span>
+        </div><h3>Components</h3><p>Original code with no dependencies</p></a>
+      </div>
+    </section>
+
+    <section class="wrap block split" aria-labelledby="agent-title">
+      <div class="split-text">
+        <img src="site/glyphs/agent.svg" alt="" width="52" height="52">
+        <h2 id="agent-title">Works in the agent you have</h2>
+        <p>Claude Code, Codex, Cursor and VS Code can search the library through a local, read-only MCP server. It needs no account or API key.</p>
+        <div class="row"><a class="btn btn--blue" href="agents/">Connect your agent</a><a class="btn" href="agents/#tools">What it can do <svg class="i"><use href="#i-arrow"/></svg></a></div>
+      </div>
+      <div class="stage stage--pad" role="img" aria-label="Example conversation: an agent reads a board, searches the library and opens two captured pages">
+        <div class="chat" aria-hidden="true">
+          <p class="ask">Design our pricing page from my board</p>
+          <p><img src="site/glyphs/board.svg" alt=""><span>Read your board <em>4 references, 4 reasons</em></span></p>
+          <p><img src="site/glyphs/library.svg" alt=""><span>Searched “pricing” <em>19 matches</em></span></p>
+          <p><img src="site/glyphs/compare.svg" alt=""><span>Opened two captured pages</span></p>
+          <div class="chat-pics"><img src="captures/refero/refero-ramp/checkpoint-00.jpg" alt=""><img src="captures/refero/refero-superhuman/checkpoint-00.jpg" alt=""></div>
         </div>
       </div>
     </section>
 
-    <!-- ── 2. Source marquee ─────────────────────────────────────────────── -->
-    <section class="marquee" aria-label="Sources in the library">
-      <div class="marquee-track">
-        <span>Lusion</span><i>✦</i><span>Refero Styles</span><i>✦</i><span>Motion</span><i>✦</i><span>Godly</span><i>✦</i><span>Codrops</span><i>✦</i><span>transitions.dev</span><i>✦</i><span>Envato Elements</span><i>✦</i><span>DESIGN.md</span><i>✦</i>
-        <span aria-hidden="true">Lusion</span><i>✦</i><span aria-hidden="true">Refero Styles</span><i>✦</i><span aria-hidden="true">Motion</span><i>✦</i><span aria-hidden="true">Godly</span><i>✦</i><span aria-hidden="true">Codrops</span><i>✦</i><span aria-hidden="true">transitions.dev</span><i>✦</i><span aria-hidden="true">Envato Elements</span><i>✦</i><span aria-hidden="true">DESIGN.md</span><i>✦</i>
+    <section class="wrap block" aria-labelledby="comp-title">
+      <div class="lead"><h2 id="comp-title">Components you can paste today</h2><p>Each one is a single HTML file. Try them here, then copy the code.</p></div>
+      <div class="demos">
+        <figure class="wide"><iframe data-demo src="components/prompt-input/?embed" title="Prompt input demo" loading="lazy"></iframe><figcaption><a href="components/#prompt-input">Prompt input</a></figcaption></figure>
+        <figure><iframe data-demo src="components/date-picker/?embed" title="Date picker demo" loading="lazy"></iframe><figcaption><a href="components/#date-picker">Date picker</a></figcaption></figure>
+        <figure><iframe data-demo src="components/pricing-toggle/?embed" title="Pricing toggle demo" loading="lazy"></iframe><figcaption><a href="components/#pricing-toggle">Pricing toggle</a></figcaption></figure>
+        <figure class="wide"><iframe data-demo src="animations/snippets/glass-lens/?embed" title="Liquid lens demo" loading="lazy"></iframe><figcaption><a href="components/#glass-lens">Liquid lens</a></figcaption></figure>
+      </div>
+      <p class="center"><a class="btn" href="components/">See all <span id="component-total">33</span> components <svg class="i"><use href="#i-arrow"/></svg></a></p>
+    </section>
+
+    <section class="wrap block split split--flip" aria-labelledby="pal-title">
+      <div class="stage pal-grid" id="palettes"></div>
+      <div class="split-text">
+        <img src="site/glyphs/palette.svg" alt="" width="52" height="52">
+        <h2 id="pal-title">Borrow a real palette</h2>
+        <p>Color pairs taken from 1,342 product websites. Pick one to copy its hex values.</p>
+        <div class="row"><button class="btn" type="button" id="shuffle"><svg class="i"><use href="#i-shuffle"/></svg>Shuffle</button><a class="btn" href="library/?type=styles">See design systems</a></div>
       </div>
     </section>
 
-    <!-- ── 3. The index ──────────────────────────────────────────────────── -->
-    <section class="section index" id="index" aria-labelledby="index-title">
-      <div class="section-head">
-        <p class="eyebrow">( 01 ) The index</p>
-        <h2 id="index-title" class="h2" data-reveal><span data-collections-word>Twenty-one</span> collections. <em class="serif">One search box.</em></h2>
-        <p class="lede" data-reveal>Pick a shelf, or search across all of them at once. Every row below opens the library already filtered.</p>
-      </div>
-      <ul class="index-list" id="index-list">
-        <!-- rows are rendered from data/library-manifest.json; these are the no-JS fallback -->
-        <li><a href="library/?type=styles"><span class="idx">01</span><span class="name">Brand design systems</span><span class="src">Refero Styles</span><span class="num">1,342</span></a></li>
-        <li><a href="library/?type=fonts"><span class="idx">02</span><span class="name">Award fonts</span><span class="src">Envato Elements</span><span class="num">1,225</span></a></li>
-        <li><a href="library/?type=motion"><span class="idx">03</span><span class="name">Motion examples</span><span class="src">motion.dev</span><span class="num">616</span></a></li>
-        <li><a href="library/?type=godly"><span class="idx">04</span><span class="name">Websites &amp; templates</span><span class="src">Godly</span><span class="num">597</span></a></li>
-      </ul>
-      <div class="index-preview" aria-hidden="true"><div class="index-preview-inner"></div></div>
+    <section class="wrap block" aria-labelledby="all-title">
+      <div class="lead"><h2 id="all-title">Every collection</h2><p>Pick a shelf and the library opens already filtered.</p></div>
+      <ul class="shelves" id="shelves"><li><a href="library/">Open the library</a></li></ul>
     </section>
 
-    <!-- ── 4. Captured evidence ──────────────────────────────────────────── -->
-    <section class="captures" id="captures" aria-labelledby="captures-title">
-      <div class="captures-sticky">
-        <div class="section-head on-dark">
-          <p class="eyebrow on-dark">( 02 ) Captured evidence</p>
-          <h2 id="captures-title" class="h2" data-reveal>Not just links. <em class="serif">Proof.</em></h2>
-          <p class="lede" data-reveal><span data-count="captures">57</span> landing pages and case studies recorded with viewport, scroll checkpoints and a traversal video — so you study what actually shipped.</p>
-        </div>
-        <div class="captures-rail" id="captures-rail"></div>
+    <section class="wrap block faq" aria-labelledby="faq-title">
+      <h2 id="faq-title">Questions</h2>
+      <div>
+        <details open><summary>What is Designora?</summary><p>A free, open-source library of design references. Search it, keep what you like on a board with your reasons, and export the board as a brief for a person or a coding agent. It was called Frontend Library before.</p></details>
+        <details><summary>Do I need an account?</summary><p>No. Boards are stored in your browser only, so clearing site data removes them. Download a copy of a board to back it up or move it to another device.</p></details>
+        <details><summary>Can I use what I find here?</summary><p>Designora’s own components are MIT licensed. Everything else belongs to its creators. Each entry links to the original so you can check its license before you use it.</p></details>
+        <details><summary>How does my agent read my board?</summary><p>Choose “Copy brief” on the board and paste it into your agent. The brief lists each reference, your reason, its colors and typefaces, and the notes you pinned.</p></details>
       </div>
     </section>
 
-    <!-- ── 5. Snippets ───────────────────────────────────────────────────── -->
-    <section class="section snippets" id="snippets" aria-labelledby="snippets-title">
-      <div class="section-head">
-        <p class="eyebrow">( 03 ) Copy-paste glass</p>
-        <h2 id="snippets-title" class="h2" data-reveal>Liquid glass, <em class="serif">no dependencies.</em></h2>
-        <p class="lede" data-reveal>Real refraction from one SVG filter, spring physics, one <code>index.html</code> each. Original MIT-licensed snippets, all live below. Try them.</p>
-      </div>
-      <div class="glass-grid" id="snippet-grid">
-        <figure class="glass-card is-hero">
-          <iframe src="animations/snippets/glass-lens/?embed" title="Liquid lens demo" loading="lazy" tabindex="-1"></iframe>
-          <figcaption><span><b>Liquid lens</b><small>Drag it over the page</small></span><a href="animations/snippets/glass-lens/" aria-label="Open the Liquid lens snippet">Open <span aria-hidden="true">↗</span></a></figcaption>
-        </figure>
-        <figure class="glass-card ">
-          <iframe src="animations/snippets/glass-switch/?embed" title="Glass switch demo" loading="lazy" tabindex="-1"></iframe>
-          <figcaption><span><b>Glass switch</b><small>Knob turns to glass in flight</small></span><a href="animations/snippets/glass-switch/" aria-label="Open the Glass switch snippet">Open <span aria-hidden="true">↗</span></a></figcaption>
-        </figure>
-        <figure class="glass-card ">
-          <iframe src="animations/snippets/glass-tabs/?embed" title="Glass tabs demo" loading="lazy" tabindex="-1"></iframe>
-          <figcaption><span><b>Glass tabs</b><small>A pill that stretches like liquid</small></span><a href="animations/snippets/glass-tabs/" aria-label="Open the Glass tabs snippet">Open <span aria-hidden="true">↗</span></a></figcaption>
-        </figure>
-        <figure class="glass-card ">
-          <iframe src="animations/snippets/glass-slider/?embed" title="Glass slider demo" loading="lazy" tabindex="-1"></iframe>
-          <figcaption><span><b>Glass slider</b><small>The thumb magnifies the fill</small></span><a href="animations/snippets/glass-slider/" aria-label="Open the Glass slider snippet">Open <span aria-hidden="true">↗</span></a></figcaption>
-        </figure>
-        <figure class="glass-card ">
-          <iframe src="animations/snippets/glass-slide-confirm/?embed" title="Slide to confirm demo" loading="lazy" tabindex="-1"></iframe>
-          <figcaption><span><b>Slide to confirm</b><small>Drag the lens to pay</small></span><a href="animations/snippets/glass-slide-confirm/" aria-label="Open the Slide to confirm snippet">Open <span aria-hidden="true">↗</span></a></figcaption>
-        </figure>
-        <figure class="glass-card ">
-          <iframe src="animations/snippets/glass-dock/?embed" title="Glass dock demo" loading="lazy" tabindex="-1"></iframe>
-          <figcaption><span><b>Glass dock</b><small>Icons swell under the shelf</small></span><a href="animations/snippets/glass-dock/" aria-label="Open the Glass dock snippet">Open <span aria-hidden="true">↗</span></a></figcaption>
-        </figure>
-      </div>
-      <a class="text-link" href="https://github.com/JayDev-27/Frontend-Library/tree/main/animations/snippets" target="_blank" rel="noopener noreferrer">All snippets <span aria-hidden="true">→</span></a>
-    </section>
-
-    <!-- ── 6. Palette playground ─────────────────────────────────────────── -->
-    <section class="section palettes" id="palettes" aria-labelledby="palettes-title">
-      <div class="section-head split">
-        <div>
-          <p class="eyebrow">( 04 ) Palette playground</p>
-          <h2 id="palettes-title" class="h2" data-reveal>Steal like <em class="serif">an artist.</em></h2>
-        </div>
-        <div>
-          <p class="lede">Real color pairs from public product websites. Click a tile to copy its hex values.</p>
-          <button class="pill" type="button" id="shuffle">Shuffle palettes <span aria-hidden="true">↻</span></button>
-        </div>
-      </div>
-      <div class="palette-grid" id="palette-grid" aria-live="polite"></div>
-      <p class="toast" id="toast" role="status" aria-live="polite"></p>
-    </section>
-
-    <!-- ── 7. For agents ─────────────────────────────────────────────────── -->
-    <section class="section agents" aria-labelledby="agents-title">
-      <div class="agents-grid">
-        <div>
-          <p class="eyebrow">( 05 ) Built for you and your agent</p>
-          <h2 id="agents-title" class="h2" data-reveal>Query it like <em class="serif">a database.</em></h2>
-          <p class="lede">Every collection is plain JSON. Search it offline, wire the read-only MCP connector into your editor, or hand your coding agent the portable skill.</p>
-          <ul class="ticks">
-            <li>Offline search, zero dependencies</li>
-            <li>Every record carries its exact source URL</li>
-            <li>Captures separate observed facts from guesses</li>
-          </ul>
-        </div>
-        <figure class="terminal" aria-label="Example terminal session">
-          <div class="terminal-bar" aria-hidden="true"><i></i><i></i><i></i><span>~/Frontend-Library</span></div>
-<pre><code><span class="c">$</span> python3 scripts/query-library.py "scroll" --type motion --limit 3
-<span class="o">62 matches; showing 3</span>
-
-<span class="o">[motion] Lenis smooth scroll</span>
-<span class="o">  https://motion.dev/examples/js-lenis-smooth-scroll</span>
-
-<span class="o">[motion] Lenis smooth scroll</span>
-<span class="o">  https://motion.dev/examples/react-lenis-smooth-scroll</span>
-
-<span class="o">[motion] Svelte: Scroll progress</span>
-<span class="o">  https://motion.dev/examples/svelte-scroll</span></code></pre>
-        </figure>
-      </div>
-    </section>
-
-    <!-- ── 8. Final call to action ───────────────────────────────────────── -->
-    <section class="cta" aria-labelledby="cta-title">
-      <p class="eyebrow">Free, open, growing</p>
-      <h2 id="cta-title" class="cta-title"><a href="library/">Open the <em class="serif">library</em> <span class="arrow" aria-hidden="true">→</span></a></h2>
-      <div class="cta-links">
-        <a class="pill" href="https://github.com/JayDev-27/Frontend-Library/blob/main/CONTRIBUTING.md" target="_blank" rel="noopener noreferrer">Contribute a reference</a>
-        <a class="pill" href="https://github.com/JayDev-27/Frontend-Library/blob/main/SOURCES.md" target="_blank" rel="noopener noreferrer">See every source</a>
-      </div>
-    </section>
+    <section class="wrap block"><div class="close"><img src="site/glyphs/board.svg" alt="" width="56" height="56"><h2>Your next page starts here</h2><div class="hero-cta"><a class="btn btn--blue" href="library/">Browse the library</a><a class="btn" href="https://github.com/JayDev-27/Designora" target="_blank" rel="noopener noreferrer"><svg class="gh"><use href="#i-github"/></svg>View on GitHub</a></div></div></section>
   </main>
 
-  <footer class="site-footer" data-footer>
-    <div class="sf-top">
-      <div class="sf-cta">
-        <p class="eyebrow">Open source · source-tracked · free</p>
-        <h2 class="sf-title">Got a reference <em class="serif">worth sharing?</em></h2>
-        <div class="sf-actions">
-          <a class="pill pill--solid" href="https://github.com/JayDev-27/Frontend-Library/blob/main/CONTRIBUTING.md" target="_blank" rel="noopener noreferrer">Contribute <span aria-hidden="true">→</span></a>
-          <a class="pill" href="https://github.com/JayDev-27/Frontend-Library" target="_blank" rel="noopener noreferrer">Star on GitHub <span aria-hidden="true">↗</span></a>
-        </div>
-      </div>
-      <nav class="sf-cols" aria-label="Footer">
-        <div><h3>Explore</h3><a href="library/">Library</a><a href="https://github.com/JayDev-27/Frontend-Library/tree/main/animations/snippets" target="_blank" rel="noopener noreferrer">Snippets</a><a href="https://github.com/JayDev-27/Frontend-Library/blob/main/SOURCES.md" target="_blank" rel="noopener noreferrer">Source tracker</a><a href="https://github.com/JayDev-27/Frontend-Library/blob/main/docs/reference-library/README.md" target="_blank" rel="noopener noreferrer">Captures</a></div>
-        <div><h3>Collections</h3><a href="library/?type=styles">Design systems</a><a href="library/?type=google-fonts">Google Fonts</a><a href="library/?type=threejs">Three.js examples</a><a href="library/?type=icons">Icons</a></div>
-        <div><h3>Build</h3><a href="https://github.com/JayDev-27/Frontend-Library/blob/main/.agents/skills/frontend-library/SKILL.md" target="_blank" rel="noopener noreferrer">Agent skill</a><a href="https://github.com/JayDev-27/Frontend-Library/blob/main/docs/agents.md" target="_blank" rel="noopener noreferrer">MCP connector</a><a href="https://github.com/JayDev-27/Frontend-Library/blob/main/CONTRIBUTING.md" target="_blank" rel="noopener noreferrer">Guidelines</a><a href="https://github.com/JayDev-27/Frontend-Library/issues/new/choose" target="_blank" rel="noopener noreferrer">Request an asset</a></div>
-      </nav>
+  <footer class="foot"><div class="wrap">
+    <div class="foot-in">
+      <div><a class="brand" href="./" aria-label="Designora home"><svg viewBox="3 2 26 28" aria-hidden="true"><path fill-rule="evenodd" d="M6.2 3H15a13 13 0 0 1 0 26H6.2A2.2 2.2 0 0 1 4 26.8V5.2A2.2 2.2 0 0 1 6.2 3zM9.6 8.4v15.2H15a7.6 7.6 0 0 0 0-15.2z"/><circle cx="15.2" cy="16" r="3.7"/></svg>Designora</a><p class="foot-note">An open library of design references, for people and their agents.</p></div>
+      <div><h2>Product</h2><a href="./library/">Library</a><a href="./components/">Components</a><a href="./board/">Board</a><a href="./agents/">Agents</a></div>
+      <div><h2>Collections</h2><a href="./library/?group=sites">Sites</a><a href="./library/?type=styles">Design systems</a><a href="./library/?group=motion">Motion</a><a href="./library/?group=type">Type</a><a href="./library/?type=icons">Icons</a></div>
+      <div><h2>Resources</h2><a href="https://github.com/JayDev-27/Designora/blob/main/docs/agents.md" target="_blank" rel="noopener noreferrer">Documentation</a><a href="https://github.com/JayDev-27/Designora/blob/main/SOURCES.md" target="_blank" rel="noopener noreferrer">Sources</a><a href="https://github.com/JayDev-27/Designora/blob/main/docs/reference-library/README.md" target="_blank" rel="noopener noreferrer">Captures</a></div>
+      <div><h2>Community</h2><a href="https://github.com/JayDev-27/Designora" target="_blank" rel="noopener noreferrer">GitHub</a><a href="https://github.com/JayDev-27/Designora/blob/main/CONTRIBUTING.md" target="_blank" rel="noopener noreferrer">Contribute</a><a href="https://github.com/JayDev-27/Designora/issues/new/choose" target="_blank" rel="noopener noreferrer">Request a reference</a></div>
     </div>
-    <a class="sf-giant" href="./" aria-label="Frontend Library — back to home"><span aria-hidden="true" data-split>FRONTEND LIBRARY</span></a>
-    <div class="sf-bar">
-      <span class="sf-live"><i aria-hidden="true"></i><b data-footer-count>29,044</b> references indexed</span>
-      <span>Third-party designs, fonts and media belong to their creators. Snippets are MIT.</span>
-      <a class="sf-top-link" href="#top">Back to top <span aria-hidden="true">↑</span></a>
-    </div>
-  </footer>
-  <script src="site/footer.js" defer></script>
-  <script src="site/stars.js" defer></script>
+    <div class="foot-end"><p class="foot-legal">Third-party designs, fonts and media belong to their creators. Designora’s own components are MIT licensed.</p><nav aria-label="Policies"><a href="https://github.com/JayDev-27/Designora/blob/main/docs/privacy.md" target="_blank" rel="noopener noreferrer">Privacy</a><a href="https://github.com/JayDev-27/Designora/blob/main/docs/content-policy.md" target="_blank" rel="noopener noreferrer">Content policy</a><a href="https://github.com/JayDev-27/Designora/blob/main/SECURITY.md" target="_blank" rel="noopener noreferrer">Security</a><a href="https://github.com/JayDev-27/Designora/blob/main/CODE_OF_CONDUCT.md" target="_blank" rel="noopener noreferrer">Code of conduct</a></nav></div>
+  </div></footer>
+  <script src="./site/shell.js"></script>
+  <script src="./site/home.js"></script>
   <script>
     window.va = window.va || function () { (window.vaq = window.vaq || []).push(arguments); };
   </script>

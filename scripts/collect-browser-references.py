@@ -29,7 +29,7 @@ MDN_SECTIONS = {
 
 
 def fetch(url):
-    request = Request(url, headers={"User-Agent": "Frontend-Library-reference-index/1.0"})
+    request = Request(url, headers={"User-Agent": "Designora-reference-index/1.0"})
     with urlopen(request, timeout=45) as response:
         return response.read()
 

@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tag combobox</title>
+<link rel="stylesheet" href="../_shared/demo.css">
+<style>
+/* ── snippet ─────────────────────────────────────────── */
+.tags { position: relative; width: min(420px, 88vw); font: 500 15px/1.4 var(--font, system-ui, sans-serif); }
+.tags__label { display: block; margin-bottom: 8px; font-size: 14px; font-weight: 550; }
+.tags__box { display: flex; flex-wrap: wrap; gap: 6px; padding: 7px; border-radius: 16px; background: var(--panel, #fff); box-shadow: 0 0 0 1px var(--line, #d3d8e0); cursor: text; transition: box-shadow .15s; }
+.tags__box:focus-within { box-shadow: 0 0 0 2px var(--accent, #1769ff); }
+.tags__box button { display: inline-flex; align-items: center; gap: 7px; padding: 6px 12px; border: 0; border-radius: 99px; background: color-mix(in srgb, var(--accent, #1769ff) 13%, transparent); color: inherit; font: inherit; font-size: 14px; cursor: pointer; animation: tag-in .25s cubic-bezier(.34, 1.5, .64, 1); }
+.tags__box button:focus-visible { outline: 2px solid var(--accent, #1769ff); }
+@keyframes tag-in { from { transform: scale(.7); opacity: 0; } }
+.tags__box input { flex: 1; min-width: 110px; padding: 6px 8px; border: 0; outline: 0; background: none; color: inherit; font: inherit; font-size: 16px; }
+.tags__box input::placeholder { color: var(--muted, #626977); opacity: 1; }
+.tags ul { position: absolute; z-index: 5; left: 0; right: 0; top: calc(100% + 8px); max-height: 216px; overflow: auto; margin: 0; padding: 6px; list-style: none; border-radius: 16px; background: var(--panel, #fff); box-shadow: 0 0 0 1px var(--line, #e1e4ea), 0 20px 44px -16px rgba(17, 27, 51, .28); }
+.tags li { padding: 10px 12px; border-radius: 10px; cursor: pointer; } .tags li[aria-selected="true"] { background: color-mix(in srgb, var(--accent, #1769ff) 12%, transparent); }
+.tags li[aria-disabled] { color: var(--muted, #626977); cursor: default; }
+@media (prefers-reduced-motion: reduce) { .tags * { transition: none !important; animation: none !important; } }
+</style>
+</head>
+<body>
+<div class="stage">
+  <div style="min-height: 330px"><div class="tags" id="tags">
+    <label class="tags__label" for="tags-input">Topics</label>
+    <div class="tags__box"><input id="tags-input" role="combobox" aria-expanded="false" aria-controls="tags-list" aria-autocomplete="list" autocomplete="off" placeholder="Add a topic"></div>
+    <ul id="tags-list" role="listbox" aria-label="Topics" hidden></ul>
+  </div></div>
+  <div class="caption">Tag combobox</div>
+</div>
+<script>
+// ── snippet ───────────────────────────────────────────
+function tagCombobox(root, { options, value = [], onChange }) {
+  const input = root.querySelector('input'), box = root.querySelector('.tags__box'), list = root.querySelector('ul');
+  let picked = [...value], shown = [], at = 0;
+  const change = () => { paintTags(); onChange?.([...picked]); };
+  function paintTags() {
+    box.querySelectorAll('button').forEach((b) => b.remove());
+    input.before(...picked.map((t) => {
+      const b = Object.assign(document.createElement('button'), { type: 'button', textContent: `${t} ×` });
+      b.setAttribute('aria-label', `Remove ${t}`);
+      b.addEventListener('click', () => { picked = picked.filter((x) => x !== t); change(); input.focus(); });
+      return b;
+    }));
+    input.placeholder = picked.length ? '' : 'Add a topic';
+  }
+  function open(on = true) {
+    const q = input.value.trim().toLowerCase();
+    shown = options.filter((o) => !picked.includes(o) && o.toLowerCase().includes(q));
+    at = Math.max(0, Math.min(at, shown.length - 1));
+    list.hidden = !on;
+    input.setAttribute('aria-expanded', String(on));
+    list.replaceChildren(...(shown.length ? shown : ['No matching topics']).map((o, i) => {
+      const li = Object.assign(document.createElement('li'), { id: `${list.id}-${i}`, textContent: o });
+      li.setAttribute('role', 'option');
+      if (!shown.length) { li.setAttribute('aria-disabled', 'true'); return li; }
+      li.setAttribute('aria-selected', String(i === at));
+      li.addEventListener('pointerdown', (e) => { e.preventDefault(); pick(o); });
+      return li;
+    }));
+    if (on && shown.length) { input.setAttribute('aria-activedescendant', `${list.id}-${at}`); const li = list.children[at]; list.scrollTop = Math.min(li.offsetTop - 6, Math.max(list.scrollTop, li.offsetTop + li.offsetHeight + 6 - list.clientHeight)); /* not scrollIntoView, which can also move the page */ } else input.removeAttribute('aria-activedescendant');
+  }
+  function pick(o) { picked.push(o); input.value = ''; at = 0; change(); open(); }
+  input.addEventListener('input', () => { at = 0; open(); });
+  input.addEventListener('click', () => open());
+  input.addEventListener('blur', () => open(false));
+  box.addEventListener('pointerdown', (e) => { if (e.target === box) { e.preventDefault(); input.focus(); open(); } });
+  input.addEventListener('keydown', (e) => {
+    if (e.isComposing) return;
+    if (e.key === 'ArrowDown' || e.key === 'ArrowUp') { e.preventDefault(); if (!list.hidden && shown.length) at = (at + (e.key === 'ArrowDown' ? 1 : -1) + shown.length) % shown.length; open(); }
+    else if (e.key === 'Enter' && !list.hidden && shown[at]) { e.preventDefault(); pick(shown[at]); }
+    else if (e.key === 'Escape' && !list.hidden) { e.stopPropagation(); open(false); }
+    else if (e.key === 'Backspace' && !input.value && picked.length) { picked.pop(); change(); open(); }
+  });
+  paintTags();
+  return { open };
+}
+
+// demo
+tagCombobox(document.getElementById('tags'), {
+  options: ['Accessibility', 'Animation', 'Branding', 'Color', 'Dashboards', 'Icons', 'Landing pages', 'Layout', 'Mobile', 'Typography'],
+  value: ['Typography', 'Layout'],
+}).open();
+</script>
+  <script>
+    window.va = window.va || function () { (window.vaq = window.vaq || []).push(arguments); };
+  </script>
+  <script defer src="/_vercel/insights/script.js"></script>
+</body>
+</html>

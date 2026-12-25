@@ -48,7 +48,7 @@ def main():
     args = argparse.ArgumentParser(description=__doc__)
     args.add_argument("--collected", type=date.fromisoformat, default=date.today())
     collected = args.parse_args().collected.isoformat()
-    request = Request(GALLERY, headers={"User-Agent": "Frontend-Library-reference-index/1.0"})
+    request = Request(GALLERY, headers={"User-Agent": "Designora-reference-index/1.0"})
     with urlopen(request, timeout=40) as response:
         parser = Gallery()
         parser.feed(response.read().decode("utf-8"))

@@ -13,7 +13,7 @@ from urllib.parse import quote, urljoin, urlsplit
 from urllib.request import Request, urlopen
 
 DATA = Path(__file__).resolve().parent.parent / "data"
-USER_AGENT = "Frontend-Library-reference-index/1.0"
+USER_AGENT = "Designora-reference-index/1.0"
 
 # Link targets come from these public indexes or documentation sidebars. Match
 # only the canonical routes for the specific collection being imported.

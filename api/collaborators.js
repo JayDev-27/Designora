@@ -10,16 +10,15 @@
  */
 'use strict';
 
-const REPO = 'JayDev-27/Frontend-Library';
+const REPO = 'JayDev-27/Designora';
 const SIZE = 64;
 const GAP = 8;
 const COLUMNS = 12;
 
 const FALLBACK_MEMBERS = [
-  { login: 'satiricalguru', status: 'collaborator', avatar_url: 'https://avatars.githubusercontent.com/u/227462757?v=4', is_owner: true },
   { login: 'auroraeye-dev', status: 'collaborator', avatar_url: 'https://avatars.githubusercontent.com/u/191999359?v=4' },
   { login: 'eshikaatreya', status: 'collaborator', avatar_url: 'https://avatars.githubusercontent.com/u/317296881?v=4' },
-  { login: 'JayDev-27', status: 'collaborator', avatar_url: 'https://avatars.githubusercontent.com/u/279688498?v=4' },
+  { login: 'JayDev-27', status: 'collaborator', avatar_url: 'https://avatars.githubusercontent.com/u/279688498?v=4', is_owner: true },
   { login: 'Mxhi-04', status: 'collaborator', avatar_url: 'https://avatars.githubusercontent.com/u/249584456?v=4' },
   { login: 'Phantom-lj', status: 'collaborator', avatar_url: 'https://avatars.githubusercontent.com/u/86778112?v=4' },
   { login: 'pratejash', status: 'collaborator', avatar_url: 'https://avatars.githubusercontent.com/u/320674383?v=4' },
@@ -43,7 +42,7 @@ const esc = (s) => String(s).replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&
 const avatarCache = new Map();
 
 async function gh(path) {
-  const headers = { Accept: 'application/vnd.github+json', 'User-Agent': 'Frontend-Library-Collaborators' };
+  const headers = { Accept: 'application/vnd.github+json', 'User-Agent': 'Designora-Collaborators' };
   const token = process.env.GITHUB_TOKEN || process.env.GH_TOKEN;
   if (token) headers.Authorization = `Bearer ${token}`;
   const r = await fetch(`https://api.github.com${path}`, { headers });
@@ -114,8 +113,8 @@ async function gather() {
     }
   } else if (!people.has(owner)) {
     people.set(owner, {
-      login: 'satiricalguru',
-      avatar: 'https://avatars.githubusercontent.com/u/227462757?v=4',
+      login: 'JayDev-27',
+      avatar: 'https://avatars.githubusercontent.com/u/279688498?v=4',
       status: 'collaborator',
       isOwner: true,
     });
@@ -168,7 +167,7 @@ function render(items) {
     );
   });
 
-  const title = `Frontend Library collaborators and invited members (${items.length})`;
+  const title = `Designora collaborators and invited members (${items.length})`;
   return `<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="${w}" height="${h}" viewBox="0 0 ${w} ${h}" role="img" aria-label="${esc(title)}"><title>${esc(title)}</title><defs>${defs.join('')}</defs>${nodes.join('')}</svg>`;
 }
 

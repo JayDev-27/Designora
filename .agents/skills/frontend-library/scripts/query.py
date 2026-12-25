@@ -40,7 +40,7 @@ def library_root(explicit=None):
     for path in candidates:
         if (path / "data/refero-styles.json").is_file() and (path / "scripts/build-catalog.py").is_file():
             return path.resolve()
-    raise ValueError("Library not found. Pass --library /path/to/Frontend-Library or set FRONTEND_LIBRARY_ROOT.")
+    raise ValueError("Library not found. Pass --library /path/to/Designora or set FRONTEND_LIBRARY_ROOT.")
 
 
 def records(root, selected="all"):
