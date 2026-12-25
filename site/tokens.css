@@ -137,7 +137,9 @@ dialog::backdrop { background: rgba(14, 17, 26, .42); backdrop-filter: blur(6px)
 .foot div a:not(.brand) { display: block; padding: 5px 0; color: var(--muted); font-size: 14px; }
 .foot div a:not(.brand):hover { color: var(--ink); }
 .foot-note { margin-top: 14px; max-width: 30ch; color: var(--muted); font-size: 14px; }
-.foot-legal { margin-top: 44px; color: var(--muted); font-size: 13px; }
+.foot-end { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px 32px; margin-top: 44px; }
+.foot-legal { color: var(--muted); font-size: 13px; }
+.foot-end nav { display: flex; flex-wrap: wrap; gap: 0 20px; } .foot .foot-end nav a { font-size: 13px; }
 @media (max-width: 860px) { .foot-in { grid-template-columns: 1fr 1fr; } .foot-in > :first-child { grid-column: 1 / -1; } }
 
 @media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation-duration: .01ms !important; animation-iteration-count: 1 !important; transition-duration: .01ms !important; scroll-behavior: auto !important; } }

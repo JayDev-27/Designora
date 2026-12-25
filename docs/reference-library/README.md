@@ -1,6 +1,6 @@
 # Landing-page and motion evidence
 
-**94 capture packages · 93 browser recordings · 558 visual checkpoints · 5148 unique observed resource URLs.**
+**94 capture packages · 93 browser recordings · 558 visual checkpoints · 5,148 unique observed resource URLs.**
 
 Status: **85 captured**, **8 need review**, **1 failed**. Recordings of failed or incomplete loads are retained as diagnostics and must not be used as working-page evidence.
 

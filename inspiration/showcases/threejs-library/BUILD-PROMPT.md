@@ -1,12 +1,12 @@
 # Build prompt: scroll-driven three.js worlds
 
 Two prompts for an AI coding agent: **A** adds a new world to
-[Threejs scroll showcases](https://github.com/JayDev-27/Threejs-scroll-showcases) (MIT), and **B** builds an
+[Three.js Library](https://github.com/JayDev-27/threejs-library), and **B** builds an
 engine like it from scratch. Background: [README.md](README.md).
 
 > [!NOTE]
-> The project is **MIT licensed**. Extending it or reusing its code is fine; keep its copyright notice and three.js's
-> licence (`lib/THREE-LICENSE`).
+> The README says the project is **MIT licensed**, but it has no `LICENSE` file yet. Keep its credits and three.js's
+> licence (`public/showcases/lib/THREE-LICENSE`), and don't reuse the Suzume Doorway cover images.
 
 ---
 
@@ -14,8 +14,8 @@ engine like it from scratch. Background: [README.md](README.md).
 
 **Copy from here to the next horizontal rule.**
 
-You are a creative developer extending the open-source Threejs scroll showcases library. Clone
-`https://github.com/JayDev-27/Threejs-scroll-showcases`, run `python3 serve.py`, and add a new world called
+You are a creative developer extending the open-source Three.js Library. Clone `https://github.com/JayDev-27/threejs-library`,
+run `npm ci` and `npm run dev`, work inside `public/showcases/`, and add a new world called
 **`<theme>`** (for example `desert`: wind-carved dunes, a camel caravan at sunset, an oasis, a night sky full of stars).
 
 Rules:
@@ -32,12 +32,12 @@ Rules:
   - `update(time, progress)`: animate light, sky, water and life; let the time of day or mood shift with `progress`.
 - Film finish: use the engine's HDR, bloom, light shafts, AO, ACES grade and grain; add aerial haze and a strong
   key/fill light story. Give the world one unforgettable hero object.
-- Performance: instance repeated objects, use LOD for vegetation, stay smooth on a mid-range laptop (check
-  `await __perf(0.5)` in the console). Build time on load under ~3 s.
+- Performance: instance repeated objects, use LOD for vegetation, stay smooth on a mid-range laptop (watch
+  `__world.quality` in the console; it drops when frames run long). Build time on load under ~3 s.
 
 Verify:
-1. Open `showcase.html?s=<theme>` and `&autoplay=60`; scroll the whole journey; the camera never clips geometry.
-2. Capture a still and a GIF with `tools/capture.js` and `tools/gif.sh` into `docs/media/<theme>.jpg|gif`.
+1. Open `/showcases/showcase.html?s=<theme>` and `&autoplay=60`; scroll the whole journey; the camera never clips geometry.
+2. Save a 1200 × 750 still to `assets/screenshots/showcase-<theme>.png`.
 3. Check the frame time, then add the world to the README table and open a pull request.
 
 ---

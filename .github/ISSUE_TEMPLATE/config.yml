@@ -1,2 +1,11 @@
 blank_issues_enabled: true
-
+contact_links:
+  - name: Report a security problem
+    url: https://github.com/JayDev-27/Designora/security/advisories/new
+    about: Report it privately. Please don't open a public issue.
+  - name: Correct or remove your work
+    url: https://github.com/JayDev-27/Designora/blob/main/docs/content-policy.md
+    about: How to ask for a correction, credit or removal.
+  - name: Get help
+    url: https://github.com/JayDev-27/Designora/blob/main/SUPPORT.md
+    about: Guides and where to ask.

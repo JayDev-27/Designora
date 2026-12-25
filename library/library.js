@@ -355,9 +355,14 @@ function paintDetailSave() {
   const field = note.querySelector('textarea');
   if (saved && document.activeElement !== field) field.value = saved.note;
 }
-function showVisual(item, still) {
-  const v = visual(item, { large: !still });
-  if (still) { const im = v.querySelector('.preview-image'); if (im) im.src = still; }
+function showVisual(item, frame) {
+  const v = visual(item, { large: !frame });
+  if (frame) {
+    const im = v.querySelector('.preview-image'), badge = v.querySelector('.badge');
+    if (im) { im.src = safeUrl(frame.file); im.alt = `${frame.label || 'Still'}, ${item.name}`; }
+    if (badge && item.gallery) badge.textContent = frame.label;
+    if (safeUrl(frame.demo)) { const open = link('Open live', frame.demo, 'btn btn--sm d-live'); v.append(open); }
+  }
   $('#d-visual').replaceChildren(v);
 }
 function openDetail(item) {
@@ -373,18 +378,24 @@ function openDetail(item) {
   showVisual(item);
   paintDetailSave();
 
-  // filmstrip: the recording, then every scroll still
-  const strip = $('#d-strip'), stills = checkpoints(item);
-  strip.hidden = stills.length < 2;
-  const mark = (b) => strip.querySelectorAll('button').forEach((x) => x.setAttribute('aria-pressed', String(x === b)));
-  strip.replaceChildren(...(stills.length < 2 ? [] : [null, ...stills]).filter((s) => s || safeUrl(item.video)).map((s, i) => {
+  // filmstrip: a recording with its scroll stills, or a showcase cover with its scenes
+  const scenes = (Array.isArray(item.gallery) ? item.gallery : []).filter((g) => safeUrl(g.file));
+  const shots = scenes.length ? scenes : checkpoints(item).map((file, i) => ({ file, label: `Scroll still ${i + 1}` }));
+  const cover = scenes.length ? { file: item.preview, label: 'Cover' } : safeUrl(item.video) ? { file: item.preview, label: 'Scroll recording', tag: 'Video' } : null;
+  const strip = $('#d-strip'), frames = shots.length < 2 ? [] : cover ? [cover, ...shots] : shots;
+  strip.hidden = !frames.length;
+  strip.replaceChildren(...frames.map((frame, i) => {
     const b = node('button'), im = node('img');
     b.type = 'button'; b.setAttribute('aria-pressed', String(i === 0));
-    b.setAttribute('aria-label', s ? `Scroll still ${stills.indexOf(s) + 1}` : 'Scroll recording');
-    im.src = safeUrl(s || item.preview); im.alt = ''; im.loading = 'lazy';
+    b.setAttribute('aria-label', frame.label || `Still ${i + 1}`); b.title = frame.label || '';
+    im.src = safeUrl(frame.file); im.alt = ''; im.loading = 'lazy'; im.referrerPolicy = 'no-referrer';
+    im.addEventListener('error', () => b.remove());
     b.append(im);
-    if (!s) b.append(node('span', '', 'Video'));
-    b.addEventListener('click', () => { mark(b); showVisual(item, s && safeUrl(s)); });
+    if (frame.tag) b.append(node('span', '', frame.tag));
+    b.addEventListener('click', () => {
+      strip.querySelectorAll('button').forEach((x) => x.setAttribute('aria-pressed', String(x === b)));
+      showVisual(item, frame === cover ? null : frame);
+    });
     return b;
   }));
 
@@ -400,16 +411,6 @@ function openDetail(item) {
       wrap.append(b);
     });
     row(dl, 'Colors', wrap);
-  }
-  if (Array.isArray(item.gallery) && item.gallery.length) {
-    const wrap = node('div', 'gallery');
-    item.gallery.forEach((g) => {
-      const u = safeUrl(g.file); if (!u) return;
-      const a = link('', safeUrl(g.demo) || u, ''), im = node('img');
-      im.src = u; im.alt = g.label || item.name; im.loading = 'lazy'; im.referrerPolicy = 'no-referrer';
-      a.append(im); wrap.append(a);
-    });
-    row(dl, 'Stills', wrap);
   }
   row(dl, 'Author', item.author);
   row(dl, 'Stack', item.stack);
