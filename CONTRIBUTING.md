@@ -1,6 +1,6 @@
 # Contributing to Designora
 
-Thanks for your interest in contributing to **Designora**! Contributions of reusable frontend assets, improvements, bug fixes, and documentation updates are welcome via Pull Requests.
+Thanks for your interest in contributing to **Designora**! Contributions of reusable frontend assets, improvements, bug fixes, and documentation updates are welcome via Pull Requests. By taking part you agree to the [code of conduct](CODE_OF_CONDUCT.md).
 
 ## What You Can Contribute
 
@@ -12,7 +12,7 @@ Thanks for your interest in contributing to **Designora**! Contributions of reus
 - **Styles (`styles/`)**: CSS/SCSS utilities, design tokens, themes, and reset/base sheets.
 - **Templates (`templates/`)**: Starter layouts and boilerplate pages.
 - **Inspiration (`inspiration/`)**: Curated links to standout websites and creative-tech work.
-- **Catalog entries (`data/*.json`)**: Linked resources from third-party sites. Every entry **must** include the item `url` and the exact `source` page you found it on. Run `python3 scripts/build-catalog.py` afterwards so the Markdown catalogs, `SOURCES.md` and `data/sources.csv` stay in sync. Link to proprietary fonts, paid assets, models and copied website code. Explicitly permissive document/code imports need the upstream licence, attribution and immutable provenance.
+- **Catalog entries (`data/*.json`)**: Linked resources from third-party sites. Every entry **must** include the item `url` and the exact `source` page you found it on. Run `python3 scripts/build-reference-library.py` and `python3 scripts/build-catalog.py` afterwards so the README, Markdown catalogs, `SOURCES.md` and `data/sources.csv` stay in sync. Link to proprietary fonts, paid assets, models and copied website code. Explicitly permissive document/code imports need the upstream licence, attribution and immutable provenance.
 - **Landing-page evidence (`captures/`)**: Permitted screenshots, recordings, section/layout facts and source-linked resource inventories. Use the [reference package template](docs/reference-library/contribution-template.md), record viewport/date/status/limits, and distinguish live pages from case studies. Inspect actual images; flag loading and error states.
 - **Design analyses (`styles/design-md/`)**: Attributed DESIGN.md files under a redistribution-compatible licence, with upstream commit and hash. Keep existing project design rules when consuming these documents.
 - **Agent integration**: Improve the [portable skill](.agents/skills/frontend-library/SKILL.md), [offline search](scripts/query-library.py), [read-only MCP connector](scripts/library-mcp.py) or evidence validation without conflating links, analyses and captures.
@@ -66,7 +66,7 @@ Set `GIF_WIDTH` and `GIF_HEIGHT` to change the capture viewport when a component
 
 ## Checks that run on your PR
 
-Direct pushes to `main` are disabled for everyone (including collaborators) — all changes must be submitted via a Pull Request and approved before merge. Automated CI and code-checking bots (catalog validation, HTML/CSS/JS hygiene, Ruff, `actionlint`, CodeQL, Dependency Review, PR Auto-Labeler, and GitHub Copilot Code Review) run on every PR.
+Send every change as a pull request. CI validates the catalogs, checks the HTML, CSS, JavaScript, Python and workflows, and scans for security problems. A maintainer reviews the result before merging.
 
 Run the local checks before pushing:
 
@@ -86,5 +86,5 @@ Include generated index/source changes in the PR. CI rebuilds them and checks th
 
 ## Need Help or Have Ideas?
 
-Open an Issue to suggest a new asset category, report a broken asset, or discuss changes before submitting a large PR.
+Open an issue to suggest a new asset category, report a broken asset, or discuss a large change first. See [support](SUPPORT.md) for other questions, and report security problems [privately](SECURITY.md).
 

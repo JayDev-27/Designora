@@ -1,0 +1,48 @@
+# Changelog
+
+Notable changes to Designora, newest first. Dates are year-month-day.
+
+## 2026-12-25
+
+### Added
+
+- The Designora name, logo and website, in light and dark
+- A board for saving references with reasons, comparing them and exporting a brief
+- A component gallery with 33 live demos, including 10 new components
+- An agent setup page and a 404 page
+- WebGPU Storm Clouds and Three.js Library in the showcases
+- A code of conduct, security policy, support guide, content policy and privacy page
+
+### Changed
+
+- The project was called Frontend Library. Old GitHub links redirect. The website address, skill id, MCP server name and `FRONTEND_LIBRARY_ROOT` are the same.
+- The detail view shows every scene of a showcase, and its controls stay in reach on small screens
+- The README collection table and total are now built from the data
+
+### Removed
+
+- The Three.js homepage
+- Threejs scroll showcases, whose repository is no longer available. Three.js Library replaces it.
+
+## 2026-12-11
+
+- Added six liquid glass snippets, real thumbnails and hover previews
+
+## 2026-12-08
+
+- Added UI patterns, web demos, browser compatibility, framework examples and visual demos, doubling the catalog
+- Added previews for Motion examples and fixed six broken thumbnails
+
+## 2026-11-16
+
+- Added Threejs scroll showcases and Abyssal Garden
+
+## 2026-11-13
+
+- Added showcases with build prompts, starting with Crimson Loong
+- Released under the MIT License
+
+## 2026-11-12
+
+- Added page captures, the agent skill and the read-only MCP server
+- Launched the website

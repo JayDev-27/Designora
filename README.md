@@ -8,346 +8,188 @@
 
 <h3>Start from work you admire.</h3>
 
-<p>Design systems, captured landing pages, UI patterns, browser compatibility, web demos, framework examples, motion, fonts and icons. Browse <b>29,045 entries</b> with links to their discovery sources.<br><sub>Formerly Frontend Library.</sub></p>
+<p>An open library of <b><!-- total:start -->29,045<!-- total:end --></b> design references for people and their coding agents.<br>Find one, save it with a reason, and turn it into a brief you can build from.</p>
 
 <p>
-  <a href="https://frontendlibrary.vercel.app"><img src="https://img.shields.io/badge/OPEN%20THE%20WEBSITE-%E2%86%97-eef0f7?style=for-the-badge&labelColor=17181c" alt="Open the website"></a>
-  <a href="https://frontendlibrary.vercel.app/library/"><img src="https://img.shields.io/badge/BROWSE%20THE%20LIBRARY-reference%20catalog-1769ff?style=for-the-badge&labelColor=17181c" alt="Browse the reference catalog"></a>
-  <a href="https://github.com/JayDev-27/Designora/stargazers"><img src="https://img.shields.io/github/stars/JayDev-27/Designora?style=for-the-badge&label=STARS&color=1769ff&labelColor=17181c" alt="GitHub stars"></a>
+  <a href="https://frontendlibrary.vercel.app"><img src="https://img.shields.io/badge/Open_the_website-1769ff?style=for-the-badge" alt="Open the website"></a>
+  <a href="https://github.com/JayDev-27/Designora/actions/workflows/ci.yml"><img src="https://img.shields.io/github/actions/workflow/status/JayDev-27/Designora/ci.yml?branch=main&style=for-the-badge&label=CI&labelColor=17181c" alt="CI status"></a>
+  <a href="LICENSE"><img src="https://img.shields.io/badge/License-MIT-17181c?style=for-the-badge" alt="MIT license"></a>
+  <a href="https://github.com/JayDev-27/Designora"><img src="https://img.shields.io/github/stars/JayDev-27/Designora?style=for-the-badge&label=Stars&color=17181c&labelColor=17181c" alt="GitHub stars"></a>
 </p>
 
 <p>
-  <a href="#-the-website">Website</a> ·
-  <a href="#-whats-inside">What's inside</a> ·
-  <a href="#-showcases">Showcases</a> ·
-  <a href="#landing-page-references-for-people-and-ai-agents">Captures &amp; agents</a> ·
-  <a href="#-animation-snippets">Snippets</a> ·
-  <a href="#-design-systems">Design systems</a> ·
-  <a href="#-motion--transitions">Motion</a> ·
-  <a href="#-fonts">Fonts</a> ·
-  <a href="#-contributing">Contribute</a> ·
-  <a href="SOURCES.md">Source tracker</a>
+  <a href="#what-you-can-do">What you can do</a> ·
+  <a href="#collections">Collections</a> ·
+  <a href="#showcases">Showcases</a> ·
+  <a href="#components">Components</a> ·
+  <a href="#use-it-with-an-agent">Agents</a> ·
+  <a href="#run-it-locally">Run locally</a> ·
+  <a href="#contributing">Contributing</a>
 </p>
 
 <a href="https://frontendlibrary.vercel.app"><img src=".github/assets/readme/home.jpg" width="100%" alt="The Designora homepage"></a>
 
 </div>
 
-## 🌐 The website
-
-**[frontendlibrary.vercel.app](https://frontendlibrary.vercel.app)** turns the catalog into a workflow: find a reference, save it with a reason, compare it with others, then hand the brief to your coding agent.
+## What you can do
 
 <table>
   <tr>
-    <td width="50%"><a href="https://frontendlibrary.vercel.app/library/"><img src=".github/assets/readme/library.jpg" width="100%" alt="The library filtered to design systems, each drawn in its own brand colors"></a><br><sub><b>Library</b> · all 21 collections, grouped by what you are looking for</sub></td>
-    <td width="50%"><a href="https://frontendlibrary.vercel.app/components/"><img src=".github/assets/readme/components.jpg" width="100%" alt="The component gallery with live demos of a prompt input, file dropzone, date picker and tag combobox"></a><br><sub><b>Components</b> · 33 live demos, with code you can copy</sub></td>
+    <td width="50%"><a href="https://frontendlibrary.vercel.app/library/"><img src=".github/assets/readme/library.jpg" width="100%" alt="The library filtered to design systems, each drawn in its own brand colors"></a></td>
+    <td width="50%"><a href="https://frontendlibrary.vercel.app/components/"><img src=".github/assets/readme/components.jpg" width="100%" alt="The component gallery with live demos of a prompt input, file dropzone, date picker and tag combobox"></a></td>
   </tr>
 </table>
 
-- **[Board](https://frontendlibrary.vercel.app/board/)**: write why each reference works, mark what to avoid, and put up to three side by side with notes pinned to the exact spot. Boards stay in your browser and export as Markdown or JSON.
-- **[Agents](https://frontendlibrary.vercel.app/agents/)**: connect Claude Code, Codex, Cursor or VS Code to the same references through a local, read-only MCP server.
+| | |
+|:--|:--|
+| **[Library](https://frontendlibrary.vercel.app/library/)** | Search every collection at once, filter by type, and open the original source. |
+| **[Board](https://frontendlibrary.vercel.app/board/)** | Save references with a reason, pin notes to the exact spot, compare up to three side by side, and export a brief as Markdown or JSON. |
+| **[Components](https://frontendlibrary.vercel.app/components/)** | Try 33 live demos and copy the code. |
+| **[Agents](https://frontendlibrary.vercel.app/agents/)** | Connect Claude Code, Codex, Cursor or VS Code to the same references. |
 
-## ✦ Showcases
+No account is needed. Boards stay in your browser.
 
-Complete WebGL pieces studied in depth, each with a breakdown and a **full build prompt for AI agents**.
+## Collections
 
-<a href="inspiration/showcases/crimson-loong/"><img src="https://raw.githubusercontent.com/ChetasLua/crimson-loong/264b9d1c63f298a206f53d18ddc1e49d0b10c334/stills/v2-sheet.jpg" width="100%" alt="Eight stills from Crimson Loong: a red and a white Chinese dragon fighting over a valley of red maples, temple halls, a lake and storm clouds"></a>
+Each entry links to its original and to the page where it was found.
 
-**[赤龍 · Crimson Loong](https://chetaslua.github.io/crimson-loong/)** by [ChetasLua](https://github.com/ChetasLua/crimson-loong): a 90-second dragon film rendered live from one HTML file. Pure three.js, and every mesh, texture, shader and note is generated in code, with zero assets. [Breakdown](inspiration/showcases/crimson-loong/README.md) · [Build prompt](inspiration/showcases/crimson-loong/BUILD-PROMPT.md) · [Watch live](https://chetaslua.github.io/crimson-loong/)
+<!-- collections:start -->
+| Collection | Entries | Source |
+|:--|--:|:--|
+| **Sites and showcases** | | |
+| [Captured pages: screenshots, recordings and layout facts](docs/reference-library/) | 94 | [Lusion](https://lusion.co/) and brands found through [Refero](https://styles.refero.design/) |
+| [Websites, sections, tools and templates](inspiration/godly/) | 597 | [Godly](https://godly.design/) |
+| [3D case studies and labs](inspiration/lusion/) | 36 | [Lusion](https://lusion.co/projects) |
+| [Showcases with build prompts](inspiration/showcases/) | 4 | Creators' repositories |
+| **Design systems and UI** | | |
+| [Brand palettes and typefaces](styles/refero-design-systems/) | 1,342 | [Refero Styles](https://styles.refero.design/) |
+| [DESIGN.md analyses](styles/design-md/) | 84 | [VoltAgent](https://github.com/VoltAgent/awesome-design-md) (MIT) |
+| [UI patterns and component guides](data/ui-patterns.json) | 429 | [W3C APG and design systems](docs/implementation-references.md) |
+| [Fluent UI Storybook examples](data/fluent-ui.json) | 766 | [Fluent UI React](https://storybooks.fluentui.dev/react/) |
+| [Framework examples](data/framework-examples.json) | 219 | [Next.js and Astro](docs/implementation-references.md) |
+| **Motion and 3D** | | |
+| [Motion examples](animations/motion-dev/) | 616 | [Motion](https://motion.dev/examples) |
+| [UI transitions](animations/transitions-dev/) | 44 | [transitions.dev](https://transitions.dev/) |
+| [Three.js examples](animations/threejs-examples/) | 623 | [three.js](https://threejs.org/examples/) |
+| [WebGL and creative demos](inspiration/codrops/) | 315 | [Codrops](https://tympanus.net/codrops/) |
+| [Visual demos with previews](data/visual-demos.json) | 522 | [React Three Fiber, PlayCanvas, MapLibre and ECharts](docs/implementation-references.md#visual-demos) |
+| **Type, icons and media** | | |
+| [Open-source font families](fonts/google-fonts/) | 1,961 | [Google Fonts](https://fonts.google.com/) |
+| [Award and celebration fonts (paid)](fonts/envato-award-fonts/) | 1,225 | [Envato Elements](https://elements.envato.com/fonts/awards) |
+| [Open icons](icons/open-icons/) | 7,285 | [Lucide](https://lucide.dev/) and [Tabler](https://tabler.io/icons) |
+| [Video, photo, audio and design resources](images/video-resources/) | 297 | [Brad Traversy's list](https://github.com/bradtraversy/design-resources-for-developers) |
+| **Web platform** | | |
+| [Browser compatibility](data/mdn-compat.json) | 10,633 | [MDN](https://github.com/mdn/browser-compat-data) |
+| [Baseline features](data/webdx-baseline.json) | 1,239 | [W3C WebDX](https://github.com/web-platform-dx/web-features) |
+| [Web platform and graphics demos](data/web-demos.json) | 714 | [MDN, OGL and WebGPU Samples](docs/implementation-references.md) |
+<!-- collections:end -->
 
-**[Threejs scroll showcases](https://threejs-scroll-showcases.vercel.app)** by [satiricalguru](https://github.com/JayDev-27/Threejs-scroll-showcases): ten scroll-driven three.js worlds (Nature, Cyberpunk, Space, Jaipur and more) you mount with one call, all procedural. MIT. [Breakdown](inspiration/showcases/threejs-scroll-showcases/README.md) · [Build prompt](inspiration/showcases/threejs-scroll-showcases/BUILD-PROMPT.md)
+Collections can overlap, so the total counts entries, not unique websites. [SOURCES.md](SOURCES.md) and [data/sources.csv](data/sources.csv) record where every entry came from.
 
-**[Abyssal Garden](https://noniv.github.io/abyssal-garden/)** by [Noniv](https://github.com/Noniv/abyssal-garden): a swimmable underwater world in raw WebGPU, no engine, one 97 KB file. MIT. [Breakdown](inspiration/showcases/abyssal-garden/README.md) · [Build prompt](inspiration/showcases/abyssal-garden/BUILD-PROMPT.md) (includes the author's original prompt)
+### Captured pages
 
-**[WebGPU Storm Clouds](https://anriku-ventures.github.io/webgpu-storm-clouds/)** by [Anriku Ventures](https://github.com/anriku-ventures/webgpu-storm-clouds): a volumetric sky hero with live lightning, a 15 ms frame budget and a painted fallback. Raw WebGPU, MIT. [Breakdown](inspiration/showcases/webgpu-storm-clouds/README.md) · [Build prompt](inspiration/showcases/webgpu-storm-clouds/BUILD-PROMPT.md)
-
-<sub>Stills © ChetasLua, linked from the author's repository at commit <code>264b9d1</code>, not copied. The repository declares no licence; the build prompt is for an original reimplementation.</sub>
-
-## Landing-page references for people and AI agents
-
-**29,045 indexed references**, including local capture packages for 35 brand homepages discovered through the Refero index. The library also includes 19 original animations (six of them liquid glass) and 14 reusable components.
+For some pages, Designora also stores evidence an agent can inspect: scroll screenshots, browser recordings, layout facts and resource links.
 
 <!-- capture-stats:start -->
-**94 evidence packages across 93 source routes · 93 browser recordings · 558 visual checkpoints · 5148 unique observed resource URLs.**
+**94 evidence packages across 93 source routes · 93 browser recordings · 558 visual checkpoints · 5,148 unique observed resource URLs.**
 
 85 completed captures · 8 need review · 1 failed. Packages include desktop/mobile variants and diagnostic captures; [see coverage and limitations](docs/reference-library/README.md).
 <!-- capture-stats:end -->
 
+A capture shows how a page looked and moved on one date. It is not a copy of the site or its source code.
+
+## Showcases
+
+Complete interactive pieces, each with a breakdown and a build prompt for an original piece of similar scope.
+
+| Showcase | What it is | Study |
+|:--|:--|:--|
+| [**Crimson Loong**](https://chetaslua.github.io/crimson-loong/) by ChetasLua | A 90-second dragon film rendered live from one HTML file | [Breakdown](inspiration/showcases/crimson-loong/README.md) · [Prompt](inspiration/showcases/crimson-loong/BUILD-PROMPT.md) |
+| [**Three.js Library**](https://github.com/JayDev-27/threejs-library) by JayDev-27 | Eleven scroll-driven 3D worlds and an interactive doorway experience | [Breakdown](inspiration/showcases/threejs-library/README.md) · [Prompt](inspiration/showcases/threejs-library/BUILD-PROMPT.md) |
+| [**Abyssal Garden**](https://noniv.github.io/abyssal-garden/) by Noniv | An underwater world you swim through, in raw WebGPU | [Breakdown](inspiration/showcases/abyssal-garden/README.md) · [Prompt](inspiration/showcases/abyssal-garden/BUILD-PROMPT.md) |
+| [**WebGPU Storm Clouds**](https://anriku-ventures.github.io/webgpu-storm-clouds/) by Anriku Ventures | A volumetric sky with live lightning and a painted fallback | [Breakdown](inspiration/showcases/webgpu-storm-clouds/README.md) · [Prompt](inspiration/showcases/webgpu-storm-clouds/BUILD-PROMPT.md) |
+
+## Components
+
+Original code with no dependencies: [14 components](components/README.md) and [19 animation snippets](animations/snippets/README.md). Each is a single HTML file and respects reduced-motion settings.
+
 <table>
-<tr>
-<td width="50%"><a href="docs/reference-library/lusion-home.md"><img src="captures/lusion/lusion-home/checkpoint-00.jpg" width="100%" alt="Lusion homepage with blue, white and black 3D forms"></a><br><sub><b>Lusion homepage</b> · desktop and mobile evidence, layout and scene guidance</sub></td>
-<td width="50%"><a href="captures/lusion/lusion-home/traversal.mp4"><img src="captures/lusion/lusion-home/checkpoint-03.jpg" width="100%" alt="Industrial tunnel in Lusion's recorded scroll journey"></a><br><sub><b>Study the motion</b> · watch the recorded traversal and inspect intermediate states</sub></td>
-</tr>
+  <tr>
+    <td align="center" width="50%"><a href="components/command-palette/"><img src=".github/assets/gifs/command-palette.gif" width="100%" alt="A command palette opening with a search field and a filtered list of commands"></a><br><sub><b>Command palette</b></sub></td>
+    <td align="center" width="50%"><a href="components/toast-stack/"><img src=".github/assets/gifs/toast-stack.gif" width="100%" alt="Notifications sliding in, stacking behind each other, fanning out and dismissing"></a><br><sub><b>Toast stack</b></sub></td>
+  </tr>
+</table>
+<table>
+  <tr>
+    <td align="center" width="33%"><a href="animations/snippets/glass-lens/"><img src=".github/assets/glass/glass-lens.webp" width="100%" alt="A glass lens magnifying and bending the word Liquid"></a><br><sub><b>Liquid lens</b></sub></td>
+    <td align="center" width="33%"><a href="animations/snippets/sliding-tabs/"><img src=".github/assets/gifs/sliding-tabs.gif" width="100%" alt="Gradient pill sliding between tabs"></a><br><sub><b>Sliding tabs</b></sub></td>
+    <td align="center" width="33%"><a href="animations/snippets/success-check/"><img src=".github/assets/gifs/success-check.gif" width="100%" alt="Checkmark drawing itself"></a><br><sub><b>Success check</b></sub></td>
+  </tr>
 </table>
 
-[Capture collection](docs/reference-library/README.md) · [Lusion deep dive](docs/reference-library/lusion-home.md) · [Agent setup](docs/agents.md) · [Source policies](data/source-policies.json)
+The liquid glass effects bend what is behind them in Chrome, Edge and Arc. Safari and Firefox show frosted glass instead.
 
-| New collection | Entries | What an agent can inspect |
-|:--|--:|:--|
-| [Lusion page evidence](docs/reference-library/README.md) | See capture statistics | Viewport screenshots, browser recordings, layout/type facts and resource URLs; status and limits per package |
-| [Refero brand homepages](docs/reference-library/README.md) | 35 | Live homepages of brands in the Refero index, captured only where the site's robots rules allow AI crawlers |
-| [Google Fonts](fonts/google-fonts/) | 1,961 | Every open-source family with designers, styles, variable axes and a ready CSS link |
-| [Three.js examples](animations/threejs-examples/) | 623 | Official WebGL, WebGPU and WebXR examples with screenshots, live demos and pinned source |
-| [Lucide + Tabler icons](icons/open-icons/) | 7,285 | Icon names, categories and tags at pinned npm versions, with SVG links |
-| [Codrops WebGL & creative demos](inspiration/codrops/) | 315 | 297 official demo repositories and 18 article links, with demo/code links where observed |
-| [DESIGN.md analyses](styles/design-md/) | 84 | Complete attributed Markdown analyses, pinned to an upstream commit under MIT |
-| [Media, motion & design resources](images/video-resources/) | 297 | 10 stock-video providers plus photos, audio, mockups, animation tools, inspiration and compression resources |
+## Use it with an agent
 
-Capture packages may overlap the link catalog, and different collections may describe the same website. Counts are not unique sites or completely reproduced landing pages. Case studies, Labs write-ups and live experiences have explicit types. Loading failures and incomplete states are marked for review. Captures are browser recordings, not extracted source videos or an offline website copy.
+Designora includes a read-only MCP server and a portable skill. Both read your local copy, make no network requests and need only Python 3.
 
-### Open the visual library
+```bash
+git clone https://github.com/JayDev-27/Designora.git
+cd Designora
+claude mcp add --scope user frontend-library -- python3 "$PWD/scripts/library-mcp.py"
+```
 
-No build step. With Python 3 installed, run from the checkout:
+Then ask for something like:
+
+> Study Lusion's homepage in the library. Write a section and motion brief first, then build that direction in this project's stack.
+
+You can also search from the terminal:
+
+```bash
+python3 scripts/query-library.py "command palette" --limit 5
+```
+
+[Set up Codex, Cursor, VS Code and the skill](docs/agents.md)
+
+## Run it locally
+
+There is no build step. From the repository folder:
 
 ```bash
 python3 -m http.server 8000 --bind 127.0.0.1
 ```
 
-Open [the local viewer](http://127.0.0.1:8000/library/), or use the hosted one at [frontendlibrary.vercel.app/library](https://frontendlibrary.vercel.app/library/). Search names and techniques, switch collections, inspect palettes and play recordings. Press `/` to focus search.
-
-### Give agents useful evidence
-
-The [portable skill](.agents/skills/frontend-library/SKILL.md) guides retrieval, visual inspection, a motion brief, implementation and comparison. The offline CLI and read-only MCP connector use the same data:
-
-```bash
-python3 scripts/query-library.py Lusion --type captures --has-video --json
-python3 scripts/query-library.py shader --type codrops --limit 6 --json
-python3 scripts/query-library.py Linear --type design-md --json
-python3 scripts/query-library.py --type media-resources --tag "Stock Videos" --limit 20 --json
-```
-
-From another project, pass `--library /absolute/path/to/Designora` or set `FRONTEND_LIBRARY_ROOT`. [Skill installation and MCP configuration →](docs/agents.md)
-
-The local MCP server exposes `list_collections`, `search_references`, `get_reference` and `read_design`. It can return an actual checkpoint JPEG to a multimodal agent or a complete local DESIGN.md analysis. It reads local evidence and performs no network requests or writes.
-
-> Use $frontend-library to study Lusion's homepage, inspect its desktop and mobile evidence, and implement that direction in this project's stack. Write the section and motion brief first, identify needed assets, and verify matching viewports and scroll states.
-
-Agents distinguish **observed facts**, **inferred techniques** and **proposed implementation**. This improves fidelity; it cannot guarantee a mistake-free, pixel-identical clone without the original models, shaders, fonts and interaction evidence. Preserve the target project's existing design rules and merge verified constraints from a chosen DESIGN.md.
-
-Refero's existing 1,342 records contain palette/typeface metadata and original links. Its complete DESIGN.md files and animations are not bundled. Refero and Codrops restrict named AI crawlers; blocked deep crawling was not bypassed. Codrops coverage expands through its official public demo repositories. Media-resource listings are not licences for individual footage.
-
-### Help grow the reference collection
-
-Contributors can upload permitted screenshots, recordings, original assets and code through pull requests. Add a clear type, discovery source, date, viewport, attribution and limitations. [Use the reference package template](docs/reference-library/contribution-template.md). A hosted upload/review service and automated visual comparison are future features.
-
-The [viewer](library/LICENSE) and [agent skill](.agents/skills/frontend-library/LICENSE) are MIT licensed. The imported design analyses retain their [upstream licence](styles/design-md/UPSTREAM-LICENSE). Third-party branding and website assets retain their creators' rights.
-
-## ✨ Why Designora
-
-- 🌐 **A real website.** Browse everything at [frontendlibrary.vercel.app](https://frontendlibrary.vercel.app) — no clone or build needed.
-- 🧭 **One place to look.** Design-and-motion sources, local page evidence and licensed design analyses, indexed into searchable Markdown tables and JSON.
-- 🧾 **Every entry is traceable.** Each row links to the original, and [SOURCES.md](SOURCES.md) plus [data/sources.csv](data/sources.csv) record the exact page it was collected from.
-- 🎨 **Real design data.** Brand palettes and typefaces for 1,342 websites, plus a ready-to-import [`palettes.css`](styles/refero-design-systems/palettes.css).
-- 🎬 **Code you can paste today.** Nineteen original, dependency-free animations, six of them real liquid glass, and 14 components with live demos. All of them respect `prefers-reduced-motion`.
-- ♻️ **Rebuildable.** The catalogs and the charts on this page are generated from [`data/`](data/) by two small Python scripts.
-
-## 📦 What's inside
-
-<img src=".github/assets/generated/sources-chart.svg" width="100%" alt="Indexed references by source, including Refero, Envato, Motion, Godly, Transitions, Lusion, VoltAgent, Codrops and media resources">
-
-| Collection | Entries | Folder | Collected from |
-|:--|--:|:--|:--|
-| ✦ Showcases with build prompts | 4 | [inspiration/showcases](inspiration/showcases/) | [ChetasLua/crimson-loong](https://github.com/ChetasLua/crimson-loong) |
-| UI patterns and component guides | 429 | [UI patterns catalog](data/ui-patterns.json) | [W3C APG](https://www.w3.org/WAI/ARIA/apg/) and [design systems](docs/implementation-references.md) |
-| Web platform and graphics demos | 714 | [Web demos catalog](data/web-demos.json) | [MDN, OGL and WebGPU Samples](docs/implementation-references.md) |
-| Visual demos with published previews | 522 | [Visual demos catalog](data/visual-demos.json) | [React Three Fiber, PlayCanvas, MapLibre and ECharts](docs/implementation-references.md#visual-demos) |
-| Framework examples | 219 | [Framework examples catalog](data/framework-examples.json) | [Next.js and Astro](docs/implementation-references.md) |
-| Fluent UI Storybook examples | 766 | [Fluent UI catalog](data/fluent-ui.json) | [Fluent UI React](https://storybooks.fluentui.dev/react/) |
-| WebDX Baseline features | 1,239 | [Baseline catalog](data/webdx-baseline.json) | [W3C WebDX Community Group](https://github.com/web-platform-dx/web-features) |
-| MDN browser compatibility | 10,633 | [MDN compatibility catalog](data/mdn-compat.json) | [MDN Browser Compat Data](https://github.com/mdn/browser-compat-data) |
-| 🔤 Open-source font families | 1,961 | [fonts/google-fonts](fonts/google-fonts/) | [fonts.google.com](https://fonts.google.com/) |
-| ✳️ Open icons (Lucide + Tabler) | 7,285 | [icons/open-icons](icons/open-icons/) | [lucide.dev](https://lucide.dev/) · [tabler.io/icons](https://tabler.io/icons) |
-| 🧊 Three.js examples | 623 | [animations/threejs-examples](animations/threejs-examples/) | [threejs.org/examples](https://threejs.org/examples/) |
-| 🎨 Brand design systems | 1,342 | [styles/refero-design-systems](styles/refero-design-systems/) | [styles.refero.design](https://styles.refero.design/) |
-| 🔤 Award & celebration fonts | 1,225 | [fonts/envato-award-fonts](fonts/envato-award-fonts/) | [elements.envato.com/fonts/awards](https://elements.envato.com/fonts/awards) |
-| 🌀 Motion examples & UI | 616 | [animations/motion-dev](animations/motion-dev/) | [motion.dev/examples](https://motion.dev/examples) |
-| ⚡ Websites, sections, tools, resources | 434 | [inspiration/godly](inspiration/godly/) | [godly.design](https://godly.design/) |
-| 🧩 Website templates | 163 | [templates/godly-templates](templates/godly-templates/) | [godly.design/templates](https://godly.design/templates) |
-| ✨ UI micro-transitions | 44 | [animations/transitions-dev](animations/transitions-dev/) | [transitions.dev](https://transitions.dev/) |
-| 🪐 3D case studies & labs | 36 | [inspiration/lusion](inspiration/lusion/) | [lusion.co](https://lusion.co/projects) |
-| 🎬 Original animation snippets | 19 | [animations/snippets](animations/snippets/) | Our own code |
-| 🧩 Original UI components | 14 | [components](components/) | Our own code |
-
-## 🎬 Animation snippets
-
-Original, copy-paste animations. Each one is a single `index.html` you can open in a browser. [Browse all 19 →](animations/snippets/)
-
-### Liquid glass
-
-Real refraction with zero libraries: an SVG displacement filter bends whatever sits behind each control, and positions move on a small spring. Full effect in Chrome, Edge and Arc; Safari and Firefox get frosted glass. Look inspired by [Liquid Glass UI](https://liquidglass.onemorethink.dev/) (MIT), no code from it used.
-
-<table>
-  <tr>
-    <td align="center" width="33%"><a href="animations/snippets/glass-lens/"><img src=".github/assets/glass/glass-lens.webp" width="100%" alt="A glass lens magnifying and bending the word Liquid"></a><br><sub><b>Liquid lens</b></sub></td>
-    <td align="center" width="33%"><a href="animations/snippets/glass-switch/"><img src=".github/assets/glass/glass-switch.webp" width="100%" alt="Switches whose knob turns into clear glass while moving"></a><br><sub><b>Glass switch</b></sub></td>
-    <td align="center" width="33%"><a href="animations/snippets/glass-tabs/"><img src=".github/assets/glass/glass-tabs.webp" width="100%" alt="A glass pill sliding between tab labels"></a><br><sub><b>Glass tabs</b></sub></td>
-  </tr>
-  <tr>
-    <td align="center"><a href="animations/snippets/glass-slider/"><img src=".github/assets/glass/glass-slider.webp" width="100%" alt="A slider thumb magnifying a gradient fill"></a><br><sub><b>Glass slider</b></sub></td>
-    <td align="center"><a href="animations/snippets/glass-slide-confirm/"><img src=".github/assets/glass/glass-slide-confirm.webp" width="100%" alt="A glass knob dragged along a slide-to-pay track"></a><br><sub><b>Slide to confirm</b></sub></td>
-    <td align="center"><a href="animations/snippets/glass-dock/"><img src=".github/assets/glass/glass-dock.webp" width="100%" alt="App icons swelling under a glass dock"></a><br><sub><b>Glass dock</b></sub></td>
-  </tr>
-</table>
-
-### Motion
-
-<table>
-  <tr>
-    <td align="center" width="33%"><a href="animations/snippets/sliding-tabs/"><img src=".github/assets/gifs/sliding-tabs.gif" width="100%" alt="Gradient pill sliding between tabs"></a><br><sub><b>Sliding tabs</b></sub></td>
-    <td align="center" width="33%"><a href="animations/snippets/success-check/"><img src=".github/assets/gifs/success-check.gif" width="100%" alt="Checkmark drawing itself"></a><br><sub><b>Success check</b></sub></td>
-    <td align="center" width="33%"><a href="animations/snippets/like-burst/"><img src=".github/assets/gifs/like-burst.gif" width="100%" alt="Heart popping with sparks"></a><br><sub><b>Like burst</b></sub></td>
-  </tr>
-  <tr>
-    <td align="center"><a href="animations/snippets/shimmer-text/"><img src=".github/assets/gifs/shimmer-text.gif" width="100%" alt="Shimmer sweeping across text"></a><br><sub><b>Shimmer text</b></sub></td>
-    <td align="center"><a href="animations/snippets/skeleton-reveal/"><img src=".github/assets/gifs/skeleton-reveal.gif" width="100%" alt="Skeleton card fading into content"></a><br><sub><b>Skeleton → content</b></sub></td>
-    <td align="center"><a href="animations/snippets/spring-toggle/"><img src=".github/assets/gifs/spring-toggle.gif" width="100%" alt="Switches snapping with spring easing"></a><br><sub><b>Spring toggle</b></sub></td>
-  </tr>
-  <tr>
-    <td align="center"><a href="animations/snippets/tooltip-open-close/"><img src=".github/assets/gifs/tooltip-open-close.gif" width="100%" alt="Tooltip fading in above a button"></a><br><sub><b>Tooltip open/close</b></sub></td>
-    <td align="center"><a href="animations/snippets/accordion/"><img src=".github/assets/gifs/accordion.gif" width="100%" alt="Accordion rows expanding one at a time"></a><br><sub><b>Accordion</b></sub></td>
-    <td align="center"><a href="animations/snippets/text-scramble/"><img src=".github/assets/gifs/text-scramble.gif" width="100%" alt="Letters flickering through random glyphs before resolving into a word"></a><br><sub><b>Text scramble</b></sub></td>
-  </tr>
-</table>
+Open [127.0.0.1:8000](http://127.0.0.1:8000).
 
 <details>
-<summary><b>Use a snippet in 30 seconds</b></summary>
+<summary><b>Repository layout</b></summary>
 
-```bash
-git clone https://github.com/JayDev-27/Designora.git
-open Designora/animations/snippets/sliding-tabs/index.html   # macOS; use xdg-open on Linux
-```
-
-Copy the blocks marked `── snippet ──` into your project and skip anything under `// demo loop`.
+| Path | Contents |
+|:--|:--|
+| [data/](data/) | The catalogs, as JSON |
+| [captures/](captures/) | Page screenshots, recordings and facts |
+| [components/](components/), [animations/](animations/) | Original code and motion catalogs |
+| [styles/](styles/), [fonts/](fonts/), [icons/](icons/), [images/](images/), [inspiration/](inspiration/), [templates/](templates/) | Readable catalog pages |
+| [site/](site/), [library/](library/), [board/](board/), [agents/](agents/) | The website |
+| [scripts/](scripts/) | Search, builders and validators |
+| [docs/](docs/) | Guides and methodology |
 
 </details>
 
-## 🧩 Components
+## Contributing
 
-Reusable UI pieces with live demos — same rules as the snippets: one HTML file, no dependencies, and `prefers-reduced-motion` respected.
+New references, components and fixes are welcome. Start with the [contributing guide](CONTRIBUTING.md), or [suggest a reference](https://github.com/JayDev-27/Designora/issues/new/choose) without writing code.
 
-<table>
-  <tr>
-    <td align="center" width="50%"><a href="components/command-palette/"><img src=".github/assets/gifs/command-palette.gif" width="100%" alt="A command palette opening with a search field and a filtered list of commands"></a><br><sub><b>Command palette</b> · CSS + JS, ⌘K</sub></td>
-    <td align="center" width="50%"><a href="components/toast-stack/"><img src=".github/assets/gifs/toast-stack.gif" width="100%" alt="Notifications sliding in, stacking behind each other, fanning out and dismissing"></a><br><sub><b>Toast stack</b> · CSS + JS, hover to expand</sub></td>
-  </tr>
-</table>
-
-Also here: prompt input, file dropzone, date picker, tag combobox, code input, data table, stat cards, morphing menu, segmented control, bottom sheet, toast notification and pricing toggle.
-
-[Browse components →](components/README.md) · [Try them live](https://frontendlibrary.vercel.app/components/)
-
-## 🎨 Design systems
-
-Colors and typefaces for 1,342 real product websites, grouped by industry, each linking to Refero's full style page and DESIGN.md.
-
-<img src=".github/assets/generated/palette-wall.svg" width="100%" alt="Grid of brand tiles such as Linear, Stripe, Notion, Spotify and Figma, each drawn in its own palette">
-
-<img src=".github/assets/generated/refero-breakdown.svg" width="100%" alt="Bar chart of design systems by industry: SaaS 209, Agency 201, E-commerce 180, AI 132 and more; 916 light, 293 dark, 133 mixed">
-
-```css
-/* every palette as CSS custom properties */
-@import "styles/refero-design-systems/palettes.css";
-
-.button { background: var(--stripe-1); color: var(--stripe-2); }
-```
-
-**Browse:** [SaaS](styles/refero-design-systems/saas.md) · [Agency](styles/refero-design-systems/agency.md) · [E-commerce](styles/refero-design-systems/e-commerce.md) · [AI](styles/refero-design-systems/ai.md) · [Design](styles/refero-design-systems/design.md) · [Dev Tools](styles/refero-design-systems/dev-tools.md) · [Fintech](styles/refero-design-systems/fintech.md) · [Productivity](styles/refero-design-systems/productivity.md) · [Media](styles/refero-design-systems/media.md) · [Crypto](styles/refero-design-systems/crypto.md) · [Other](styles/refero-design-systems/other.md)
-
-## 🌀 Motion & transitions
-
-<table>
-  <tr>
-    <td width="60%"><img src=".github/assets/generated/motion-chart.svg" width="100%" alt="Top Motion example categories by count"></td>
-    <td width="40%">
-      <b><a href="animations/motion-dev/">616 Motion examples</a></b><br>
-      <sub>React, JavaScript, Vue, Svelte and Three.js. Grouped into 27 categories: text, carousels, cursors, page transitions, scroll, layout animations and more, plus 90 Motion UI section components.</sub>
-      <br><br>
-      <b><a href="animations/transitions-dev/">44 transitions.dev patterns</a></b><br>
-      <sub>Micro-interactions such as card resize, toast stacks, streaming text and dropdown morph, each with docs and a builder link.</sub>
-    </td>
-  </tr>
-</table>
-
-## 🔤 Fonts
-
-<table>
-  <tr>
-    <td width="55%"><img src=".github/assets/generated/font-specimen.svg" width="100%" alt="Specimen of award font names in script, serif, display and sans styles"></td>
-    <td width="45%">
-      <b><a href="fonts/envato-award-fonts/">1,225 award-ready typefaces</a></b> for certificates, trophies, invitations and celebration graphics. Script & handwritten · serif · sans-serif · decorative.
-      <br><br>
-      <sub>⚠️ Premium fonts: they need an Envato Elements licence. This repo stores names and links only, never font files.</sub>
-    </td>
-  </tr>
-</table>
-
-## 💡 Inspiration
-
-<table>
-  <tr>
-    <td width="50%"><a href="inspiration/lusion/"><img src=".github/assets/sources/lusion.jpg" width="100%" alt="Screenshot of the lusion.co homepage with a 3D scene"></a><br><sub><b><a href="inspiration/lusion/">Lusion</a></b>: 19 award-winning 3D/WebGL case studies + 17 Labs experiments</sub></td>
-    <td width="50%"><a href="inspiration/godly/"><img src=".github/assets/sources/godly.jpg" width="100%" alt="Screenshot of the godly.design website gallery"></a><br><sub><b><a href="inspiration/godly/">Godly</a></b>: websites, hero / CTA / footer sections, 39 tools, 298 resources, 163 templates</sub></td>
-  </tr>
-  <tr>
-    <td width="50%"><a href="styles/refero-design-systems/"><img src=".github/assets/sources/refero.jpg" width="100%" alt="Screenshot of the Refero Styles homepage"></a><br><sub><b><a href="styles/refero-design-systems/">Refero Styles</a></b>: AI-readable design systems</sub></td>
-    <td width="50%"><a href="animations/motion-dev/"><img src=".github/assets/sources/motion.jpg" width="100%" alt="Screenshot of the motion.dev examples page"></a><br><sub><b><a href="animations/motion-dev/">Motion</a></b>: animation examples for every framework</sub></td>
-  </tr>
-</table>
-
-<sub>Screenshots of the source sites are shown for reference and belong to their owners.</sub>
-
-## 🧾 Source tracking
-
-Every entry records where it came from:
-
-```mermaid
-flowchart LR
-  A["Source page<br/>e.g. godly.design/hero"] --> B["data/*.json<br/>item + source URL"]
-  B --> C["scripts/build-catalog.py"]
-  C --> D["Catalog .md files"]
-  C --> E["SOURCES.md + data/sources.csv"]
-  B --> F["scripts/build-visuals.py"] --> G["README charts"]
-```
-
-```bash
-# find where any entry came from
-grep -i "linear" data/sources.csv | head
-
-# rebuild catalogs and charts after editing data/
-python3 scripts/build-reference-library.py
-python3 scripts/build-catalog.py
-python3 scripts/build-visuals.py
-python3 scripts/validate-data.py
-python3 scripts/validate-references.py
-python3 scripts/check-library-mcp.py
-```
-
-## 📁 Repository layout
-
-| Folder | What belongs here |
+| | |
 |:--|:--|
-| [animations/](animations/) | Original snippets, Motion and transitions.dev catalogs, CSS/JS motion presets |
-| [components/](components/) | Reusable UI components, cards, modals, navbars |
-| [fonts/](fonts/) | Open-source webfonts and font catalogs with licence notes |
-| [icons/](icons/) | SVG icons and icon sets |
-| [images/](images/) | Textures, gradients, backgrounds, illustrations |
-| [inspiration/](inspiration/) | Curated sites and creative-tech references |
-| [styles/](styles/) | Design tokens, palettes, themes, resets |
-| [templates/](templates/) | Starter layouts and template picks |
-| [data/](data/) | Machine-readable catalogs + the per-entry source log |
+| [Code of conduct](CODE_OF_CONDUCT.md) | How we treat each other |
+| [Security policy](SECURITY.md) | Report a vulnerability privately |
+| [Support](SUPPORT.md) | Where to ask for help |
+| [Content and removal policy](docs/content-policy.md) | How third-party work is used, and how to have yours removed |
+| [Privacy](docs/privacy.md) | What the website stores and loads |
+| [Changelog](CHANGELOG.md) | What changed |
 
-## 🤝 Contributing
-
-Visit our [contributing guide](CONTRIBUTING.md) to learn how to contribute, and use the [PR template](.github/PULL_REQUEST_TEMPLATE.md). It only takes ~5 minutes to add your own!
-
-> [!TIP]
-> Adding a catalog entry? Put it in the matching `data/*.json` file with a `source` URL, then run `python3 scripts/build-catalog.py`. Adding original code? Give it its own kebab-case folder with a demo `index.html`.
-
-## 💬 Community
-
-Have questions, comments, or feedback? Start a [GitHub Discussion](https://github.com/JayDev-27/Designora/discussions) or open an [issue](https://github.com/JayDev-27/Designora/issues/new/choose).
-
-## 👥 Contributors
+### Contributors
 
 <!-- CONTRIBUTORS:START -->
 <a href="https://github.com/JayDev-27/Designora/graphs/contributors">
@@ -355,7 +197,7 @@ Have questions, comments, or feedback? Start a [GitHub Discussion](https://githu
 </a>
 <!-- CONTRIBUTORS:END -->
 
-## 🤝 Collaborators
+### Collaborators
 
 <!-- COLLABORATORS:START -->
 <a href="https://github.com/JayDev-27/Designora">
@@ -363,12 +205,10 @@ Have questions, comments, or feedback? Start a [GitHub Discussion](https://githu
 </a>
 <!-- COLLABORATORS:END -->
 
-## ⚖️ Credits & licensing
+## License
 
-Link catalogs store **links and short factual metadata** (names, colors, typefaces, categories). The local DESIGN.md analyses retain their upstream MIT licence and attribution. Captures are reference evidence and grant no reuse licence for underlying models, shaders, fonts or source code. All linked designs, fonts, code and media belong to their creators: [Lusion](https://lusion.co/), [Refero](https://styles.refero.design/), [Motion](https://motion.dev/), [Transitions.dev](https://transitions.dev/), [Godly](https://godly.design/) and [Envato](https://elements.envato.com/), [Codrops](https://tympanus.net/codrops/tag/webgl/), [Google Fonts](https://fonts.google.com/), [three.js](https://threejs.org/), [Lucide](https://lucide.dev/), [Tabler Icons](https://tabler.io/icons), [VoltAgent](https://github.com/VoltAgent/awesome-design-md) and [Brad Traversy](https://github.com/bradtraversy/design-resources-for-developers#stock-videos). Follow each source's terms before using anything you find through this library. The repository code, components, and original snippets are licensed under the [MIT License](LICENSE).
+Designora's own code, components and snippets use the [MIT License](LICENSE).
 
----
+That license does not cover the work Designora links to or shows. Designs, fonts, icons, media and trademarks belong to their owners, so check the original source before you reuse anything. Imported DESIGN.md analyses keep their [upstream MIT license](styles/design-md/UPSTREAM-LICENSE).
 
-<div align="center">
-  <sub>If <b>Designora</b> saves you a search, give it a ⭐ · <a href="#top">Back to top ↑</a></sub>
-</div>
+<div align="center"><sub>Formerly Frontend Library · <a href="#top">Back to top</a></sub></div>

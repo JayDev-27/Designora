@@ -48,6 +48,62 @@ def link_lusion_index(captures):
     path.write_text(json.dumps(data, indent=2, ensure_ascii=False) + "\n")
 
 
+# Rows of the README table: manifest name -> (label, folder or file, source)
+README_COLLECTIONS = {
+    "Sites and showcases": {
+        "captures": ("Captured pages: screenshots, recordings and layout facts", "docs/reference-library/", "[Lusion](https://lusion.co/) and brands found through [Refero](https://styles.refero.design/)"),
+        "godly": ("Websites, sections, tools and templates", "inspiration/godly/", "[Godly](https://godly.design/)"),
+        "lusion": ("3D case studies and labs", "inspiration/lusion/", "[Lusion](https://lusion.co/projects)"),
+        "showcases": ("Showcases with build prompts", "inspiration/showcases/", "Creators' repositories"),
+    },
+    "Design systems and UI": {
+        "styles": ("Brand palettes and typefaces", "styles/refero-design-systems/", "[Refero Styles](https://styles.refero.design/)"),
+        "design-md": ("DESIGN.md analyses", "styles/design-md/", "[VoltAgent](https://github.com/VoltAgent/awesome-design-md) (MIT)"),
+        "ui-patterns": ("UI patterns and component guides", "data/ui-patterns.json", "[W3C APG and design systems](docs/implementation-references.md)"),
+        "fluent-ui": ("Fluent UI Storybook examples", "data/fluent-ui.json", "[Fluent UI React](https://storybooks.fluentui.dev/react/)"),
+        "framework-examples": ("Framework examples", "data/framework-examples.json", "[Next.js and Astro](docs/implementation-references.md)"),
+    },
+    "Motion and 3D": {
+        "motion": ("Motion examples", "animations/motion-dev/", "[Motion](https://motion.dev/examples)"),
+        "transitions": ("UI transitions", "animations/transitions-dev/", "[transitions.dev](https://transitions.dev/)"),
+        "threejs": ("Three.js examples", "animations/threejs-examples/", "[three.js](https://threejs.org/examples/)"),
+        "codrops": ("WebGL and creative demos", "inspiration/codrops/", "[Codrops](https://tympanus.net/codrops/)"),
+        "visual-demos": ("Visual demos with previews", "data/visual-demos.json", "[React Three Fiber, PlayCanvas, MapLibre and ECharts](docs/implementation-references.md#visual-demos)"),
+    },
+    "Type, icons and media": {
+        "google-fonts": ("Open-source font families", "fonts/google-fonts/", "[Google Fonts](https://fonts.google.com/)"),
+        "fonts": ("Award and celebration fonts (paid)", "fonts/envato-award-fonts/", "[Envato Elements](https://elements.envato.com/fonts/awards)"),
+        "icons": ("Open icons", "icons/open-icons/", "[Lucide](https://lucide.dev/) and [Tabler](https://tabler.io/icons)"),
+        "media-resources": ("Video, photo, audio and design resources", "images/video-resources/", "[Brad Traversy's list](https://github.com/bradtraversy/design-resources-for-developers)"),
+    },
+    "Web platform": {
+        "mdn-compat": ("Browser compatibility", "data/mdn-compat.json", "[MDN](https://github.com/mdn/browser-compat-data)"),
+        "webdx-baseline": ("Baseline features", "data/webdx-baseline.json", "[W3C WebDX](https://github.com/web-platform-dx/web-features)"),
+        "web-demos": ("Web platform and graphics demos", "data/web-demos.json", "[MDN, OGL and WebGPU Samples](docs/implementation-references.md)"),
+    },
+}
+
+
+def write_readme_collections(collections):
+    """Keep the README total and collection table equal to the data."""
+    readme = ROOT / "README.md"
+    if not readme.exists():
+        return
+    counts = {item["name"]: item["count"] for item in collections}
+    listed = [name for rows in README_COLLECTIONS.values() for name in rows]
+    if sorted(listed) != sorted(counts):
+        raise SystemExit(f"README_COLLECTIONS does not match the manifest: {sorted(set(listed) ^ set(counts))}")
+    table = "| Collection | Entries | Source |\n|:--|--:|:--|\n"
+    for group, rows in README_COLLECTIONS.items():
+        table += f"| **{group}** | | |\n"
+        for name, (label, path, source) in rows.items():
+            table += f"| [{label}]({path}) | {counts[name]:,} | {source} |\n"
+    text = readme.read_text()
+    for marker, value in (("total", f"{sum(counts.values()):,}"), ("collections", f"\n{table}")):
+        text = re.sub(rf"(<!-- {marker}:start -->).*?(<!-- {marker}:end -->)", lambda m: m[1] + value + m[2], text, flags=re.S)
+    readme.write_text(text)
+
+
 def build():
     items = []
     thumbnails = json.loads((ROOT / "data/capture-thumbnails.json").read_text())
@@ -117,12 +173,12 @@ def build():
     readme = ROOT / "README.md"
     if readme.exists():
         stats = (f"<!-- capture-stats:start -->\n**{len(items)} evidence packages across {summary['uniqueRoutes']} source routes · "
-                 f"{videos} browser recordings · {checkpoints} visual checkpoints · {len(unique_resources)} unique observed resource URLs.**\n\n"
+                 f"{videos} browser recordings · {checkpoints} visual checkpoints · {len(unique_resources):,} unique observed resource URLs.**\n\n"
                  f"{len(good)} completed captures · {summary['byStatus'].get('needs-review',0)} need review · {summary['byStatus'].get('failed',0)} failed. "
                  "Packages include desktop/mobile variants and diagnostic captures; [see coverage and limitations](docs/reference-library/README.md).\n<!-- capture-stats:end -->")
         readme.write_text(re.sub(r"<!-- capture-stats:start -->.*?<!-- capture-stats:end -->", lambda _: stats, readme.read_text(), flags=re.S))
     out = "# Landing-page and motion evidence\n\n"
-    out += f"**{len(items)} capture packages · {videos} browser recordings · {checkpoints} visual checkpoints · {len(unique_resources)} unique observed resource URLs.**\n\n"
+    out += f"**{len(items)} capture packages · {videos} browser recordings · {checkpoints} visual checkpoints · {len(unique_resources):,} unique observed resource URLs.**\n\n"
     out += f"Status: **{len(good)} captured**, **{sum(item['status']=='needs-review' for item in items)} need review**, **{sum(item['status']=='failed' for item in items)} failed**. Recordings of failed or incomplete loads are retained as diagnostics and must not be used as working-page evidence.\n\n"
     out += "This collection extends the link catalogs with visual evidence for agents and contributors. It contains landing pages, studio pages, case studies and lab experiments; the type is explicit in every row. It is not an offline mirror or a source-code recovery.\n\n"
     out += "[Open the searchable viewer](../../library/index.html) (serve the repo over HTTP) · [Agent skill](../../.agents/skills/frontend-library/SKILL.md) · [Homepage deep dive](lusion-home.md) · [Capture methodology](methodology.md)\n\n"
@@ -155,6 +211,7 @@ def build():
         }
         collections.append({"name": name, "path": f"data/{filename}", "count": len(data["items"]),
                             "evidence": evidence.get(name, "linked-metadata")})
+    write_readme_collections(collections)
     write("data/library-manifest.json", json.dumps({"version": 1, "collections": collections,
           "skill": ".agents/skills/frontend-library/SKILL.md", "query": "scripts/query-library.py",
           "viewer": "library/index.html", "sourcePolicies": "data/source-policies.json",
